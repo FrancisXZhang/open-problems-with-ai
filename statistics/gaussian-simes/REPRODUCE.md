@@ -21,6 +21,20 @@ python3 -B replay.py
 The first three rows run by default. With Z3 installed, use `--z3` for the first four. The full run includes the alternative grid.\
 基础复算检查前三项。安装 Z3 后可用 `--z3` 检查前四项。完整复算包含第五项。
 
+## A bounded exponential average / 有界指数平均
+
+[Notes 355–361](notebook/355-361/) use the Python standard library and Z3. The checks cover finite score paths, regression identities, rank caps and 24 algebraic implications.\
+在项目目录运行。核对有限得分路径、回归恒等式、排名上限及 24 个局部代数蕴含。高斯积分、截面估计和渐近一致性仍需独立复核。
+
+~~~sh
+python3 -B replay.py --transfer
+~~~
+
+| Check / 检查 | Output / 记录 |
+| --- | --- |
+| [Integer and rational checks / 整数与有理数](notebook/checks/check_terminal_transfer.py) | [Counts / 计数](notebook/results/terminal-transfer-checks.txt) |
+| [Local algebra / 局部代数](notebook/terminal-transfer.smt2) | [24 × unsat](notebook/results/terminal-transfer-algebra.txt) |
+
 ## An average over pairs / 对检验对取平均
 
 [Notes 340–354](notebook/340-354/) use Python 3.10 or later and Z3. The checks cover finite grids, pair contributions, Gram matrices, graphs and 38 algebraic implications.\
@@ -286,5 +300,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 85 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 85 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 87 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 87 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

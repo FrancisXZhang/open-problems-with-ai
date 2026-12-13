@@ -25,6 +25,8 @@ $$
 
 [5% example / 一页算例](../../preprints/001-gaussian-simes/five-percent.pdf) · [Derivation / 推导](notebook/268-276/276-five-percent.md) · One model with 1,001 tests and three directions. 仅限一个有三个不同方向的具体模型。
 
+[Correlations of order $1/\log m$ / 对数尺度的弱相关](notebook/355-361/) · Any fixed $C>0$ in $|\rho_{ij}|\le C/\log m$ for $i\ne j$. 固定水平区间，维数起点未知。
+
 [An average over pairs / 对检验对取平均](notebook/340-354/) · All $0<\alpha\le a$ for fixed $a<1$ under a dependence condition. 对角置零，常数和起始维数未知。
 
 [Two averages at 5% / 5% 与两个平均值](notebook/331-339/) · Both sums include the diagonal. 允许正负相关和重复项，维数起点未知。

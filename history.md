@@ -4,6 +4,11 @@
 
 ## 2026-12-13
 
+**001 · [A bounded exponential average / 有界指数平均](statistics/gaussian-simes/notebook/355-361/)**
+
+The draft covers correlations bounded by $C/\log m$ for any fixed $C$ and sufficiently large $m$, uniformly on $0<\alpha\le a<1$ for fixed $a$.\
+第 361 篇允许指数平均有任意固定的有限上界。证明区分了平滑计数过线和真实排名过线的样本，保留二者交集中的检验份额。待独立复核。
+
 **001 · [An average over pairs / 对检验对取平均](statistics/gaussian-simes/notebook/340-354/)**
 
 One exponential average suffices for a fixed range of levels in sufficiently large systems. A second bound allows some fixed correlations.\

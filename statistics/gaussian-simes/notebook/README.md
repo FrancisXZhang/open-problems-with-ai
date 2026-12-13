@@ -7,6 +7,7 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [355–361](355-361/) | A bounded exponential average / 有界指数平均 |
 | [340–354](340-354/) | One average over pairs and a second-order term / 一个全矩阵平均值与二阶项 |
 | [331–339](331-339/) | Weak and mixed correlations / 弱相关与混合相关 |
 | [325–330](325-330/) | Conditions on the correlation matrix / 从相关矩阵判断 |

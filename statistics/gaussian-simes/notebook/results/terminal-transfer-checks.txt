@@ -1,0 +1,4 @@
+355-360: 707390 multiplicity profiles and the cutoff powers
+357: 810000 prefix comparisons on finite score paths
+358-359: 5334 exact regressions, 240 singular triples
+359: 568769 pairs of configurations, 355323 nonzero differences
