@@ -1,0 +1,10 @@
+L gamma 1 0 e eps K D J k0 delta 1/8 1/128 305 2593 10369 23331 1/11945472
+L gamma 3/2 3/2 e eps K D J k0 delta 1/16 1/320 737 18057 72225 162507 1/208008960
+L gamma 2 19/10 e eps K D J k0 delta 1/80 1/1920 4321 693521 2774081 6241683 1/47936125440
+L gamma 10 199/100 e eps K D J k0 delta 1/800 1/70400 145601 1164880801 4659523201 10483927203 1/2952273900364800
+L gamma 4 0 e eps K D J k0 delta 1/8 1/320 689 22393 89569 201531 1/257959680
+rational parameter samples 9100
+mixed derivative assignments 130150
+Taylor variables and selections 3 8
+Taylor variables and selections 5 32
+Taylor variables and selections 7 128

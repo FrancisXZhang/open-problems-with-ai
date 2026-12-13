@@ -21,6 +21,25 @@ python3 -B replay.py
 The first three rows run by default. With Z3 installed, use `--z3` for the first four. The full run includes the alternative grid.\
 基础复算检查前三项。安装 Z3 后可用 `--z3` 检查前四项。完整复算包含第五项。
 
+## A finite example at 5% / 5% 算例
+
+In the project directory, use Python 3.10 or later and python-flint 0.9.0 for [Note 276](notebook/268-276/276-five-percent.md). The full set of six checks for [Notes 268–276](notebook/268-276/) also uses Z3. The environment setup below installs both packages.\
+在项目目录中运行。第一条命令只复算 5% 的例子，第二条包括这一组笔记的全部六项检查。若尚未安装依赖，先按下文的扩展检查步骤准备环境。
+
+~~~sh
+python3 -B replay.py --example
+python3 -B replay.py --windows
+~~~
+
+| Check / 检查 | Output / 记录 |
+| --- | --- |
+| [5% example / 5% 算例](notebook/checks/certify_window_example.py) | [Probability intervals / 概率区间](notebook/results/window-example-checks.txt) |
+| [Weights / 权重](notebook/checks/audit_window_bounds.py) | [Rational bounds / 有理数比较](notebook/results/window-bounds-checks.txt) |
+| [Active sets / 集合分解](notebook/checks/audit_window_sets.py) | [484,736 selections / 次选择](notebook/results/window-sets-checks.txt) |
+| [Graphs / 图](notebook/checks/audit_window_graphs.py) | [Graphs and thresholds / 图及门槛](notebook/results/window-graphs-checks.txt) |
+| [Threshold algebra / 门槛代数](notebook/window-lemmas.smt2) | [12 × unsat](notebook/results/window-lemmas-checks.txt) |
+| [Overlap algebra / 重叠代数](notebook/overlap-lemmas.smt2) | [12 × unsat](notebook/results/overlap-lemmas-checks.txt) |
+
 ## Two passes / 两轮计数
 
 To check [Notes 262–267](notebook/262-267/), run the command below from the project directory with Python 3, Z3 on the command path and a C++17 compiler supporting the 128-bit integer extension. See the environment setup below if needed.\
@@ -94,5 +113,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 48 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 48 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 54 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 54 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

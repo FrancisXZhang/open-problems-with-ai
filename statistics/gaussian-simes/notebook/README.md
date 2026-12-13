@@ -7,6 +7,7 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [268–276](268-276/) | Unequal weights, overlapping events and a 5% example / 不等权重、重复过线与 5% 算例 |
 | [262–267](262-267/) | Two counts for the $19/20$ exponent / 两轮计数与 $19/20$ 指数 |
 | [256–261](256-261/) | A minimum total weight in each neighborhood / 每个邻域的总权重下界 |
 | [251–255](251-255/) | Nearly identical tests and a limit of the triple estimate / 近重合检验组与三元组估计的限制 |

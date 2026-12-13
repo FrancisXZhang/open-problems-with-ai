@@ -10,14 +10,17 @@ $$
 \Pr\left(\exists\, k\in\{1,\ldots,m\}:\ p_{(k)}\le k\alpha/m\right)\le\alpha .
 $$
 
-**Open here / 尚未解决**　The drafts require sufficiently small $\alpha$. The cutoff is unknown. Independent review is pending.\
-各份草稿都要求 $\alpha$ 充分小，尚无显式起点。证明待独立复核。
+**Open here / 尚未解决**　The bounds in the table require sufficiently small $\alpha$. The cutoff is unknown. Independent review is pending.\
+表中结论都要求 $\alpha$ 充分小，尚无显式起点。证明待独立复核。
 
 | Draft / 稿件 | Range / 维数 | Assumption / 相关条件 |
 | --- | --- | --- |
 | [Two passes / 两轮计数](notebook/262-267/) | $m\le\alpha^{-19/20}$ | Any correlation matrix / 任意相关矩阵 |
 | [Local shares / 局部份额](notebook/243-separated.md) | $m\le\alpha^{-21/20}$ | $\sqrt{1-\rho_{ij}^2}\ge\alpha^{1/500}$ for $i\ne j$ |
+| [Unequal groups / 不等组重](notebook/268-276/) | $m\le\alpha^{-\gamma},\ 1\le\gamma<2$ | Row and eigenvalue bounds after merging / 合并后须满足行与谱条件 |
 | [Local weight / 邻域总权重](notebook/262-267/267-two-pass.md) | Any finite $m$ / 任意有限项数 | $\min_i\sum_{j:\sqrt{1-\rho_{ij}^2}\le10^{-4}} 1\ge m\alpha^{19/20}$ |
+
+[5% example / 一页算例](../../preprints/001-gaussian-simes/five-percent.pdf) · [Derivation / 推导](notebook/268-276/276-five-percent.md) · One model with 1,001 tests and three directions. 仅限一个有三个不同方向的具体模型。
 
 [Grouped coordinates / 成组情形](notebook/246-group-range.md) · See the conditions on group weights and distances. 另需组重及组内外距离条件。
 

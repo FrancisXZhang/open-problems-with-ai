@@ -1,0 +1,36 @@
+weights (120, 31, 7, 3, 1)
+all selections 371840
+classifications 11620
+low items decisive 3128
+near and low 3430
+near items decisive 14868
+optional branch 7420
+outside light bound 1050
+samples 5250
+weights (80, 80, 4, 2)
+all selections 39984
+classifications 2499
+low items decisive 676
+near and low 686
+near items decisive 1433
+optional branch 1029
+outside light bound 294
+samples 1764
+weights (1, 1, 1, 1)
+all selections 38160
+classifications 2385
+empty primary set 16
+optional branch 1105
+samples 1296
+weights (16, 4, 1, 1)
+all selections 34752
+classifications 2172
+empty primary set 12
+low items decisive 66
+near and low 136
+near items decisive 395
+optional branch 1344
+outside light bound 160
+samples 1000
+all selections 484736
+Boolean monomials and cutoffs 2046

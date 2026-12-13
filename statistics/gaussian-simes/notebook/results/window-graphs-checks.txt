@@ -1,0 +1,4 @@
+graphs, primary choices, union comparisons, connected stars 1098 33864 33864 12
+threshold cases, short interval, active center, leaves away from intervals 6952 164 1180 68
+parameter samples 80
+one conservative K and k0 for L=gamma=3/2 and H=1 28400471244801 389729675850815887371366071435421286795

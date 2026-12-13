@@ -8,6 +8,8 @@
 The two-page addendum extends [Revision 4](paper.pdf) from $14/15$ to $19/20$. Both require sufficiently small levels. The [project page](../../statistics/gaussian-simes/) states the full question.\
 两页补充稿将[第四版](paper.pdf)的指数从 $14/15$ 提高到 $19/20$。两版均要求水平充分小。完整问题见[项目页](../../statistics/gaussian-simes/)。
 
+[5% example / 一页算例](five-percent.pdf) · [Source / 源文件](five-percent.typ) · [Derivation / 推导](../../statistics/gaussian-simes/notebook/268-276/276-five-percent.md)
+
 ## Build / 编译
 
 Run from the repository root with Typst 0.13.1. The archived files were built with the Python package `typst==0.13.5`. The overview uses Noto Serif CJK SC and Noto Sans CJK SC for Chinese.\
@@ -15,6 +17,7 @@ Run from the repository root with Typst 0.13.1. The archived files were built wi
 
 ~~~sh
 typst compile overview.typ
+typst compile preprints/001-gaussian-simes/five-percent.typ
 typst compile preprints/001-gaussian-simes/paper.typ
 typst compile preprints/001-gaussian-simes/two-passes.typ
 ~~~

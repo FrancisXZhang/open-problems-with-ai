@@ -4,6 +4,11 @@
 
 ## 2026-12-13
 
+**001 · [Unequal weights / 不等权重](statistics/gaussian-simes/notebook/268-276/) · [5% example / 一页算例](preprints/001-gaussian-simes/five-percent.pdf)**
+
+Notes 268–275 propose a small-level bound under row and eigenvalue conditions after merging identical tests. Note 276 computes one model at 5% independently of the draft.\
+第 268 至 275 篇处理合并后组重悬殊的情形，仍有相关结构限制。第 276 篇单独核验一个 5% 例子，逐对相加会把误报概率与名义水平的差距高估约 78.44%。
+
 **001 · [Two passes / 两轮计数](statistics/gaussian-simes/notebook/262-267/) · [PDF](preprints/001-gaussian-simes/two-passes.pdf)**
 
 For sufficiently small $\alpha$, Notes 262–267 propose $m\le\alpha^{-19/20}$ for arbitrary correlations. The argument also extends the local weight condition. Six checks accompany the draft.\
