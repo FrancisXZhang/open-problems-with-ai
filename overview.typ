@@ -36,9 +36,9 @@
     #v(6pt)
     *Partial result* #h(3pt) #label[局部结论 · 待独立复核]
 
-    The draft proposes this bound for sufficiently small $alpha$ when $m <= alpha^(-0.9)$. In this range, the draft claims equality precisely when every absolute correlation is 0 or 1. The cutoff is unknown.
+    For sufficiently small $alpha$ the outline treats $m <= alpha^(-0.9)$. A #url(stats+"notebook/238-eleven-twelfths.md")[supplement] proposes #box[$m <= alpha^(-11/12)$]. The cutoff is unknown.
 
-    仅限 $alpha$ 充分小且 $m <= alpha^(-0.9)$。草稿主张，恰在每对绝对相关均为 0 或 1 时取等号。尚未给出水平起点，一般问题仍未解决。
+    仅限 $alpha$ 充分小。提纲讨论 $m <= alpha^(-0.9)$，#url(stats+"notebook/238-eleven-twelfths.md")[补充稿]提出 $m <= alpha^(-11/12)$。尚未给出水平起点，一般问题仍未解决。
     #v(6pt)
     #label[Supporting material / 核验材料]
     #linebreak()

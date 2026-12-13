@@ -31,6 +31,13 @@ EXTRA = [
     ('check_uniform_bound.py', 'uniform-bound-checks.txt'),
     ('check_moving_tilt.py', 'moving-tilt-checks.txt'),
 ]
+SUPPLEMENT = [
+    ('audit_eleven_twelfths_bounds.py', 'eleven-twelfths-bounds-checks.txt'),
+    ('audit_eleven_twelfths_triples.cpp', 'eleven-twelfths-triples-checks.txt'),
+    ('audit_joint_direct.py', 'joint-direct-checks.txt'),
+    ('audit_joint_sets.py', 'joint-sets-checks.txt'),
+    ('tensor-pair.smt2', 'tensor-pair-checks.txt'),
+]
 FORMAL = [
     ('nine-tenths-lemmas.smt2', 'nine-tenths-lemmas-checks.txt'),
     ('outsider-degree.smt2', 'outsider-degree-checks.txt'),
@@ -69,13 +76,16 @@ def replay(program, log, tmp):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--all',action='store_true',help='include Z3 and historical checks')
+    parser.add_argument('--supplement',action='store_true',help='run only the five checks for Notes 236–238')
     parser.add_argument('--z3',action='store_true',help='include the nine real-algebra checks for Note 235')
     args=parser.parse_args()
-    tasks=CORE.copy()
+    if args.supplement and (args.z3 or args.all):
+        parser.error('Run --supplement by itself or use --all for the full archive.')
+    tasks=SUPPLEMENT.copy() if args.supplement else CORE.copy()
     if args.z3 or args.all:
         tasks.append(FORMAL[0])
     if args.all:
-        tasks.extend(FORMAL[1:] + EXTRA)
+        tasks.extend(FORMAL[1:] + SUPPLEMENT + EXTRA)
     with tempfile.TemporaryDirectory(prefix='simes-') as tmp:
         for item in tasks:
             replay(*item, tmp)

@@ -20,6 +20,14 @@ Equal weights give the ordinary Simes event with $m\le\alpha^{-9/10}$. Neither c
 
 Two interval programs check the scalar bound for shared neighbors. The SMT-LIB file checks nine real-algebra statements. The Gaussian argument still needs independent review.
 
+## Supplement for arbitrary correlation signs
+
+[Note 238](notebook/238-eleven-twelfths.md) proposes the same bound with $\gamma=11/12$ for sufficiently small $\alpha$. The five-page outline above has $\gamma=9/10$. Both still require independent review.
+
+1. [Note 236](notebook/236-weak-neighbor-pairs.md) removes a common projection. Two neighbors that are nearly orthogonal then have residuals with negative inner product. Odd tensor powers control those negative terms by the positive terms, including a separate diagonal contribution. The two-group example attains the counting exponent under the pair-count assumption alone.
+2. [Note 237](notebook/237-shared-neighbors.md) bounds the number of admissible tuples by their two-coordinate projections. Check the entropy argument for an odd number of positions. The two ways of fixing a strong edge each use the deficit once. The second choice is available only when the leading position has a strong connection.
+3. [The direct check](notebook/checks/audit_joint_direct.py) and [the interval check](notebook/checks/audit_eleven_twelfths_bounds.py) verify the same scalar comparison with different subdivisions. They share the analytic assumptions.
+
 ## Separate result for weak correlations
 
 [Note 229](notebook/229-growing-order.md) selects the truncation order using the average squared correlation. [Note 230](notebook/230-growing-constants.md) tracks constants. For equal weights write $A=\log(1/\alpha)$, $L=\log(m/\alpha)$, $\mu=\max_{i\ne j}|\rho_{ij}|$ and $\eta=m^{-2}\sum_{i\ne j}\rho_{ij}^2$. The separate draft proposes

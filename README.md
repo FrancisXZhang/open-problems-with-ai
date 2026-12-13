@@ -8,7 +8,7 @@ I started this personal experiment to see how far AI could get on an open proble
 
 | No. | Statistics / 统计学 | Draft / 草稿 |
 | --- | --- | --- |
-| 001 | [Two-sided Gaussian Simes inequality / 双侧高斯 Simes 不等式](statistics/gaussian-simes/) | [PDF](preprints/001-gaussian-simes/paper.pdf) · [中文](statistics/gaussian-simes/notebook/235-nine-tenths.md) |
+| 001 | [Two-sided Gaussian Simes inequality / 双侧高斯 Simes 不等式](statistics/gaussian-simes/) | [PDF](preprints/001-gaussian-simes/paper.pdf) · [中文补充](statistics/gaussian-simes/notebook/238-eleven-twelfths.md) |
 
 The draft covers a special case and awaits independent review. Credit for prior work belongs to its authors. I claim no priority.\
 草稿只覆盖部分情形，尚待独立复核。已有成果归原作者。我不主张学术优先权。

@@ -1,0 +1,7 @@
+2 slots nonempty binary families 15
+3 slots nonempty binary families 255
+4 slots nonempty binary families 65535
+2 slots tangent cases 112
+3 slots tangent cases 336
+4 slots tangent cases 840
+5 slots tangent cases 1848

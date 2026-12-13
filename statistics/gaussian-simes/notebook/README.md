@@ -2,12 +2,13 @@
 
 [001 · Paper / 英文稿](../../../preprints/001-gaussian-simes/paper.pdf) · [中文证明](235-nine-tenths.md) · [Checks / 复算](../REPRODUCE.md)
 
-Start with Note 235. The 235 numbered entries are working notes for a single problem. Earlier estimates may have been revised.\
+Start with Note 235. The 238 numbered entries are working notes for a single problem. Earlier estimates may have been revised.\
 建议从第 235 篇读起。以下是同一课题的工作笔记，后文可能修订早期估计。
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
-| [235](235-nine-tenths.md) | Current bound and equality criterion / 当前上界与等号条件 |
+| [238](238-eleven-twelfths.md) · [237](237-shared-neighbors.md) · [236](236-weak-neighbor-pairs.md) | Extension using weakly correlated neighbors / 共同伙伴计数与补充结论 |
+| [235](235-nine-tenths.md) | Revision 3 and equality criterion / 第三版与等号条件 |
 | [233](233-triple-tilts.md) · [234](234-many-neighbors.md) | Triples and shared neighbors / 三元组与共同伙伴 |
 | [231](231-outsider-degree.md) · [232](232-two-threshold-count.md) | Row bounds and counting pairs / 每行计数与两项门槛 |
 | [229](229-growing-order.md) · [230](230-growing-constants.md) | Supplement on weak correlations / 弱相关下的补充结果与显式常数 |

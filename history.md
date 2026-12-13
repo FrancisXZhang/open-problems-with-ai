@@ -4,6 +4,11 @@
 
 ## 2026-12-13
 
+**001 · [Shared neighbors / 共同伙伴](statistics/gaussian-simes/notebook/238-eleven-twelfths.md)**
+
+The supplement proposes $m\le\alpha^{-11/12}$ for sufficiently small $\alpha$. See the [English guide](statistics/gaussian-simes/GUIDE.md) for the two new counting steps.\
+第 236 至 238 篇用共同伙伴之间的弱相关收紧计数。仍无显式水平起点。
+
 **001 · [Gaussian Simes · Revision 3 / 第三版](preprints/001-gaussian-simes/paper.pdf)**
 
 [Note 235](statistics/gaussian-simes/notebook/235-nine-tenths.md) proposes the same deficit bound up to $m\le\alpha^{-9/10}$ for sufficiently small $\alpha$. Independent review is pending.\

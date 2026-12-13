@@ -26,8 +26,20 @@ Continue in the project directory. The reference run used Linux, CPython 3.10.12
 python3 -m venv .venv
 . .venv/bin/activate
 python3 -m pip install -r requirements.txt
+python3 -B replay.py --supplement
 python3 -B replay.py --all
 ~~~
 
-[The runner](replay.py) compares 22 outputs, including the [weak-correlation supplement](notebook/results/growing-order-checks.txt) and historical checks. With Z3 on the search path, the option `--z3` adds only the nine current algebraic queries to the default checks. A mismatch produces a diff and a nonzero exit code. The probability arguments still need independent review.\
-完整复算比较 22 份记录，包含[弱相关补充检查](notebook/checks/audit_growing_order.py)与历史检查。已安装 Z3 时，可用 `--z3` 选项仅在基础复算上添加本版九项代数检查。输出不匹配时程序会显示差异并返回非零退出码。概率论证明仍待独立复核。
+The option `--supplement` runs five checks for [Note 238](notebook/238-eleven-twelfths.md). The full run includes them.\
+补充稿的五份检查可单独运行，也包含在完整复算中。
+
+| Supplement / 补充检查 | Output / 记录 |
+| --- | --- |
+| [Scalar bounds / 标量比较](notebook/checks/audit_eleven_twelfths_bounds.py) | [Intervals / 区间](notebook/results/eleven-twelfths-bounds-checks.txt) |
+| [Triples / 三元组](notebook/checks/audit_eleven_twelfths_triples.cpp) | [22,776,783 + 1,962 boxes](notebook/results/eleven-twelfths-triples-checks.txt) |
+| [Shared neighbors / 共同伙伴](notebook/checks/audit_joint_direct.py) | [Direct computation / 直接复算](notebook/results/joint-direct-checks.txt) |
+| [Projections / 投影](notebook/checks/audit_joint_sets.py) | [Finite cases / 有限算例](notebook/results/joint-sets-checks.txt) |
+| [Real algebra / 实代数](notebook/tensor-pair.smt2) | [5 × unsat](notebook/results/tensor-pair-checks.txt) |
+
+[The runner](replay.py) compares 27 outputs, including the [weak-correlation supplement](notebook/results/growing-order-checks.txt) and historical checks. With Z3 on the search path, the option `--z3` adds only the nine current algebraic queries to the default checks. A mismatch produces a diff and a nonzero exit code. The probability arguments still need independent review.\
+完整复算比较 27 份记录，包含[弱相关补充检查](notebook/checks/audit_growing_order.py)与历史检查。已安装 Z3 时，可用 `--z3` 选项仅在基础复算上添加本版九项代数检查。输出不匹配时程序会显示差异并返回非零退出码。概率论证明仍待独立复核。

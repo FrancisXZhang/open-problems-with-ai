@@ -10,7 +10,7 @@ $$
 \Pr\left(\exists\, k\in\{1,\ldots,m\}:\ p_{(k)}\le k\alpha/m\right)\le\alpha .
 $$
 
-**Open here / 尚未解决**　The draft assumes sufficiently small $\alpha$ and $m\le\alpha^{-9/10}$. It awaits independent review.\
-草稿要求 $\alpha$ 充分小且 $m\le\alpha^{-9/10}$，尚待独立复核。
+**Open here / 尚未解决**　For sufficiently small $\alpha$, the outline treats $m\le\alpha^{-9/10}$. A [supplement](notebook/238-eleven-twelfths.md) proposes $m\le\alpha^{-11/12}$. Both await independent review.\
+要求 $\alpha$ 充分小。五页提纲讨论 $m\le\alpha^{-9/10}$，[补充稿](notebook/238-eleven-twelfths.md)提出 $m\le\alpha^{-11/12}$。两者均待独立复核。
 
 [Audit guide / 复核导读](GUIDE.md) · [References / 文献](REFERENCES.md) · [Initiator’s prompts / 发起人的提示词](PROMPTS.md) · [Catalogue / 总目录](../../CONTENTS.md)
