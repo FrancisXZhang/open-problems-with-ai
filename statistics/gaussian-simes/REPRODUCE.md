@@ -29,5 +29,5 @@ python3 -m pip install -r requirements.txt
 python3 -B replay.py --all
 ~~~
 
-[The runner](replay.py) compares 16 outputs, including twelve historical checks. A mismatch produces a diff and a nonzero exit code. The eight current algebraic queries cover specific inequalities. The probability arguments still need independent review.\
-完整复算比较 16 份记录，其中 12 份是历史检查。若不匹配，程序会显示差异并返回非零退出码。本版八项代数检查只覆盖指定不等式，概率论证明仍待独立复核。
+[The runner](replay.py) compares 17 outputs, including the [weak-correlation supplement](notebook/results/growing-order-checks.txt) and twelve historical checks. A mismatch produces a diff and a nonzero exit code. The eight current algebraic queries cover specific inequalities. The probability arguments still need independent review.\
+完整复算比较 17 份记录，包含[弱相关补充检查](notebook/checks/audit_growing_order.py)及 12 份历史检查。若不匹配，程序会显示差异并返回非零退出码。本版八项代数检查只覆盖指定不等式，概率论证明仍待独立复核。

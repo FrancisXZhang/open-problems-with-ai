@@ -2,11 +2,12 @@
 
 [001 · Paper / 英文稿](../../../preprints/001-gaussian-simes/paper.pdf) · [中文证明](228-four-fifths.md) · [Checks / 复算](../REPRODUCE.md)
 
-Start with Note 228. The 228 numbered entries are working notes for a single problem. Earlier estimates may have been revised.\
+Start with Note 228. The 230 numbered entries are working notes for a single problem. Earlier estimates may have been revised.\
 建议从第 228 篇读起。以下是同一课题的工作笔记，后文可能修订早期估计。
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [229](229-growing-order.md) · [230](230-growing-constants.md) | Supplement on weak correlations / 弱相关下的补充结果与显式常数 |
 | [228](228-four-fifths.md) | Current bound and equality criterion / 当前上界与等号条件 |
 | [227](227-all-groups.md) | Simultaneous merging / 同时合并全部近重合组 |
 | [225](225-triangle-cost.md) · [226](226-weak-support.md) | Pair deficits, triples and higher orders / 两项余量、三元组及高阶项 |

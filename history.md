@@ -4,6 +4,11 @@
 
 ## 2026-12-13
 
+**001 · [Weak-correlation supplement / 弱相关补充](statistics/gaussian-simes/notebook/230-growing-constants.md)**
+
+[Notes 229–230](statistics/gaussian-simes/GUIDE.md) give a separate draft with an explicit small-level cutoff for equal weights under a correlation restriction.\
+第 229、230 篇讨论等权且最大绝对相关受限的情形。显式常数只适用于这项补充结果。
+
 **001 · Gaussian Simes · Revision 2 / 第二版**
 
 - [Note 228](statistics/gaussian-simes/notebook/228-four-fifths.md) extends the proposed small-level range to $m\le\alpha^{-4/5}$ and gives a quantitative deficit and equality criterion. The general problem remains open here.

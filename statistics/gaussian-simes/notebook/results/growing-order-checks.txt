@@ -1,0 +1,10 @@
+m 2 sorted cells 6 cutoffs 6 late 0 overflow 2 corner integral 0
+m 3 sorted cells 20 cutoffs 40 late 2 overflow 12 corner integral 0
+m 4 sorted cells 70 cutoffs 210 late 16 overflow 59 corner integral 0
+m 5 sorted cells 252 cutoffs 1008 late 92 overflow 269 corner integral 0
+m 6 sorted cells 924 cutoffs 4620 late 464 overflow 1188 corner integral 0
+m 7 sorted cells 3432 cutoffs 20592 late 2186 overflow 5139 corner integral 0
+m 8 sorted cells 12870 cutoffs 90090 late 9888 overflow 21937 corner integral 0
+m 9 sorted cells 48620 cutoffs 388960 late 43556 overflow 92749 corner integral 0
+total cells and cutoffs 66194 505526
+graphs on six labelled vertices 32768

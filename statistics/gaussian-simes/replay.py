@@ -14,6 +14,7 @@ CORE = [
     ('audit_four_fifths_sets.py', 'four-fifths-sets-checks.txt'),
 ]
 EXTRA = [
+    ('audit_growing_order.py', 'growing-order-checks.txt'),
     ('audit_halfplus_triples.py', 'halfplus-triples-checks.txt'),
     ('audit_halfplus.py', 'halfplus-checks.txt'),
     ('audit_selective_triples.py', 'selective-triples-checks.txt'),

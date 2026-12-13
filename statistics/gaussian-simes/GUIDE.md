@@ -20,3 +20,14 @@ Equal weights give the ordinary Simes event with $m\le\alpha^{-4/5}$. Neither co
 6. Return to [Note 228, Section 3](notebook/228-four-fifths.md) to translate the two deficits back to the original correlations.
 
 The interval computation covers continuous boxes. The set tests cover specific finite inputs. The SMT-LIB file checks eight real-algebra statements. The analytic proof still awaits independent review.
+
+## Separate result for weak correlations
+
+[Note 229](notebook/229-growing-order.md) selects the truncation order using the average squared correlation. [Note 230](notebook/230-growing-constants.md) tracks constants. For equal weights write $A=\log(1/\alpha)$, $L=\log(m/\alpha)$, $\mu=\max_{i\ne j}|\rho_{ij}|$ and $\eta=m^{-2}\sum_{i\ne j}\rho_{ij}^2$. The separate draft proposes
+
+$$
+ A\ge1000,\qquad \mu L\le\frac{A^2}{1000(A+\log L)}
+ \quad\Longrightarrow\quad F\le\alpha-\frac{\alpha^2 L\eta}{400}.
+$$
+
+Here $F$ denotes the Simes rejection probability. The estimate applies to any finite number of tests under the stated correlation bound. Its explicit cutoff applies only to this supplement. Check the corner subtraction in the density integral and the count of matchings when sampling indices with replacement. [Finite checks](notebook/checks/audit_growing_order.py) cover integer configurations only.
