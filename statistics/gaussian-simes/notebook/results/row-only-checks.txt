@@ -1,0 +1,4 @@
+parameter choices 25
+radial intervals, including empty ones 28561
+small-set comparisons, differences, mixed witnesses, other witnesses 67392 14388 14142 246
+pair replacements on the projective circle 14641

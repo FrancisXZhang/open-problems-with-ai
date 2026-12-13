@@ -1,0 +1,5 @@
+samples, nonzero coefficients, witnesses, choices, positive losses 38672 798 3698 1684 432
+root and weight bounds 9057
+factorial comparisons 3945
+singular Gram off-diagonals 4/5 4/5 7/25
+distinct optimizing representations 2

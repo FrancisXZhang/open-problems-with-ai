@@ -27,27 +27,28 @@
     #text(size:16pt,weight:"bold")[The two-sided Gaussian Simes inequality]
     #linebreak()
     #text(size:12pt)[双侧高斯 Simes 不等式]
-    #v(5pt)
+    #v(3pt)
     Can a collection of two-sided Gaussian tests reject too often under the global null? Let $Z$ have standard normal marginals and any joint Gaussian law. Sort $p_i = 2 Phi(-abs(Z_i))$ in increasing order. The question is whether
     $ Pr( exists k in {1, dots, m} : p_((k)) <= (k alpha) / m ) <= alpha $
     holds for every finite $m$, every $0 < alpha < 1$ and every correlation matrix, including singular ones.
 
     所有原假设都成立时，合并多个双侧高斯检验，误报概率会超过名义水平吗？允许任意正负相关，也允许相关矩阵奇异。
-    #v(13pt)
+    #v(8pt)
     *Partial results* #h(3pt) #label[局部结论 · 待独立复核]
 
     Let $sigma_(i j)=sqrt(1-rho_(i j)^2)$. Each row gives a proposed sufficient condition for small $alpha$. The cutoff is unknown.
 
     以下条件满足一项即可。均要求 $alpha$ 充分小，尚无显式起点。
-    #v(5pt)
+    #v(3pt)
     #set text(size:12pt)
-    #grid(columns:(.89fr,1.12fr),column-gutter:8pt,row-gutter:12pt,align:(left+horizon,left+horizon),
+    #grid(columns:(.89fr,1.12fr),column-gutter:8pt,row-gutter:9pt,align:(left+horizon,left+horizon),
       url(stats+"notebook/262-267/267-two-pass.md")[Any correlation / 任意相关], [$m<=alpha^(-19/20)$],
       url(stats+"notebook/243-separated.md")[Separation / 方向分离], [$m<=alpha^(-21/20), quad sigma_(i j)>=alpha^(1/500) " for " i!=j$],
       url(stats+"notebook/277-282/README.md")[Unequal groups / 不等组重], [#text(size:10.7pt)[$m<=alpha^(-L), quad "fixed" L>=1$ #linebreak() Row and eigenvalue bounds after merging #linebreak() 合并后另需满足行与特征值条件]],
+      url(stats+"notebook/283-287/README.md")[Row bound / 逐行条件], [#text(size:10.7pt)[$m<=alpha^(-L), quad "fixed" L>=1$ #linebreak() Bound on large correlations in each row #linebreak() 每行较大相关的平方和有界]],
       url(stats+"notebook/262-267/README.md")[Local weight / 邻域总权重], [$min_i abs({j:sigma_(i j)<=10^(-4)}) >= m alpha^(19/20)$])
     #set text(size:12.1pt)
-    #v(13pt)
+    #v(8pt)
     #label[Supporting material / 核验材料]
     #linebreak()
     #url(base+"/blob/main/preprints/001-gaussian-simes/five-percent.pdf")[5% example / 一页算例] #h(3pt) One model with 1,001 tests and three directions. The general question remains open here.

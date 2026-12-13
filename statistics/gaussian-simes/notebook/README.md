@@ -7,6 +7,7 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [283–287](283-287/) | Singular and nearly repeated tests / 奇异与近乎重复的检验 |
 | [277–282](277-282/) | Moving thresholds and arbitrary multiplicities / 移动门槛与任意复制比例 |
 | [268–276](268-276/) | Unequal weights, overlapping events and a 5% example / 不等权重、重复过线与 5% 算例 |
 | [262–267](262-267/) | Two counts for the $19/20$ exponent / 两轮计数与 $19/20$ 指数 |

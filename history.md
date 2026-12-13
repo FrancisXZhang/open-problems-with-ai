@@ -4,6 +4,11 @@
 
 ## 2026-12-13
 
+**001 · [A row bound / 逐行条件](statistics/gaussian-simes/notebook/283-287/)**
+
+For equally weighted tests and any fixed polynomial growth rate, the draft allows singular matrices and arbitrarily close directions under a bound on large correlations in each row.\
+第 283 至 287 篇的等权结论允许奇异与任意接近重合。仍要求水平充分小，并限制每行较大相关的平方和。
+
 **001 · [Repeated tests / 重复检验](statistics/gaussian-simes/notebook/277-282/)**
 
 The new draft allows any fixed exponent $L\ge1$ in $n\le\alpha^{-L}$, with arbitrary multiplicities. It retains row and eigenvalue conditions after merging and requires sufficiently small $\alpha$.\

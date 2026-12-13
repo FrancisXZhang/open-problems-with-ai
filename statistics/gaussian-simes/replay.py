@@ -80,6 +80,12 @@ QUERIES = [
     ('audit_query_derivatives.py', 'query-derivatives-checks.txt'),
     ('audit_query_geometry.py', 'query-geometry-checks.txt'),
 ]
+SINGULAR = [
+    ('audit_pivotal_sets.py', 'pivotal-sets-checks.txt'),
+    ('singular-components.smt2', 'singular-components-checks.txt'),
+    ('audit_row_only.py', 'row-only-checks.txt'),
+    ('row-blocks.smt2', 'row-blocks-checks.txt'),
+]
 FORMAL = [
     ('slack-lemmas.smt2', 'slack-lemmas-checks.txt'),
     ('nine-tenths-lemmas.smt2', 'nine-tenths-lemmas-checks.txt'),
@@ -120,6 +126,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--all',action='store_true',help='include Z3 and historical checks')
     group=parser.add_mutually_exclusive_group()
+    group.add_argument('--singular',action='store_true',help='run the four checks for Notes 283–287')
     group.add_argument('--queries',action='store_true',help='run the two checks for Notes 277–282')
     group.add_argument('--windows',action='store_true',help='run the six checks for Notes 268–276')
     group.add_argument('--example',action='store_true',help='run only the 5 percent example in Note 276')
@@ -130,10 +137,12 @@ def main():
     group.add_argument('--supplement',action='store_true',help='run only the five checks for Notes 236–238')
     parser.add_argument('--z3',action='store_true',help='include the 14 real-algebra checks for Note 250')
     args=parser.parse_args()
-    if (args.supplement or args.separated or args.anchor or args.neighborhood or args.two_pass or args.windows or args.example or args.queries) and (args.z3 or args.all):
-        parser.error('Use --queries, --windows, --example, --two-pass, --neighborhood, --anchor, --supplement or --separated alone, or --all for the full archive.')
+    if (args.supplement or args.separated or args.anchor or args.neighborhood or args.two_pass or args.windows or args.example or args.queries or args.singular) and (args.z3 or args.all):
+        parser.error('Use --singular, --queries, --windows, --example, --two-pass, --neighborhood, --anchor, --supplement or --separated alone, or --all for the full archive.')
     selected = CORE
-    if args.queries:
+    if args.singular:
+        selected = SINGULAR
+    elif args.queries:
         selected = QUERIES
     elif args.windows:
         selected = WINDOWS
@@ -153,7 +162,7 @@ def main():
     if args.z3 or args.all:
         tasks.append(FORMAL[0])
     if args.all:
-        tasks.extend(FORMAL[1:] + REVISION3 + SUPPLEMENT + SEPARATED + ANCHOR + NEIGHBORHOOD + TWO_PASS + WINDOWS + QUERIES + EXTRA)
+        tasks.extend(FORMAL[1:] + REVISION3 + SUPPLEMENT + SEPARATED + ANCHOR + NEIGHBORHOOD + TWO_PASS + WINDOWS + QUERIES + SINGULAR + EXTRA)
     with tempfile.TemporaryDirectory(prefix='simes-') as tmp:
         for item in tasks:
             replay(*item, tmp)
