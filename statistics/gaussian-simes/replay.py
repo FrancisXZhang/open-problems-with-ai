@@ -50,6 +50,11 @@ SEPARATED = [
     ('audit_local_star_sets.py', 'local-star-sets-checks.txt'),
     ('audit_group_shares.py', 'group-shares-checks.txt'),
 ]
+ANCHOR = [
+    ('audit_anchor_gap.py', 'anchor-gap-checks.txt'),
+    ('audit_anchor_sets.py', 'anchor-sets-checks.txt'),
+    ('anchor-lemmas.smt2', 'anchor-lemmas-checks.txt'),
+]
 FORMAL = [
     ('slack-lemmas.smt2', 'slack-lemmas-checks.txt'),
     ('nine-tenths-lemmas.smt2', 'nine-tenths-lemmas-checks.txt'),
@@ -90,18 +95,25 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--all',action='store_true',help='include Z3 and historical checks')
     group=parser.add_mutually_exclusive_group()
+    group.add_argument('--anchor',action='store_true',help='run only the three checks for Notes 251–255')
     group.add_argument('--separated',action='store_true',help='run only the four checks for Notes 240–246')
     group.add_argument('--supplement',action='store_true',help='run only the five checks for Notes 236–238')
     parser.add_argument('--z3',action='store_true',help='include the 14 real-algebra checks for Note 250')
     args=parser.parse_args()
-    if (args.supplement or args.separated) and (args.z3 or args.all):
-        parser.error('Use --supplement or --separated alone, or --all for the full archive.')
-    selected=SEPARATED if args.separated else SUPPLEMENT if args.supplement else CORE
-    tasks=selected.copy()
+    if (args.supplement or args.separated or args.anchor) and (args.z3 or args.all):
+        parser.error('Use --anchor, --supplement or --separated alone, or --all for the full archive.')
+    selected = CORE
+    if args.anchor:
+        selected = ANCHOR
+    elif args.separated:
+        selected = SEPARATED
+    elif args.supplement:
+        selected = SUPPLEMENT
+    tasks = selected.copy()
     if args.z3 or args.all:
         tasks.append(FORMAL[0])
     if args.all:
-        tasks.extend(FORMAL[1:] + REVISION3 + SUPPLEMENT + SEPARATED + EXTRA)
+        tasks.extend(FORMAL[1:] + REVISION3 + SUPPLEMENT + SEPARATED + ANCHOR + EXTRA)
     with tempfile.TemporaryDirectory(prefix='simes-') as tmp:
         for item in tasks:
             replay(*item, tmp)

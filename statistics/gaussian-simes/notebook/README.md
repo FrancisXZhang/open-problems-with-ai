@@ -2,11 +2,12 @@
 
 [001 · Paper / 英文稿](../../../preprints/001-gaussian-simes/paper.pdf) · [中文证明](250-fourteen-fifteenths.md) · [Checks / 复算](../REPRODUCE.md)
 
-Start with Note 250. The 250 numbered entries are working notes for a single problem. Earlier estimates may have been revised.\
+Start with Note 250. All numbered entries are working notes for a single problem. Earlier estimates may have been revised.\
 建议从第 250 篇读起。以下是同一课题的工作笔记，后文可能修订早期估计。
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [251–255](251-255/) | Nearly identical tests and a limit of the triple estimate / 近重合检验组与三元组估计的限制 |
 | [250](250-fourteen-fifteenths.md) · [249](249-deficit-split.md) · [248](248-two-neighbor-classes.md) | Revision 4, two neighbor sets and the pair deficit / 第四版、两批邻居与两项余量 |
 | [247](247-necessary-concentration.md) · [246](246-group-range.md) · [245](245-cluster-weak.md) · [244](244-cluster-shares.md) | Local shares within groups / 保留组内坐标的局部份额 |
 | [243](243-separated.md) · [242](242-star-errors.md) · [241](241-star-decomposition.md) · [240](240-local-row-count.md) | Local shares with separated directions / 方向有间隔时的局部份额 |

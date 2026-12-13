@@ -32,6 +32,7 @@ python3 -m venv .venv
 python3 -m pip install -r requirements.txt
 python3 -B replay.py --supplement
 python3 -B replay.py --separated
+python3 -B replay.py --anchor
 python3 -B replay.py --all
 ~~~
 
@@ -56,5 +57,14 @@ Use `--separated` for [Note 243](notebook/243-separated.md) and [Note 246](noteb
 | [Sample decomposition / 样本分解](notebook/checks/audit_local_star_sets.py) | [Finite cases / 有限枚举](notebook/results/local-star-sets-checks.txt) |
 | [Group comparisons / 按组比较](notebook/checks/audit_group_shares.py) | [Finite cases and scalar bounds / 枚举与标量界](notebook/results/group-shares-checks.txt) |
 
-[The runner](replay.py) compares 36 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 36 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+Use `--anchor` for [Notes 251–255](notebook/251-255/). The checks cover selected exponents, set comparisons and real algebra.\
+第 251 至 255 篇的检查覆盖部分幂次、子集比较和实代数步骤。
+
+| Groups / 分组 | Output / 记录 |
+| --- | --- |
+| [Rational bounds / 有理区间](notebook/checks/audit_anchor_gap.py) | [Exponents / 幂次](notebook/results/anchor-gap-checks.txt) |
+| [Subset comparisons / 子集比较](notebook/checks/audit_anchor_sets.py) | [108,555 cases / 组](notebook/results/anchor-sets-checks.txt) |
+| [Real algebra / 实代数](notebook/anchor-lemmas.smt2) | [12 × unsat](notebook/results/anchor-lemmas-checks.txt) |
+
+[The runner](replay.py) compares 39 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 39 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

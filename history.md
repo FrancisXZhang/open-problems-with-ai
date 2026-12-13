@@ -4,6 +4,11 @@
 
 ## 2026-12-13
 
+**001 · [Groups of nearly identical tests / 近重合检验组](statistics/gaussian-simes/notebook/251-255/)**
+
+Notes 251–255 examine a limit of the triple estimate and propose a separate bound for tightly grouped tests with a small total weight outside the groups.\
+第 251 至 255 篇给出三元组估计失效的例子，并在特定分组条件下允许任意有限项数。仍要求水平充分小，待独立复核。
+
 **001 · [Gaussian Simes · Revision 4 / 第四版](preprints/001-gaussian-simes/paper.pdf)**
 
 [Note 250](statistics/gaussian-simes/notebook/250-fourteen-fifteenths.md) proposes $m\le\alpha^{-14/15}$ for sufficiently small $\alpha$ and arbitrary correlations. It uses a new count of edges between two sets of neighbors and separates cases by the pair deficit.\

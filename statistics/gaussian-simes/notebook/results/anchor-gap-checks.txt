@@ -1,0 +1,7 @@
+center and light in ('2.000027', '2.000028')
+two lights in ('2.000058', '2.000059')
+raw triple sum lower bound exponent in ('1.999897', '1.999898')
+extra mass upper bound exponent in ('2.07878', '2.07879')
+Both example exponent comparisons passed.
+block h 1/100 nu 1 p 57/100 intervals 512 uniform gap > 3/100
+block h 1/10 nu 2 p 59/200 intervals 512 uniform gap > 3/100

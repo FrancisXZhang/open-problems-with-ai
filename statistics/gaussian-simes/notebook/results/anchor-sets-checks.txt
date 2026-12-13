@@ -1,0 +1,7 @@
+95 three-member witnesses with no successful pair or singleton
+weights (5, 1, 1, 1) bulk 1 samples 6561 new 1884 pivots 5640 tied witnesses 0
+weights (2, 1, 2, 1) bulk 2 samples 2401 new 907 pivots 2512 tied witnesses 206
+weights (1, 1, 1, 1, 1) bulk 3 samples 7776 new 2278 pivots 8145 tied witnesses 1469
+weights (3, 2, 1, 1, 1) bulk 3 samples 59049 new 11902 pivots 35425 tied witnesses 5209
+weights (1, 2, 1, 2, 1) bulk 4 samples 32768 new 3753 pivots 7290 tied witnesses 1569
+total samples, new events, pivots, tied witnesses (108555, 20724, 59012, 8453)
