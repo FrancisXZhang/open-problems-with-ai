@@ -23,6 +23,8 @@ The [drafts](statistics/gaussian-simes/) await independent review. The first row
 
 [5% example / 一页算例](preprints/001-gaussian-simes/five-percent.pdf) · [Derivation / 推导](statistics/gaussian-simes/notebook/268-276/276-five-percent.md) · One model with 1,001 tests and three directions. 仅限一个有三个不同方向的具体模型。
 
+[Two averages at 5% / 5% 与两个平均值](statistics/gaussian-simes/notebook/331-339/) · Both sums include the diagonal. 允许正负相关和重复项，维数起点未知。
+
 Dense dependence / 稠密相关 $(i\ne j)$ · [Row counts / 逐行计数](statistics/gaussian-simes/notebook/325-330/) · [5% with $|\rho_{ij}|\le0.60$](statistics/gaussian-simes/notebook/313-318/) · [25% with $|\rho_{ij}|\le0.50$](statistics/gaussian-simes/notebook/305-309/) · Each bound has its own row conditions. 各有逐行条件，维数起点未知。
 
 [Adding tests / 添加检验](statistics/gaussian-simes/notebook/301-304/) · Arbitrary Gaussian extensions of a specified size under subset bounds. 子集相关条件下允许添加限定数量的任意相关高斯检验。

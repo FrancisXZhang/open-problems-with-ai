@@ -4,6 +4,11 @@
 
 ## 2026-12-13
 
+**001 · [Weak and mixed correlations / 弱相关与混合相关](statistics/gaussian-simes/notebook/331-339/)**
+
+Two averages over the correlation matrix give a strict bound for sufficiently large systems. Another result allows unrestricted cross-correlations between two sets of tests subject to positive semidefiniteness.\
+第 339 篇只用两个全矩阵平均值。第 337 篇让两批检验满足不同条件，允许跨组相关。待独立复核。
+
 **001 · [Conditions on the correlation matrix / 从相关矩阵判断](statistics/gaussian-simes/notebook/325-330/)**
 
 A finite threshold bound leads to conditions on row counts and row mean squares. One low-rank family lies outside the earlier residual condition.\

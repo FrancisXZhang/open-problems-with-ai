@@ -1,0 +1,10 @@
+331 finite record comparisons: 157464
+336 G(1.95) in (511761190, 511761191) / 10^10
+332 variance powers: -7/10 -26/25
+332 grid powers: -17/200 -1/40
+335 exact matrix entries with two block sums checked: 53856
+336 minimum leading gap in (1004501128, 1004501129) / 10^10
+337 mixed model identities: 168 finite parameter choices
+338-339: interpolation and saturation exponents passed
+338 exact interpolation, positive monomial degrees: 1176
+339 fourth moment and example counts: passed (9 sizes)
