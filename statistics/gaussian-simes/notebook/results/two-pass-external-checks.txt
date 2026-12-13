@@ -1,0 +1,8 @@
+scale 300000 gamma 285000 cap 291000 delta 1
+size 3 case 0 tau 14700 boxes 3690 tensor 2952 paired 0 min 301
+size 3 case 1 tau 14700 boxes 680 tensor 0 paired 0 min 306
+size 3 case 2 tau 42000 boxes 701 tensor 0 paired 0 min 303
+size 4 case 0 tau 29400 boxes 536 tensor 0 paired 0 min 484
+size 4 case 1 tau 29400 boxes 953 tensor 0 paired 0 min 329
+size 4 case 2 tau 29400 boxes 1815 tensor 0 paired 222 min 308
+size 4 case 3 tau 29400 boxes 4820 tensor 0 paired 2223 min 314

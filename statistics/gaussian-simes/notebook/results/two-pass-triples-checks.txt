@@ -1,0 +1,10 @@
+scale 300000 upper 585000 cap 291000 delta 1 gap 120
+first six masks use the first pass, mask 7 uses the second pass
+mask 1 accepted 531 excluded 1 using triangle 0 by tensor 0 by corners 0 depth 19 gap units 178
+mask 2 accepted 529 excluded 0 using triangle 0 by tensor 0 by corners 0 depth 19 gap units 178
+mask 3 accepted 7108 excluded 6 using triangle 0 by tensor 0 by corners 0 depth 28 gap units 126
+mask 4 accepted 504 excluded 0 using triangle 0 by tensor 0 by corners 0 depth 20 gap units 433
+mask 5 accepted 47765 excluded 7 using triangle 0 by tensor 0 by corners 0 depth 46 gap units 120
+mask 6 accepted 46646 excluded 17 using triangle 0 by tensor 0 by corners 0 depth 46 gap units 120
+mask 7 accepted 1489490 excluded 2307 using triangle 309803 by tensor 79862 by corners 24462 depth 42 gap units 120
+totals 1592573 2338 309803

@@ -1,5 +1,9 @@
 # Auditing the small-level bound
 
+Start with the [two-page addendum](../../preprints/001-gaussian-simes/two-passes.pdf) and the [review order for Notes 262–267](notebook/262-267/). The earlier guide below covers the $14/15$ exponent.
+
+## Revision 4
+
 [English outline](../../preprints/001-gaussian-simes/paper.pdf) · [Chinese proof draft](notebook/250-fourteen-fifteenths.md) · [Checks](REPRODUCE.md) · [References](REFERENCES.md)
 
 The draft proposes absolute constants $\alpha_0,c>0$. Write $a=\Phi^{-1}(1-\alpha/2)$. Under a centered Gaussian law with unit marginal variances, let $F$ be the probability that some nonempty set has every two-sided p-value at most $\alpha$ times its total weight. When the weights sum to one, each is at least $\alpha^{14/15}$ and $0<\alpha\le\alpha_0$, the proposed estimate is
@@ -10,7 +14,7 @@ $$
 
 Equal weights give the ordinary Simes event with $m\le\alpha^{-14/15}$. Neither constant is numerical. This does not settle arbitrary dimensions at a fixed testing level.
 
-## Review order
+### Review order
 
 1. [Note 250](notebook/250-fourteen-fifteenths.md) states the result. Only the original system is assumed close to equality. [Notes 217](notebook/217-standalone.md) and [221](notebook/221-group-count.md) give the local estimates used to group nearly identical directions. [Note 232](notebook/232-two-threshold-count.md) controls the number of strong pairs using two thresholds.
 2. [Note 248](notebook/248-two-neighbor-classes.md) supplements [the previous triple estimates](notebook/233-triple-tilts.md). For two classes of neighbors of one coordinate, Cauchy–Schwarz on even tensor powers bounds the cross count by two sums of moments. Each sum must retain a full factor of the pair deficit. The logarithm table and the concavity argument for checking corners are separate checks.

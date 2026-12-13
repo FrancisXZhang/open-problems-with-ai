@@ -1,0 +1,22 @@
+weights (15, 4, 2) extra 0 samples 4096
+weights (15, 4, 2) extra 1 samples 4096
+weights (8, 6, 4) extra 0 samples 4096
+weights (8, 6, 4) extra 1 samples 4096
+weights (14, 7, 3, 2) extra 0 samples 262144
+weights (14, 7, 3, 2) extra 1 samples 262144
+weights (2, 2, 2, 2, 2) extra 0 samples 248832
+weights (2, 2, 2, 2, 2) extra 1 samples 248832
+good leaders 247216
+large pair failed 67072
+large single 118784
+paid pair 33536
+positive good leaders 138317
+positive large pair failed 48990
+positive large single 36864
+positive spread 65584
+positive three singles 105438
+positive two singles 48153
+spread 321858
+three singles 111246
+two singles 138624
+all samples 1038336

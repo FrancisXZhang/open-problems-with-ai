@@ -1,6 +1,6 @@
 # Reproduction / 复算
 
-[001 · Paper / 英文稿](../../preprints/001-gaussian-simes/paper.pdf) · [中文证明](notebook/250-fourteen-fifteenths.md) · [Programs / 程序](notebook/checks/) · [Logs / 输出](notebook/results/)
+[001 · Revision 4 / 第四版](../../preprints/001-gaussian-simes/paper.pdf) · [中文证明](notebook/250-fourteen-fifteenths.md) · [Programs / 程序](notebook/checks/) · [Logs / 输出](notebook/results/)
 
 From the repository root, use Python 3 and a C++17 compiler. Set the environment variable `CXX` to the compiler executable if it is not named `c++`. The default run uses Python’s standard library and a temporary directory for the compiled check.\
 从仓库根目录执行。基础复算使用 Python 3 标准库与 C++17 编译器。编译器命令默认为 `c++`，也可以用环境变量 `CXX` 指定。临时文件会自动清理。
@@ -20,6 +20,24 @@ python3 -B replay.py
 
 The first three rows run by default. With Z3 installed, use `--z3` for the first four. The full run includes the alternative grid.\
 基础复算检查前三项。安装 Z3 后可用 `--z3` 检查前四项。完整复算包含第五项。
+
+## Two passes / 两轮计数
+
+To check [Notes 262–267](notebook/262-267/), run the command below from the project directory with Python 3, Z3 on the command path and a C++17 compiler supporting the 128-bit integer extension. See the environment setup below if needed.\
+在项目目录运行以下命令。需要 Python 3、可执行的 Z3 和支持 128 位整数扩展的 C++17 编译器。环境安装步骤见下节。
+
+~~~sh
+python3 -B replay.py --two-pass
+~~~
+
+| Check / 检查 | Output / 记录 |
+| --- | --- |
+| [Scalar bounds / 标量比较](notebook/checks/audit_two_pass_bounds.py) | [Rational bounds / 有理数界](notebook/results/two-pass-bounds-checks.txt) |
+| [Sets / 集合](notebook/checks/audit_two_pass_sets.py) | [1,038,336 cases / 组](notebook/results/two-pass-sets-checks.txt) |
+| [Triples / 三元组](notebook/checks/audit_two_pass_triples.cpp) | [Seven edge patterns / 七种边标记](notebook/results/two-pass-triples-checks.txt) |
+| [External neighbors / 外部邻居](notebook/checks/audit_two_pass_external.cpp) | [Seven cases / 七个分支](notebook/results/two-pass-external-checks.txt) |
+| [Logarithms / 对数](notebook/checks/audit_two_pass_logs.py) | [Two tables / 两份区间表](notebook/results/two-pass-logs-checks.txt) |
+| [Real algebra / 实代数](notebook/two-pass-lemmas.smt2) | [16 × unsat](notebook/results/two-pass-lemmas-checks.txt) |
 
 ## Extended checks / 扩展检查
 
@@ -76,5 +94,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 42 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 42 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 48 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 48 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

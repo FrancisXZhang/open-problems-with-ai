@@ -1,0 +1,53 @@
+scale 360000000 delta 1200 cutoff 240
+row r bounds, t cap, boxes, minimum in grid units 0 187200000 349200000 4665 3600227
+row r bounds, t cap, boxes, minimum in grid units 180000000 349200000 349200000 53686 -1799987
+row r bounds, t cap, boxes, minimum in grid units 0 349200000 1200 98 3714110
+size 5 z intervals 7 lower bound 2387182
+size 6 z intervals 5 lower bound 3564563
+size 7 z intervals 3 lower bound 5511297
+size 8 z intervals 3 lower bound 16093825
+size 9 z intervals 3 lower bound 26673953
+size 10 z intervals 2 lower bound 3680475
+size 11 z intervals 2 lower bound 18509677
+size 12 z intervals 2 lower bound 8812800
+size 13 z intervals 2 lower bound 26781600
+size 14 z intervals 2 lower bound 44748000
+size 15 z intervals 1 lower bound 17136812
+size 16 z intervals 1 lower bound 34810469
+size 17 z intervals 1 lower bound 52481726
+size 18 z intervals 1 lower bound 70150583
+size 19 z intervals 1 lower bound 87817040
+size 20 z intervals 1 lower bound 105481097
+size 21 z intervals 1 lower bound 123142754
+median upper quantile 49/25 > 1951/1000
+median exponent margin 99996099/200000000000 > 3/100000
+degree beyond extended cutoff 1/57 > 1/100
+upper residual gate for large correlations 29/1000 > 7/250
+separation 19/985 > 1/100
+far weight 199/200 > 951/1000
+outside using row loss 3999/100000 > 3/100
+representative cap 1951609/1000000 > 39/20
+empty retained set 399/200 > 124609/62500
+residual gate 3/100 > 3/200
+residual with row gain 2098007/300001000 > 1/200
+first pass weak pairs 3749/75000 > 1/1000
+first pass strong pairs 7/200 > 1/1000
+absolute cost of weak triples 49961/1000000 > 49/1000
+coarse count to refined count 39/1000 > 1/100
+opposite first range 2/300001 > 1/200000
+opposite second range 2/3 > 1/100
+squared threshold for row count 1/250000 > 1/300000
+two light diagonal 4119/6500 > 119/200
+tensor interval 9/1000000 > 1/300000
+strong pair increment 9/200 > 1/25
+weak tuple increment 49987/1000000 > 1/25
+large set with one interval 53796537/6004780 > 8
+weak tuple signed 67601/1500000 > 1/25
+separated outside 7497/50000 > 1/10
+external at large orders 2423/50000 > 1/25
+four weak vertices 2499/25000 > 49/500
+five or more weak vertices 2249/15000 > 7/50
+large tail 1 11736199/3002390 > 1
+large tail 2 19/10 > 1
+small perturbations 343/20 > 1001/1000
+All selected scalar bounds passed.

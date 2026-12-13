@@ -4,6 +4,11 @@
 
 ## 2026-12-13
 
+**001 · [Two passes / 两轮计数](statistics/gaussian-simes/notebook/262-267/) · [PDF](preprints/001-gaussian-simes/two-passes.pdf)**
+
+For sufficiently small $\alpha$, Notes 262–267 propose $m\le\alpha^{-19/20}$ for arbitrary correlations. The argument also extends the local weight condition. Six checks accompany the draft.\
+第 262 至 267 篇将任意相关下的维数指数从 $14/15$ 提高到 $19/20$，并放宽邻域总权重条件。仍要求水平充分小，证明待独立复核。
+
 **001 · [Local weight / 邻域总权重](statistics/gaussian-simes/notebook/256-261/)**
 
 Notes 256–261 extend the small-level draft to systems where each test has enough weight nearby. Three checks accompany the argument.\

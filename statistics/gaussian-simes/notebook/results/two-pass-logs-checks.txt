@@ -1,0 +1,8 @@
+audit_two_pass_triples.cpp
+verified logarithm intervals 300000
+largest table width in units of 1e-9 2000
+largest check width in units of 1e-21 1204529
+audit_two_pass_external.cpp
+verified logarithm intervals 300000
+largest table width in units of 1e-9 2000
+largest check width in units of 1e-21 1204529

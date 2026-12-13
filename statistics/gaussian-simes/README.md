@@ -1,6 +1,6 @@
 # 001 · 双侧高斯 Simes 不等式
 
-[Paper / 英文稿](../../preprints/001-gaussian-simes/paper.pdf) · [中文证明](notebook/250-fourteen-fifteenths.md) · [Checks / 复算](REPRODUCE.md) · [Notes / 笔记](notebook/)
+[Outline / 英文提纲](../../preprints/001-gaussian-simes/two-passes.pdf) · [中文证明](notebook/262-267/267-two-pass.md) · [Checks / 复算](REPRODUCE.md) · [Notes / 笔记](notebook/)
 
 Let $Z\sim N_m(0,R)$, with $R$ any correlation matrix, possibly singular. Set $p_i=2\Phi(-|Z_i|)$ and sort in increasing order. Does the following hold for every finite $m$ and every $0<\alpha<1$?
 
@@ -15,9 +15,9 @@ $$
 
 | Draft / 稿件 | Range / 维数 | Assumption / 相关条件 |
 | --- | --- | --- |
-| [Revision 4 / 第四版](notebook/250-fourteen-fifteenths.md) | $m\le\alpha^{-14/15}$ | Any correlation matrix / 任意相关矩阵 |
+| [Two passes / 两轮计数](notebook/262-267/) | $m\le\alpha^{-19/20}$ | Any correlation matrix / 任意相关矩阵 |
 | [Local shares / 局部份额](notebook/243-separated.md) | $m\le\alpha^{-21/20}$ | $\sqrt{1-\rho_{ij}^2}\ge\alpha^{1/500}$ for $i\ne j$ |
-| [Local weight / 邻域总权重](notebook/256-261/) | Any finite $m$ / 任意有限项数 | $\min_i\sum_{j:\sqrt{1-\rho_{ij}^2}\le10^{-4}} 1\ge m\alpha^{14/15}$ |
+| [Local weight / 邻域总权重](notebook/262-267/267-two-pass.md) | Any finite $m$ / 任意有限项数 | $\min_i\sum_{j:\sqrt{1-\rho_{ij}^2}\le10^{-4}} 1\ge m\alpha^{19/20}$ |
 
 [Grouped coordinates / 成组情形](notebook/246-group-range.md) · See the conditions on group weights and distances. 另需组重及组内外距离条件。
 

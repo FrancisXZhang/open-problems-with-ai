@@ -1,12 +1,13 @@
 # Research notes / 研究笔记
 
-[001 · Paper / 英文稿](../../../preprints/001-gaussian-simes/paper.pdf) · [中文证明](250-fourteen-fifteenths.md) · [Checks / 复算](../REPRODUCE.md)
+[001 · Outline / 英文提纲](../../../preprints/001-gaussian-simes/two-passes.pdf) · [中文证明](262-267/267-two-pass.md) · [Checks / 复算](../REPRODUCE.md)
 
-Start with Note 250. All numbered entries are working notes for a single problem. Earlier estimates may have been revised.\
-建议从第 250 篇读起。以下是同一课题的工作笔记，后文可能修订早期估计。
+Start with Note 267. All numbered entries are working notes for a single problem. Earlier estimates may have been revised.\
+建议从第 267 篇读起。以下是同一课题的工作笔记，后文可能修订早期估计。
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [262–267](262-267/) | Two counts for the $19/20$ exponent / 两轮计数与 $19/20$ 指数 |
 | [256–261](256-261/) | A minimum total weight in each neighborhood / 每个邻域的总权重下界 |
 | [251–255](251-255/) | Nearly identical tests and a limit of the triple estimate / 近重合检验组与三元组估计的限制 |
 | [250](250-fourteen-fifteenths.md) · [249](249-deficit-split.md) · [248](248-two-neighbor-classes.md) | Revision 4, two neighbor sets and the pair deficit / 第四版、两批邻居与两项余量 |

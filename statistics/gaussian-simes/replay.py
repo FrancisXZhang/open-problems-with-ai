@@ -60,6 +60,14 @@ NEIGHBORHOOD = [
     ('audit_neighborhood_sets.py', 'neighborhood-sets-checks.txt'),
     ('neighborhood-lemmas.smt2', 'neighborhood-lemmas-checks.txt'),
 ]
+TWO_PASS = [
+    ('audit_two_pass_bounds.py', 'two-pass-bounds-checks.txt'),
+    ('audit_two_pass_sets.py', 'two-pass-sets-checks.txt'),
+    ('audit_two_pass_triples.cpp', 'two-pass-triples-checks.txt'),
+    ('audit_two_pass_external.cpp', 'two-pass-external-checks.txt'),
+    ('audit_two_pass_logs.py', 'two-pass-logs-checks.txt'),
+    ('two-pass-lemmas.smt2', 'two-pass-lemmas-checks.txt'),
+]
 FORMAL = [
     ('slack-lemmas.smt2', 'slack-lemmas-checks.txt'),
     ('nine-tenths-lemmas.smt2', 'nine-tenths-lemmas-checks.txt'),
@@ -100,16 +108,19 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--all',action='store_true',help='include Z3 and historical checks')
     group=parser.add_mutually_exclusive_group()
+    group.add_argument('--two-pass',action='store_true',help='run only the six checks for Notes 262–267')
     group.add_argument('--neighborhood',action='store_true',help='run only the three checks for Notes 256–261')
     group.add_argument('--anchor',action='store_true',help='run only the three checks for Notes 251–255')
     group.add_argument('--separated',action='store_true',help='run only the four checks for Notes 240–246')
     group.add_argument('--supplement',action='store_true',help='run only the five checks for Notes 236–238')
     parser.add_argument('--z3',action='store_true',help='include the 14 real-algebra checks for Note 250')
     args=parser.parse_args()
-    if (args.supplement or args.separated or args.anchor or args.neighborhood) and (args.z3 or args.all):
-        parser.error('Use --neighborhood, --anchor, --supplement or --separated alone, or --all for the full archive.')
+    if (args.supplement or args.separated or args.anchor or args.neighborhood or args.two_pass) and (args.z3 or args.all):
+        parser.error('Use --two-pass, --neighborhood, --anchor, --supplement or --separated alone, or --all for the full archive.')
     selected = CORE
-    if args.neighborhood:
+    if args.two_pass:
+        selected = TWO_PASS
+    elif args.neighborhood:
         selected = NEIGHBORHOOD
     elif args.anchor:
         selected = ANCHOR
@@ -121,7 +132,7 @@ def main():
     if args.z3 or args.all:
         tasks.append(FORMAL[0])
     if args.all:
-        tasks.extend(FORMAL[1:] + REVISION3 + SUPPLEMENT + SEPARATED + ANCHOR + NEIGHBORHOOD + EXTRA)
+        tasks.extend(FORMAL[1:] + REVISION3 + SUPPLEMENT + SEPARATED + ANCHOR + NEIGHBORHOOD + TWO_PASS + EXTRA)
     with tempfile.TemporaryDirectory(prefix='simes-') as tmp:
         for item in tasks:
             replay(*item, tmp)
