@@ -80,6 +80,10 @@ QUERIES = [
     ('audit_query_derivatives.py', 'query-derivatives-checks.txt'),
     ('audit_query_geometry.py', 'query-geometry-checks.txt'),
 ]
+RESIDUAL = [
+    ('check_residual_ranks.py', 'residual-ranks-checks.txt'),
+    ('residual-ranks.smt2', 'residual-ranks-algebra.txt'),
+]
 TRANSFER = [
     ('check_terminal_transfer.py', 'terminal-transfer-checks.txt'),
     ('terminal-transfer.smt2', 'terminal-transfer-algebra.txt'),
@@ -197,6 +201,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--all',action='store_true',help='include Z3 and historical checks')
     group=parser.add_mutually_exclusive_group()
+    group.add_argument('--residual',action='store_true',help='run the two local checks for Notes 362–369')
     group.add_argument('--transfer',action='store_true',help='run the two local checks for Notes 355–361')
     group.add_argument('--flat',action='store_true',help='run the four local checks for Notes 340–354')
     group.add_argument('--slices',action='store_true',help='run the two local checks for Notes 331–339')
@@ -218,10 +223,12 @@ def main():
     group.add_argument('--supplement',action='store_true',help='run only the five checks for Notes 236–238')
     parser.add_argument('--z3',action='store_true',help='include the 14 real-algebra checks for Note 250')
     args=parser.parse_args()
-    if (args.supplement or args.separated or args.anchor or args.neighborhood or args.two_pass or args.windows or args.example or args.queries or args.singular or args.growth or args.rows or args.dense or args.factors or args.shift or args.close or args.horizon or args.slices or args.flat or args.transfer) and (args.z3 or args.all):
-        parser.error('Use --transfer, --flat, --slices, --horizon, --close, --shift, --factors, --dense, --rows, --growth, --singular, --queries, --windows, --example, --two-pass, --neighborhood, --anchor, --supplement or --separated alone, or --all for the full archive.')
+    if (args.supplement or args.separated or args.anchor or args.neighborhood or args.two_pass or args.windows or args.example or args.queries or args.singular or args.growth or args.rows or args.dense or args.factors or args.shift or args.close or args.horizon or args.slices or args.flat or args.transfer or args.residual) and (args.z3 or args.all):
+        parser.error('Use --residual, --transfer, --flat, --slices, --horizon, --close, --shift, --factors, --dense, --rows, --growth, --singular, --queries, --windows, --example, --two-pass, --neighborhood, --anchor, --supplement or --separated alone, or --all for the full archive.')
     selected = CORE
-    if args.transfer:
+    if args.residual:
+        selected = RESIDUAL
+    elif args.transfer:
         selected = TRANSFER
     elif args.flat:
         selected = FLAT
@@ -263,7 +270,7 @@ def main():
     if args.z3 or args.all:
         tasks.append(FORMAL[0])
     if args.all:
-        tasks.extend(FORMAL[1:] + REVISION3 + SUPPLEMENT + SEPARATED + ANCHOR + NEIGHBORHOOD + TWO_PASS + WINDOWS + QUERIES + SINGULAR + GROWTH + ROWS + DENSE + FACTORS + SHIFT + CLOSE + HORIZON + SLICES + FLAT + TRANSFER + EXTRA)
+        tasks.extend(FORMAL[1:] + REVISION3 + SUPPLEMENT + SEPARATED + ANCHOR + NEIGHBORHOOD + TWO_PASS + WINDOWS + QUERIES + SINGULAR + GROWTH + ROWS + DENSE + FACTORS + SHIFT + CLOSE + HORIZON + SLICES + FLAT + TRANSFER + RESIDUAL + EXTRA)
     with tempfile.TemporaryDirectory(prefix='simes-') as tmp:
         for item in tasks:
             replay(*item, tmp)

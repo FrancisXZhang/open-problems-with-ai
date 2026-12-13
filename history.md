@@ -4,6 +4,11 @@
 
 ## 2026-12-13
 
+**001 · [A count of correlated pairs / 相关对的数量](statistics/gaussian-simes/notebook/362-369/)**
+
+For sufficiently large systems with a noise component, the draft gives a sufficient condition on the total number of correlated pairs. Some rows can be independent of every other test.\
+第 368 篇对最小的几个 p 值使用有放回抽样，再估计换回原分布的误差。第 369 篇包含一个奇异矩阵例子。待独立复核。
+
 **001 · [A bounded exponential average / 有界指数平均](statistics/gaussian-simes/notebook/355-361/)**
 
 The draft covers correlations bounded by $C/\log m$ for any fixed $C$ and sufficiently large $m$, uniformly on $0<\alpha\le a<1$ for fixed $a$.\

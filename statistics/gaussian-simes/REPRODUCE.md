@@ -21,6 +21,20 @@ python3 -B replay.py
 The first three rows run by default. With Z3 installed, use `--z3` for the first four. The full run includes the alternative grid.\
 基础复算检查前三项。安装 Z3 后可用 `--z3` 检查前四项。完整复算包含第五项。
 
+## A count of correlated pairs / 相关对的数量
+
+[Notes 362–369](notebook/362-369/) use Python’s standard library and Z3. The checks cover 125,466 bin profiles, finite sampling and stopping identities, and 24 algebraic implications.\
+在项目目录运行。核对 125,466 种分箱配置、有限抽样及停止恒等式和 24 个局部代数蕴含。高斯积分、密度插值及极限估计仍需独立复核。
+
+~~~sh
+python3 -B replay.py --residual
+~~~
+
+| Check / 检查 | Output / 记录 |
+| --- | --- |
+| [Integer and rational checks / 整数与有理数](notebook/checks/check_residual_ranks.py) | [Counts / 计数](notebook/results/residual-ranks-checks.txt) |
+| [Local algebra / 局部代数](notebook/residual-ranks.smt2) | [24 × unsat](notebook/results/residual-ranks-algebra.txt) |
+
 ## A bounded exponential average / 有界指数平均
 
 [Notes 355–361](notebook/355-361/) use the Python standard library and Z3. The checks cover finite score paths, regression identities, rank caps and 24 algebraic implications.\
@@ -300,5 +314,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 87 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 87 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 89 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 89 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

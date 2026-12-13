@@ -1,0 +1,6 @@
+Window powers, truncation gaps and the pair threshold checked exactly
+21760 conditional endpoint switches and excluded-mass bounds
+125466 ordered bin profiles including 35228 strict excesses at the cap
+41090 survival decompositions, tested on every basis vector
+816 three-label count laws versus sampling with replacement
+39 three-direction examples and the sparse-residual exponent
