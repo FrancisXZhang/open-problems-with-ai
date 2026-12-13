@@ -7,6 +7,7 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [297–300](297-300/) | Significance levels and dependence / 显著性水平与相关性 |
 | [292–296](292-296/) | Growing row sums and levels approaching one / 逐行平方和增长与水平趋近 1 |
 | [288–291](288-291/) | Beyond polynomial growth under a row condition / 逐行条件下超过固定多项式的维数 |
 | [283–287](283-287/) | Singular and nearly repeated tests / 奇异与近乎重复的检验 |

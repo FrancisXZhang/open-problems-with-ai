@@ -1,0 +1,6 @@
+R and G slack, largest replacement error -81/2 -99/2 -51
+R interaction, two strong, one strong, shift, weak -85/2 -3 -49 -97/2 -37/2
+minimum spare exponent after absorbing pair costs 1/2
+graphs x nonempty weight vectors 1047552
+positive lower bounds by tuple size 1047552 560979 19568 1008 28
+strict among positive bounds 0 544165 17875 900 25

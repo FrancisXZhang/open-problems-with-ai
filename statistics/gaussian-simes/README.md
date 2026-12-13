@@ -15,7 +15,7 @@ $$
 
 | Draft / 稿件 | Range / 适用范围 | Assumption / 相关条件 |
 | --- | --- | --- |
-| [Growing row sums / 逐行平方和](notebook/292-296/) | $\alpha\le 1-m^{-10^{-6}}$ | $\max_i\sum_{j\ne i}\rho_{ij}^2\le m^{10^{-6}}$ |
+| [Growing row sums / 逐行平方和](notebook/297-300/) | $\alpha\le 1-m^{-1/1500}$ | $\max_i\sum_{j\ne i}\rho_{ij}^2\le m^{1/1500}$ |
 | [Two passes / 两轮计数](notebook/262-267/) | $m\le\alpha^{-19/20}$ | Any correlation matrix / 任意相关矩阵 |
 | [Local shares / 局部份额](notebook/243-separated.md) | $m\le\alpha^{-21/20}$ | $\sqrt{1-\rho_{ij}^2}\ge\alpha^{1/500}$ for $i\ne j$ |
 | [Unequal groups / 不等组重](notebook/277-282/) | $m\le\alpha^{-L}$, fixed / 固定 $L\ge1$ | Row and eigenvalue bounds after merging / 合并后须满足行与谱条件 |

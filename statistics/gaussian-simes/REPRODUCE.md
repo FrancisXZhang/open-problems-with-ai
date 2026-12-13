@@ -23,7 +23,7 @@ The first three rows run by default. With Z3 installed, use `--z3` for the first
 
 ## Growing row sums / 逐行平方和增长
 
-[Notes 292–296](notebook/292-296/) use Python 3 and Z3. The first check below also covers earlier steps used in this argument.\
+[Notes 292–296](notebook/292-296/) and [297–300](notebook/297-300/) use Python 3 and Z3. The first check below also covers earlier steps used in this argument.\
 在项目目录中用 Python 3 和 Z3 复算。第一项核验早期引理中的部分步骤。
 
 ~~~sh
@@ -35,6 +35,8 @@ python3 -B replay.py --rows
 | [Shares and jumps / 份额与跳跃](notebook/checks/audit_energy.py) | [Earlier checks / 早期复算](notebook/results/energy-checks.txt) |
 | [Merging and moving a partner / 合并与残差移动](notebook/checks/audit_moving_partner.py) | [Finite cases / 有限枚举](notebook/results/moving-partner-checks.txt) |
 | [Selected inequalities / 局部不等式](notebook/moving-partner.smt2) | [12 × unsat](notebook/results/moving-partner-algebra.txt) |
+| [Weighted tuples / 带权元组](notebook/checks/audit_compatible_tuples.py) | [Graphs and exponents / 图与指数](notebook/results/compatible-tuples-checks.txt) |
+| [Changing levels / 水平变化](notebook/compatible-tuples.smt2) | [9 × unsat](notebook/results/compatible-tuples-algebra.txt) |
 
 ## Growing dimension / 维数增长
 
@@ -175,5 +177,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 65 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 65 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 67 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 67 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

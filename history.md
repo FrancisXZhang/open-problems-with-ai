@@ -4,6 +4,11 @@
 
 ## 2026-12-13
 
+**001 · [Significance levels and dependence / 显著性水平与相关性](statistics/gaussian-simes/notebook/297-300/)**
+
+For sufficiently large $m$, the common exponent in the row and level bounds increases from $10^{-6}$ to $1/1500$. The cutoff is unknown.\
+第 297 至 300 篇给出逐行平方和与水平范围之间的关系。两者取相同指数时可用 $1/1500$。起点未知，证明待复核。
+
 **001 · [Growing row sums / 逐行平方和可增长](statistics/gaussian-simes/notebook/292-296/)**
 
 The new draft allows both row sums of squared correlations and counts of near copies to grow. Its level ceiling approaches one for sufficiently large dimensions. The cutoff is unknown.\

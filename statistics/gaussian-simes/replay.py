@@ -84,6 +84,8 @@ ROWS = [
     ('audit_energy.py', 'energy-checks.txt'),
     ('audit_moving_partner.py', 'moving-partner-checks.txt'),
     ('moving-partner.smt2', 'moving-partner-algebra.txt'),
+    ('audit_compatible_tuples.py', 'compatible-tuples-checks.txt'),
+    ('compatible-tuples.smt2', 'compatible-tuples-algebra.txt'),
 ]
 GROWTH = [
     ('audit_growing_degree.py', 'growing-degree-checks.txt'),
@@ -135,7 +137,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--all',action='store_true',help='include Z3 and historical checks')
     group=parser.add_mutually_exclusive_group()
-    group.add_argument('--rows',action='store_true',help='run the three checks for Notes 292–296 and their prerequisites')
+    group.add_argument('--rows',action='store_true',help='run the five checks for Notes 292–300 and their prerequisites')
     group.add_argument('--growth',action='store_true',help='run the two checks for Notes 288–291')
     group.add_argument('--singular',action='store_true',help='run the four checks for Notes 283–287')
     group.add_argument('--queries',action='store_true',help='run the two checks for Notes 277–282')
