@@ -21,6 +21,20 @@ python3 -B replay.py
 The first three rows run by default. With Z3 installed, use `--z3` for the first four. The full run includes the alternative grid.\
 基础复算检查前三项。安装 Z3 后可用 `--z3` 检查前四项。完整复算包含第五项。
 
+## Dense dependence / 稠密相关
+
+[Notes 305–309](notebook/305-309/) use python-flint 0.9.0 and Z3. These checks cover local algebra and a finite grid of scalar functions.\
+在项目目录下运行。复算范围为局部代数及一维函数在有限网格上的取值。
+
+~~~sh
+python3 -B replay.py --dense
+~~~
+
+| Check / 检查 | Output / 记录 |
+| --- | --- |
+| [Tangent extension / 切线延长](notebook/checks/audit_tangent.py) | [Intervals / 区间](notebook/results/tangent-checks.txt) |
+| [Scalar implications / 局部代数](notebook/tangent.smt2) | [10 × unsat](notebook/results/tangent-algebra.txt) |
+
 ## Growing row sums / 逐行平方和增长
 
 [Notes 292–296](notebook/292-296/), [297–300](notebook/297-300/), and [301–304](notebook/301-304/) use Python 3 and Z3. The first check below also covers earlier steps used in this argument.\
@@ -179,5 +193,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 69 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 69 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 71 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 71 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

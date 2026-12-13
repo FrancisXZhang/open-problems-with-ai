@@ -4,6 +4,11 @@
 
 ## 2026-12-13
 
+**001 · [Dense dependence / 稠密相关](statistics/gaussian-simes/notebook/305-309/)**
+
+The new draft compares conditional Gaussian tails and allows a positive lower bound on each row’s mean squared correlation. The example has rank at most $3n+2$ for $6n$ tests.\
+第 305 至 309 篇给出条件过线比例的比较，在稠密相关下得到充分大维数的局部结论。待独立复核。
+
 **001 · [Adding tests / 添加检验](statistics/gaussian-simes/notebook/301-304/)**
 
 A draft bound on how many neighbors cross a threshold covers an example with about $\sqrt m$ correlated partners per original test and a small set of arbitrary additional tests.\
