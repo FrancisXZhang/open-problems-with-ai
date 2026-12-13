@@ -4,6 +4,11 @@
 
 ## 2026-12-13
 
+**001 · [A correlation bound independent of dimension / 与维数无关的相关上限](statistics/gaussian-simes/notebook/370-376/)**
+
+For fixed $\xi>0$ and $0<\alpha_*<1$, the draft gives a positive correlation bound valid for all finite $m$ and $0<\alpha\le\alpha_*$ when $R\succeq\xi I$. Its value is unknown.\
+第 375 篇对任意有限检验数使用同一个弱相关上限。第 376 篇还允许一类奇异矩阵。待独立复核。
+
 **001 · [A count of correlated pairs / 相关对的数量](statistics/gaussian-simes/notebook/362-369/)**
 
 For sufficiently large systems with a noise component, the draft gives a sufficient condition on the total number of correlated pairs. Some rows can be independent of every other test.\

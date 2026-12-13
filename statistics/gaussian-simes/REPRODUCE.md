@@ -21,6 +21,20 @@ python3 -B replay.py
 The first three rows run by default. With Z3 installed, use `--z3` for the first four. The full run includes the alternative grid.\
 基础复算检查前三项。安装 Z3 后可用 `--z3` 检查前四项。完整复算包含第五项。
 
+## A correlation bound independent of dimension / 与维数无关的相关上限
+
+[Notes 370–376](notebook/370-376/) use Python 3.9 or later and Z3 for local checks. These cover 19,525 Poisson count profiles, a finite-rank identity, eight finite-field examples and 24 algebraic implications.\
+在项目目录运行。核对 19,525 种泊松计数配置、有限排名恒等式、八个有限域算例及 24 个局部代数蕴含。高斯积分、凸性比较与渐近一致性仍需独立复核。
+
+~~~sh
+python3 -B replay.py --poisson
+~~~
+
+| Check / 检查 | Output / 记录 |
+| --- | --- |
+| [Integer and rational checks / 整数与有理数](notebook/checks/check_poisson_gain.py) | [Counts / 计数](notebook/results/poisson-gain-checks.txt) |
+| [Local algebra / 局部代数](notebook/poisson-gain.smt2) | [24 × unsat](notebook/results/poisson-gain-algebra.txt) |
+
 ## A count of correlated pairs / 相关对的数量
 
 [Notes 362–369](notebook/362-369/) use Python’s standard library and Z3. The checks cover 125,466 bin profiles, finite sampling and stopping identities, and 24 algebraic implications.\
@@ -314,5 +328,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 89 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 89 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 91 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 91 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

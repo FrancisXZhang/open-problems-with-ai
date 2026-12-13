@@ -7,6 +7,7 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [370–376](370-376/) | A correlation bound independent of dimension / 与维数无关的相关上限 |
 | [362–369](362-369/) | A count of correlated pairs / 相关对的数量 |
 | [355–361](355-361/) | A bounded exponential average / 有界指数平均 |
 | [340–354](340-354/) | One average over pairs and a second-order term / 一个全矩阵平均值与二阶项 |

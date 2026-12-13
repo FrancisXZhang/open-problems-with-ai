@@ -1,0 +1,6 @@
+19525 Poisson count profiles, 89840 point removals, 18300 cap excesses
+66194 ordered profiles for the finite-rank identity, 88938 two-label comparisons
+8 rational convex shifts
+Exponent checks passed for the four indicated parameter choices
+9009 mixed second-order terms with an odd coordinate
+50224 polynomial differences representing 1042976672 ordered pairs
