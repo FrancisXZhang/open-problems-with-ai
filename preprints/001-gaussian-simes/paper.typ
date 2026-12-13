@@ -5,7 +5,7 @@
 #let root = "https://github.com/FrancisXZhang/open-problems-with-ai/blob/main/statistics/gaussian-simes/"
 #let url(path, body) = link(path)[#text(fill:accent,weight:"medium")[#body]]
 #let note(path, body) = url(root+"notebook/"+path+".md",body)
-#let book = ("217-standalone","218-global-count","219-three-weights","220-selective-triples","221-group-count","222-group-loss","223-halfplus")
+#let book = ("217-standalone","218-global-count","219-three-weights","220-selective-triples","221-group-count","222-group-loss","223-halfplus","224-partner-pairs","225-triangle-cost","226-weak-support","227-all-groups","228-four-fifths")
 #let ref(n, body) = note(book.at(n - 217),body)
 #let minor(body) = text(size:9.6pt,fill:muted)[#body]
 #let rule() = line(length:100%,stroke: .4pt + rgb("#94afaf"))
@@ -25,21 +25,23 @@
 #show math.equation.where(block:true): set block(above:.58em,below:.58em)
 #text(size:24pt,weight:"bold")[The two-sided Gaussian Simes inequality #linebreak() at small levels]
 #v(3pt)
-#text(size:11pt,fill:accent)[Proof outline #h(6pt) · #h(6pt) Partial result, pending independent review]
+#text(size:11pt,fill:accent)[Proof outline · Revision 2 #h(6pt) · #h(6pt) Partial result, pending independent review]
 #v(8pt)
 How often does a combined test reject when every null hypothesis is true? Simes’ rule compares the $k$th smallest $p$-value with $(k alpha)/m$. Under independence the probability of rejection is exactly $alpha$ when all null hypotheses hold. Does the same upper bound survive arbitrary Gaussian dependence for two-sided tests?
 
 #block(inset:(x:13pt,y:12pt),fill:rgb("#f1f6f5"),stroke:(left:1.6pt+accent),width:100%)[
-  #term[Proposed bound.] Let $Z$ be a centered Gaussian vector with $m$ unit-variance coordinates. Allow either sign of correlation and any rank. Write $p_i = 2 Phi(-abs(Z_i))$ and order the values increasingly. The draft claims there is an absolute $alpha_0>0$ such that, whenever $0<alpha<=alpha_0$ and $m<=alpha^(-0.505)$,
+  #term[Proposed bound.] Let $Z$ be a centered Gaussian vector with $m$ unit-variance coordinates. Allow either sign of correlation and any rank. Write $p_i = 2 Phi(-abs(Z_i))$ and order the values increasingly. The draft claims there is an absolute $alpha_0>0$ such that, whenever $0<alpha<=alpha_0$ and $m<=alpha^(-0.8)$,
   $ Pr( exists k in {1,dots,m} : p_((k)) <= (k alpha)/m ) <= alpha. $
 ]
-The cutoff $alpha_0$ is unknown. For all sufficiently large $m$, the claim would cover every $0<alpha<=m^(-200/101)$. It gives no guarantee at a prescribed fixed level such as $0.05$.
+The cutoff $alpha_0$ is unknown. For all sufficiently large $m$, the claim would cover every $0<alpha<=m^(-5/4)$. It gives no guarantee at a prescribed fixed level such as $0.05$.
 
-#term[Why weights enter.] Assign weights $w_i >= w_0 = alpha^gamma$ with $gamma=101/200=0.505$ and $sum_i w_i=1$. A nonempty set $S$ succeeds if every member satisfies $p_i<=alpha w(S)$, where $w(S)=sum_(i in S) w_i$. Let $F$ be the probability that some set succeeds. We aim to show $F<=alpha$. Equal weights recover the displayed claim by taking the $k$ smallest values. Weights allow two coincident tests to be combined without changing any other threshold.
+#term[Weighted claim.] Assign weights $w_i >= w_0 = alpha^gamma$ with $gamma=4/5$ and $sum_i w_i=1$. A nonempty set $S$ succeeds if every member satisfies $p_i<=alpha w(S)$, where $w(S)=sum_(i in S) w_i$. Let $F$ be the probability of some success. For $a=Phi^(-1)(1-alpha/2)$, $r_(i j)=abs(rho_(i j))$ and $sigma_(i j)=sqrt(1-r_(i j)^2)$, we propose an absolute $c>0$ such that
+$ alpha-F >= c a^2 alpha^2 V, quad V=sum_(i<j) w_i w_j r_(i j)^2 sigma_(i j). $
+Equal weights recover the Simes event by taking the $k$ smallest values. The bound gives strict inequality whenever a correlation has absolute value strictly between zero and one.
 
-#term[Reduction.] Suppose there are strict violations along a sequence $alpha arrow.r 0$. At each level choose a violation with the fewest coordinates. Two perfectly correlated or anticorrelated coordinates have equal $p$-values. Merging them preserves rejection, since a successful set meeting either can include both. Thus all distinct pairs have $r_(i j)=abs(rho_(i j))<1$.
+#term[Equality.] Exact copies, including sign reversals, have identical $p$-values. Combining their weights preserves $F$ and $V$ since a successful set meeting one copy can include them all. If $V=0$, only independent tests remain after this step. Forcing a single $p$-value to zero and conditioning on the others gives the weighted equality $F=alpha$ by #ref(217)[Note 217, §5].
 
-#term[Outline.] A local comparison bounds how many pairs can be strongly correlated (§2). Merging a group of nearly identical tests then gives a strict gain (§3), forcing every such group to be a singleton. Finally we compare the reduction in rejection due to pairs with the error from larger sets (§§4–5).
+#term[Reduction.] As $V<=1/2$, we need only treat sequences $alpha arrow.r 0$ on which $F>=alpha-a^2 alpha^2$. We group nearly identical directions (§2), estimate the deficit on one representative per group (§§3–4), then compare the two rules on the same sample (§5).
 
 #term[Context.] The problem goes back to #url("https://doi.org/10.1093/biomet/73.3.751")[R. J. Simes (1986)]. For the small-level Gaussian setting, compare the share and pair arguments of #url("https://arxiv.org/abs/2611.02513")[Xianyang Zhang (2026)], especially Appendices A and C. See also #url("https://arxiv.org/abs/2611.40273")[Zijian Wei (2026)] for bounds on the global-null rejection probability.
 
@@ -47,7 +49,7 @@ The cutoff $alpha_0$ is unknown. For all sufficiently large $m$, the claim would
 #rule()
 #minor[The initiator chose the question. OpenAI Codex drafted the argument and ran the initial checks. Credit for prior work belongs to its authors. This project makes no priority claim. #linebreak()
 This outline uses technical estimates from the linked Chinese notes. #linebreak()
-#ref(223)[Main draft · Note 223] #h(12pt) #url(root+"GUIDE.md")[Audit guide] #h(12pt) #url(root+"REPRODUCE.md")[Reproduction] #h(12pt) #url(root+"REFERENCES.md")[References]]
+#ref(228)[Main draft · Note 228] #h(12pt) #url(root+"GUIDE.md")[Audit guide] #h(12pt) #url(root+"REPRODUCE.md")[Reproduction] #h(12pt) #url(root+"REFERENCES.md")[References]]
 #pagebreak()
 #set par(leading:.55em,spacing:.8em)
 #part[2][Counting correlated pairs before merging]
@@ -57,87 +59,72 @@ Let $G(x)=2 Phi(-x)$, $g(x)=2 phi(x)$ with $phi$ the standard normal density, $a
 
 Keep only positive projections with slope at least $(2a)^(-2)$, retaining the weights. Let $Q(x)$ be the largest successful mass containing $i$, zero if absent, and $X$ its first positive location. Then $Q$ is nondecreasing and $Q(X)>=G(X)/alpha$. Define
 $ Delta = 1 - integral_X^infinity g(x)/(alpha Q(x)) dif x, quad D_i=bb(E) Delta, quad P_i=G(b_i)/alpha, $
-where $b_i$ is a median of $X$. Monotonicity gives $Delta>=0$. The early contributions with $x<X$ and the concentration of $X$ are estimated in #ref(217)[Note 217, §2]. A strict violation implies
+where $b_i$ is a median of $X$. Monotonicity gives $Delta>=0$. The early contributions with $x<X$ and the concentration of $X$ are estimated in #ref(217)[Note 217, §2]. The near-equality hypothesis suffices for
 $ sum_i w_i D_i <= K a^4 alpha, quad bb(E) abs(X-b_i) <= K a^2 D_i. $
 
 #term[Groups.] Put $d=a^(-6)$, $h=a^(-10)$ and $W_i(u)=sum_(j : sigma_(i j)<=u) w_j$. For retained slopes with $sigma_(i j)>d$ let $T_(i j)$ denote the band
 $ b_i sqrt(lambda(r_(i j))) - 4h <= V_j / sigma_(i j) <= b_i sqrt(lambda(r_(i j))) - 3h. $
 A band hit either increases $Q$ just after $X$ or contributes to the shortfall $Delta$. For standardized residuals between the band’s upper edge plus $2h$ and $4a$, mixing with an independent copy gives each coordinate probability at least $k h^2/a$ to land in its band. The resulting truncated mass comparison gives $0.9 W_i(3d)<=P_i<=2 W_i(d)$. Summing the single-partner bound of #ref(221)[Note 221, §§1–4] over the neighborhood shows that $sigma_(i j)<=d$ implies $W_i(d) sigma_(i j)<=K a^K alpha$. Since $sigma$ is a distance between the rank-one projectors up to scale, this forces transitivity. Every group $C$ of weight $W_C$ and diameter $s_C$ satisfies $W_C s_C<=K a^K alpha$.
 
-#term[Count.] In each group take a representative minimizing $D_i$. Write $x_C=1+(log W_C)/(log alpha)$, $r_(C B)$ for the representatives’ absolute correlation and
-$ E_(C B)=max(x_C,x_B)+lambda(r_(C B)) min(x_C,x_B). $
-For $delta=0.001$, #ref(221)[Note 221, §§5–6] and #ref(218)[Note 218, §§1–2] give
-#math.equation(block:true,numbering:"(1)")[$ M=max(1,sum_(C<B : r_(C B)>=delta) alpha^(E_(C B)-2)) <= alpha^(-o(1)). $] <count>
-Each term then gives $E_(C B)>=2-o(1)$, so $r_(C B)<=gamma+o(1)<0.51$. These estimates use representatives for counting only. The tests themselves have yet to be merged.
+#term[Count.] Take the member of each group minimizing $D_i$ as representative. Use $i,j$ for representatives, $W_i$ for group weights, $x_i=1+(log W_i)/(log alpha)$ and $delta=10^(-5)$. Call pairs with $r_(i j)>=delta$ strong. Define
+$ E_(i j)=max(x_i,x_j)+lambda(r_(i j)) min(x_i,x_j), quad M=max(1,sum_(i<j : r_(i j)>=delta) alpha^(E_(i j)-2)). $
+#ref(224)[Note 224] proves $M<=alpha^(-o(1))$. Orient strong pairs toward the lighter partner. Group one row’s outgoing partners in cells of width $1/log(1/alpha)$ by exponent $y$ and correlation $r$. For $Y=sum_j(W_j/W_i) bold(1)_(T_(i j))$ over one such cell, the group band estimate controls $bb(E) min(1,Y)$ by $K a^K (D_i+alpha^100)$. Using a single partner gives $E_(i j)>=2-o(1)$ and hence $r_(i j)<0.81$.
 
-To see the role of the second moment, orient each pair toward the lighter partner and group the outgoing partners by weight exponent and correlation in cells of width $1/log(1/alpha)$. In one cell at $C$, set $Y=sum_B (W_B/W_C) bold(1)_(T_(i j))$ for the corresponding representatives. The band estimate controls $bb(E) min(1,Y)$ by $K a^K (D_i+alpha^100)$. Joint band hits cost more when the partners are weakly correlated. For strongly correlated partners the sum defining $M$ bounds their number. The resulting estimate
-$ bb(E) Y^2<=bb(E) Y (1+M alpha^(0.005-o(1))) $
-and Cauchy–Schwarz bound $bb(E) Y$ by $(2+M alpha^(0.005-o(1))) bb(E) min(1,Y)$. Multiplying by $W_C$, summing the cells and dividing by $alpha$ gives $M<=alpha^(-o(1))+M alpha^(0.005-o(1))$. This proves (1) by absorption.
+For a cell of $N$ partners, the number of ordered pairs among them near mutual correlation $t>=delta$ is at most $min(N^2,2 M alpha^(2-2y/(1+t)-o(1)))$. Its geometric mean bound is linear in $N$. For $t<delta$ use $N^2<=N alpha^(1-y-o(1))$. A Gaussian sum bounds the joint band hits. The resulting estimates and Cauchy–Schwarz give
+$ bb(E) Y^2<=bb(E) Y (1+sqrt(M) alpha^(1/40-o(1))), quad
+  bb(E) Y <= (2+sqrt(M) alpha^(1/40-o(1))) bb(E) min(1,Y). $
+Multiplying by $W_i$, summing and dividing by $alpha$ gives $M<=1+alpha^(-o(1))(2+sqrt(M) alpha^(1/40-o(1)))$. Absorption gives the claimed count before any change to the tests.
 #pagebreak()
-#set par(leading:.65em,spacing:.94em)
-#part[3][Comparing actual rejections under a merge]
-Suppose $C$ has several members. Move its full weight $W$ to its representative $i$, leaving all other tests unchanged. Work on the same Gaussian sample before and after the move. Write $s=max_(k in C) sigma_(i k)>0$. Then $W s<=K a^K alpha$ and $s<=alpha^(0.495-o(1))$.
+#set par(leading:.62em,spacing:.94em)
+#part[3][From pairs to triples]
+For a set $S$ of representatives, let $A_S$ indicate rejection using only those tests with weights $W_i$ unchanged. Set $A_emptyset=0$. Define
+$ B_T=sum_(S subset.eq T) (-1)^(abs(T)-abs(S)) A_S, quad P_(i j)=-bb(E) B_({i,j}), quad D=sum_(i<j)P_(i j). $
+For $A$ the rejection indicator on all representatives put $H=A-sum_(abs(T)<=2)B_T$. Then the rejection probability is $F_"rep"=alpha-D+bb(E) H$.
 
-#term[Gain.] For $x=abs(Z_i)$ in $[z(W),z(W)+s/4]$, with residual probability $1-o(1)$ no outside projection reaches $a$. Indeed $x<1.23 a$. For outside representatives in a small cell near correlation $r$, the tail bound costs an exponent $f(r)=(1-1.23r)^2/(1-r^2)$. By (1) and the dimension bound, the exponent for their number is at most $b(r)=min(0.51,3.02/(1+r)-2)$, up to $o(1)$. There is a uniform positive gap $f(r)-b(r)$ on $[0,0.51]$. The small diameters extend the conclusion to each entire group.
+#term[Pair deficit.] Write $x=x_i<=y=x_j$, $r=r_(i j)$, $t=alpha W_i$, $u=alpha W_j$, $v=t+u$ and $L(l,v)=Pr(p_i<=l,p_j<=v)$. Direct enumeration gives $P_(i j)=L(t,v)+L(u,v)-L(v,v)$. The ratio $L(l,v)/l$ is nonincreasing in $l$ because the conditional absolute Gaussian tail increases with $abs(Z_i)$. Thus $P_(i j)>=0$. For weak pairs $P_(i j)>=k a^2 r^2 t u$. For strong pairs #ref(225)[Note 225, §1] proves
+$ P_(i j)>=alpha^(J_(i j)+o(1)), quad J_(i j)=y+ (max(0,sqrt(x)-r sqrt(y)))^2/(1-r^2) <= E_(i j). $
+The lower bound integrates the derivative of the conditional tail over an interval of length $k/a$ ending at the smaller of the high quantile and $(G^(-1)(v))/r$.
 
-After orienting members toward $i$, all members of $C$ are within $10 a s$ of $x$ with residual probability $1-o(1)$. No proper subset can succeed since
-$ z(W-w_0)-z(W)>=w_0/(2a W) >> a s. $
-For a member at distance $s$, the residual is at most $-s/2$ with fixed positive probability. That member misses $z(W)$ while the merged representative clears it. Integration over the interval gives a gain of at least $k s a alpha W$.
+#term[Positive errors.] If $N$ singletons succeed and $N_2$ counts successful pairs with both singleton tests failing, then $H=A-N+binom(N,2)-N_2$. For $N>=3$, $H<=binom(N,3)$. Otherwise positive error requires a successful set of at least three with no successful singleton or pair. #ref(225)[Note 225, §2] bounds $H$ by a sum of nonnegative triple contributions $C_T$. It allocates mass by products of three weights when every member has less than a quarter of the total. Otherwise failure of the leading pair forces one of their values into a short interval.
 
-#term[Loss.] On a lost rejection, any previously successful set of weight $q$ must meet $C$ but omit $i$. Some member $k$ satisfies $abs(Z_k)>=z(q)$ while $abs(Z_i)<z(q+w_0)$, since otherwise adding $i$ and replacing the group preserves success. If $s<alpha^0.51$, the threshold gap $w_0/(2a)$ and the Gaussian difference bound make the loss $o(s a alpha W)$.
+Order a triple by exponents $x<=y<=z$. Write $a_i=(1+sum_(j!=i)r_(i j))^(-1)$ within this triple and $b=sum_i a_i$. For any choice of signs the covariance satisfies $theta^top Sigma theta<=sum_i theta_i^2/a_i$. Exponential tilting with $theta_i=a_i l_i$ at positive thresholds $l_i$ preserves all marginal variances, even in the singular case. On the simultaneous tail, the inverse likelihood ratio is at most $exp(-sum_i a_i l_i^2/2)$. Integrating the three contributions gives
+$ bb(E) C_T <= alpha^(min(a_1 x+a_2 y+a_3 z,(b-1)x+z)-o(1)). $
 
-Otherwise the gain is at least $k a alpha^2.015$ and $W<=alpha^0.48$. Outside an event of probability $alpha^100$ or less, the within-group differences in absolute projections are bounded by $40a$ times their respective diameters, using $s$ for $C$. Comparing $z(q)-z(q+w_0)$ with $40a s$ gives $q>=w_0/(160a^2 s)>=q_0=alpha^0.012$. Put $epsilon=alpha^0.47$. Denote by $V$ the sum of the *full* weights of outside groups $B$ represented in this set. Their representatives and that of $C$ obey
-$ V>=q_0/2, quad q<p_C/alpha<=q+epsilon, quad W_B-epsilon<p_B/alpha<=q+epsilon. $
-
-#term[Summation.] For distinct outsiders $B,D$, set $c_(B D)=9/(3+2(r_(C B)+r_(C D)+r_(B D)))$. A Gaussian sum bounds the probability that all three representatives have $p<=2alpha$ by $alpha^(c_(B D)-o(1))$. #ref(222)[Note 222, §3] combines this bound with (1) to obtain
-$ sum_(B,D) W_B W_D alpha^(c_(B D)) <= alpha^(2.053-o(1)). $
-When all $W_B<=V/2$, the participating ordered products sum to at least $V^2/2$. The loss is at most $alpha^(2.029-o(1))$ after division by $q_0^2$ up to constants. Otherwise some $B$ has $L=W_B>V/2$. Write $u=V-L$. Both $p_C/alpha$ and $p_B/alpha$ lie in $[L-2epsilon,L+u+2epsilon]$.
-If $u<=epsilon$, two intervals of length $5epsilon$ and a bivariate density estimate give $o(alpha^2.015)$ after summing over $B$. For $b/2<u<=b$ with $u>epsilon$, weight the other outside participants $D$ by $2W_D/b$ and multiply by $4W_B/q_0$. The restriction on $p_C/alpha$ now uses the fixed interval with right endpoint $L+b+2epsilon$. A Gaussian tilt gives an extra factor $O(b/q_0)$, canceling the inverse scale in the weights. See #ref(222)[Note 222, §4] for the resulting $alpha^(2.029-o(1))$ bound. A merged system therefore still violates the bound, contradicting minimality. Hence (1) holds for the original tests.
+#term[Counting triples.] In each parameter cell let $N_(i j)$ count possible ordered pairs at positions $i,j$. The triangle count is at most $sqrt(N_12 N_13 N_23)$ by Cauchy–Schwarz on the three incidence matrices. For two strong pairs bound their counts by $2D alpha^(-J_(i j)-o(1))$ and use the global count or the total weight for the third. Alternatively fix one strong pair and count possible third members. The #url(root+"notebook/checks/audit_four_fifths_triples.py")[integer certificate] for #ref(225)[Note 225, §§4–5] verifies a gap of $1/100$ in the limiting exponents using the better bound. Compactness retains half the gap. Summing over all triples containing a strong pair gives $o(D)$.
 #pagebreak()
-#set par(leading:.7em,spacing:1.02em)
-#part[4][A deficit for pairs and a bound for triples]
-For a subset $S$, let $A_S$ indicate rejection using only those tests with their original weights. Define $A=A_([m])$, $A_emptyset=0$ and
-$ B_T=sum_(S subset.eq T) (-1)^(abs(T)-abs(S)) A_S, quad P_(i j)=-bb(E) B_({i,j}), quad D=sum_(i<j) P_(i j). $
-Inclusion–exclusion and uniform marginal $p$-values give the exact identity
-$ F=alpha-D+bb(E) H, quad H=A-sum_(abs(T)<=2) B_T. $
+#set par(leading:.67em,spacing:.95em)
+#part[4][Signed terms on weakly correlated sets]
+Call a set weak if every pair in it is weak. Put $I={i:p_i<=alpha}$ and let $cal(E)$ be the event that $I$ contains a strong pair. The support of $B_T$ lies in $T subset.eq I$. Keep the signed sum $U$ of $B_T$ over all weak sets with $3<=abs(T)<60$. If $cal(E)$ fails and $abs(I)<60$, inclusion–exclusion gives $H=U$. In general #ref(226)[Note 226, §2] gives
+$ H <= U + sum_("strong triples") C_T
+    + bold(1)_(cal(E)) sum_("weak sets") R_T + K N_60, $
+where the second sum has the same range as $U$, $R_T=abs(B_T)+bold(1)_(abs(T)=3) C_T$ and $N_60$ counts weak 60-sets within $I$.
 
-#term[Pair deficit.] Put $t=alpha w_i$, $u=alpha w_j$, $v=t+u$ and $J(l,v)=Pr(p_i<=l,p_j<=v)$. Direct enumeration gives
-$ P_(i j)=J(t,v)+J(u,v)-J(v,v). $
-The ratio $J(l,v)/l$ is nonincreasing in $l$ since the conditional absolute Gaussian tail increases with $abs(Z_i)$. Hence $P_(i j)>=0$. Integrating its conditional derivative on a quantile interval of length at least $k/a$ gives the bounds in #ref(217)[Note 217, §5] with the constants of #ref(223)[Note 223, §1].
-$ P_(i j)>= k_delta a^(-1) alpha^(E_(i j)) quad (r_(i j)>=delta), quad
-  P_(i j)>= k a^2 r_(i j)^2 t u quad (r_(i j)<=0.02). $
+#term[Cancellation.] For a weak set of size $k$ in this range, write $L,M,S$ for its largest, second largest and smallest weights at distinct positions. Nonzero $B_T$ requires every member to have $p_i<=k alpha L$. Pairing subsets that differ by the lightest member forces at least one coordinate into an interval of length $alpha S$ with at most $k 2^k$ possible choices. The support under independence has probability at most $K_k alpha^k L^(k-1) S$.
+Both the expectation and its first derivative along the correlation interpolation vanish at independence, by the weighted equality and sign symmetry. A second derivative bound on this support gives
+$ abs(bb(E) B_T)<= K_k (alpha^k L^(k-1) S)^(theta_k) sum_(i<j in T) r_(i j)^2, quad
+ theta_k=1/(1+(k-1)delta)-0.001. $
+Summing over the other $k-2$ members for each fixed pair gives $bb(E) U=o(D)$.
 
-#term[Triple events.] Let $N$ count successful singletons and $J_2$ count successful pairs whose members both miss their singleton thresholds. Then $H=A-N+binom(N,2)-J_2$. Positive contributions require at least three successful singletons or a successful set with no successful singleton or pair. For the latter, #ref(217)[Note 217, §6] splits the mass among triples, distinguishing whether a single weight reaches one quarter of the successful mass.
+#term[When a strong pair is present.] A strong pair inside $I$ can meet the weak set or lie entirely outside it. In the first case, choose an outside member and its strongest connection $r$ to $T$. In the second case with no such connection, take an outside strong pair of correlation magnitude $r$. Gaussian tilting bounds the expected contribution of $R_T$ on the specified outside tail event by
+$ alpha^(b-o(1)) (L S+(L M S)^(2/3)). $
+The exponent is $b=k+h_k(r)-k(k-1)delta$ in the first case and $b=k+2/(1+r)-k(k+3)delta$ in the second. Here $h_k(r)=(1-k r)^2/(1-k r^2)$ for $k r<1$ and zero otherwise. A short interval abutting zero needs care. If the largest test succeeds alone, all subsets containing it cancel in $B_T$. Otherwise its own value has to fall in a second short interval, unless it already supplies the first. See #ref(226)[Note 226, §§3–4] for the joint estimate and the comparison with the relevant pair deficit.
 
-#term[Singular triples.] Order a triple by decreasing weights, writing $x<=y<=z$ for their exponents $1+(log w_i)/(log alpha)$. Set $a_i=(1+sum_(j!=i) r_(i j))^(-1)$ within this triple and $c=sum_i a_i$. For any choice of signs let $Y$ be the signed vector with covariance $Sigma$. By $2 abs(u v)<=u^2+v^2$,
-$ theta^top Sigma theta <= sum_i theta_i^2/a_i. $
-For positive thresholds $b_i$ take $theta_i=a_i b_i$. Tilting by $exp(theta^top Y-(theta^top Sigma theta)/2)$ preserves each marginal variance. On $Y_i>=b_i$ for all $i$ the likelihood ratio is at least $exp(sum_i a_i b_i^2/2)$. The original probability is at most its reciprocal times the tilted probability. Summing over eight signs needs no inverse covariance.
-
-The three bounds for a fixed triple are $alpha^(C_j-o(1))$, respectively, with
-$ C_1=a_1 x+a_2 y+a_3 z, quad C_2=(c-2)x+y+z >= C_1, quad C_3=(c-1)x+z. $
-For the first bound use the singleton thresholds. For the second take a dyadic scale $Q$ with successful mass in $(Q/2,Q]$. Distinct ordered products of three weights sum to at least a constant times $Q^3$ within the set. Dividing by this sum and using the common threshold $z(Q)$ gives a bound proportional to $alpha^c Q^(c-3) w_1 w_2 w_3$ up to powers of $a$. Use $Q>=w_1$ and $c<=3$.
- For the last, put $L=w_1$. One of the two largest members must have $p_l/alpha>w_1+w_2$. Under the tilt with all three thresholds $G^(-1)(4alpha L)$, the density of $p_l/alpha$ on $[L,4L]$ is at most $K/L$. Integrating $w_3/max(p_l/alpha-w_1-w_2,w_0)$ costs at most $K (1+log(1/alpha)) w_3/L$, as detailed in #ref(223)[Note 223, §2].
+#term[The tail.] If the maximum absolute correlation $mu>=alpha^2$, a signed Gaussian sum bounds $bb(E) N_60$ by $alpha^(60/(1+59delta)-60gamma-o(1))=o(D)$. For $0<mu<alpha^2$, full-matrix interpolation on the remainder $H-U$ retains a factor $mu^2$ in its second derivative. Together these estimates give $F_"rep"<=alpha-D+o(D)$. The independent case has equality.
 #pagebreak()
-#part[5][Summing the error and checking the claim]
-#term[Triples with a strong pair.] A pair is strong if $r_(i j)>=delta$. Let $e,f,g$ denote $E_12,E_13,E_23$, respectively, assigning $+infinity$ to weak pairs in this paragraph. For a triple with at least one strong pair set
-$ B=min cases(
-  e+min(z-1,f-2,g-2),
-  f+min(y-1,e-2,g-2),
-  g+min(x-1,e-2,f-2).) $
-For example, fix pair $12$ and take a small cell in all six parameters. The number of choices for the third member is bounded by $alpha^(-min(z-1,f-2,g-2)-o(1))$ using the total weight and (1). The other two comparisons follow by permutation.
+#part[5][Replacing all groups on the same sample]
+For this section let $s_i$ be the largest distance from a member of group $i$ to its representative. Put $B=alpha a sum_i W_i s_i$. We compare the original rule with the rule that puts every group’s mass on its representative. The latter need not satisfy the near-equality assumption.
 
-The #url(root+"notebook/checks/audit_halfplus_triples.py")[integer calculation] in #ref(219)[Note 219, §§3–4], with the ranges enlarged in #ref(223)[Note 223, §2], gives $min(C_1,C_3)>=B+1/50$ when all finite exponents $e,f,g$ are at least 2. It uses directed rounding on boxes with $1<=x<=y<=z<=1.51$ and correlations in $[0,0.51]$. Across the seven nonempty choices of strong pairs, 16,926 terminal boxes meet the bound and 1,208 are excluded by the premises.
+#term[Gain.] For a nontrivial group $i$, take $abs(Z_i)$ in $[z(W_i),z(W_i)+s_i/4]$. Conditional on this value, with probability $1-o(1)$ there is no nonempty set of outside groups of total weight $V'$ whose representatives all have $p_j<=2 alpha(W_i+V')$. For $V'<=W_i$ use a single outside hit. For $Q/2<V'<=Q$ with $V'>W_i$, the sum of $min(1,2W_j/Q)$ over representatives with $p_j<=4alpha Q$ must reach one. Write $x=x_i$ and $u=1+(log Q)/(log alpha)$. By the pair count of §2, the exponent for the expected contribution near correlation $r$ on strong pairs is at least
+$ 2-x+(max(0,sqrt(u)-r sqrt(x)))^2/(1-r^2)-u lambda(r)-o(1). $
+Completing the square bounds the main term below by $2-x-x/9$. Equality at zero would require $x=1.8$, $r=1/2$ and $u=0.8$, inconsistent with $u>=1$. Compactness gives a uniform gap. Weak pairs need only the dimension bound.
 
-By compactness the gap remains at least $1/100$ under the uniform condition $E_(i j)>=2-o(1)$ on strong pairs. For each cell choose a pair attaining the minimum at one point. The exponents vary by $o(1)$ throughout the cell. After summing over third members, its contribution per fixed pair is at most $alpha^(E_(i j)+1/100-o(1))=o(P_(i j))$. Only a power of $log(1/alpha)$ cells is needed. Summing gives $o(D)$.
+A proper subset of group $i$ faces a threshold increase of at least $w_0/(2 a W_i)$, much larger than $a s_i$. With fixed positive conditional probability the farthest member misses the full group threshold as well. The new representative succeeds alone. These events for different groups are disjoint by the outside restriction, giving total gain at least $k B$.
 
-#term[Remaining terms.] Put $mu=max_(i!=j) r_(i j)$. Independence gives equality if $mu=0$. For $mu>0$, #ref(220)[Note 220] with the comparisons in #ref(223)[Note 223, §3] gives the following three estimates.
+#term[Loss.] On a lost rejection some group omits its representative from an original successful set. This forces a projection difference of at least $w_0/(2a)$. If all $s_i<alpha^0.81$, the loss is $o(B)$ by a Gaussian tail. Otherwise $B>=a alpha^2.61$. Outside a set of probability at most $alpha^100$, a participating member ensures that its representative meets the same threshold after replacing $p_i$ by $p'_i=p_i/(1+eta_i)$ with $eta_i=200a^2 s_i$.
 
-- For $mu<=0.02$, expand the signed terms $B_T$ through order 15. The expectation and its first derivative in the correlation perturbation vanish at independence for $abs(T)>=2$. The second derivative bounds and the remainder requiring at least 16 active tests give $bb(E) H<=o(D)$ even as $mu arrow.r 0$.
-- For $0.02<mu<=0.22$, retain signed triples whose three pairs are weak. A discrepancy in this comparison requires a fourth $p$-value at most $alpha$. For four weakly correlated coordinates put $nu=1/(1+3delta)$. The exponent $4nu-gamma(3-nu)$ exceeds $2(1+gamma)/(1+0.02)$. If the fourth coordinate introduces a strong pair, use $nu=1/(1+2delta+7r/4)$, where $r$ is the largest absolute correlation of the four. Now $4nu-gamma(3-nu)>2/(1+r)$. The resulting error sums to $o(D)$ by #ref(220)[Note 220, §4].
-- For $mu>0.22$, weak triples cost at most $alpha^(3/(1+2delta)-gamma-o(1))$. Since $3/(1+2delta)-gamma>2(1+gamma)/(1+0.22)$, the pair attaining $mu$ alone dominates this error.
+A single participating group cannot cause loss since $eta_i W_i=o(w_0)$. Choose a smallest relaxed successful set among those of size at least two and let its weight be $Q$. Some original representative has $alpha Q<p_i<=(1+eta_i)alpha Q$. For size at least three, removing this member forces a second $p'_j/alpha$ into $(Q-W_i,Q]$. For size two the other original value lies just above its singleton threshold. #ref(227)[Note 227, §§3–5] uses these intervals for pairs and weak sets, and the triple estimates of §§3–4 for sets containing a strong pair. The total loss is $o(B+D)$.
 
-Thus the proposed estimates give $F<=alpha-D+o(D)<alpha$ along a strict violation sequence, a contradiction. The dimension restriction enters both the group comparison and the bounds on the higher-order terms. Removing it would require additional estimates.
-
+Hence $alpha-F>=D+k B-o(D+B)$. Comparing the original directions with their representatives as in #ref(228)[Note 228, §3] gives $a^2 alpha^2 V<=K(D+B)$, proving the proposed estimate subject to the linked arguments.
 #v(1fr)
 #rule()
-#minor[*Verification scope.* The #url(root+"REPRODUCE.md")[replay script] checks twelve stored outputs. Seven real-algebra queries return “unsat”. The Gaussian estimates, uniform limits and reductions to finite computations still need independent review. The general conjecture remains unresolved in this project.]
+#minor[*Verification scope.* The #url(root+"REPRODUCE.md")[checks] include continuous parameter boxes, finite sample configurations and eight real-algebra queries for this revision. The analytic proof still requires independent review.]

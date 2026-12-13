@@ -9,11 +9,14 @@ import sys
 
 BOOK = Path(__file__).resolve().parent / 'notebook'
 CORE = [
+    ('audit_four_fifths_bounds.py', 'four-fifths-bounds-checks.txt'),
+    ('audit_four_fifths_triples.py', 'four-fifths-triples-checks.txt'),
+    ('audit_four_fifths_sets.py', 'four-fifths-sets-checks.txt'),
+]
+EXTRA = [
     ('audit_halfplus_triples.py', 'halfplus-triples-checks.txt'),
     ('audit_halfplus.py', 'halfplus-checks.txt'),
     ('audit_selective_triples.py', 'selective-triples-checks.txt'),
-]
-EXTRA = [
     ('audit_global_triples.py', 'global-triples-checks.txt'),
     ('audit_cluster_range.py', 'cluster-range-checks.txt'),
     ('audit_neighbor_range.py', 'neighbor-range-checks.txt'),
@@ -23,7 +26,10 @@ EXTRA = [
     ('check_uniform_bound.py', 'uniform-bound-checks.txt'),
     ('check_moving_tilt.py', 'moving-tilt-checks.txt'),
 ]
-FORMAL = [('halfplus-lemmas.smt2', 'halfplus-lemmas-checks.txt')]
+FORMAL = [
+    ('four-fifths-lemmas.smt2', 'four-fifths-lemmas-checks.txt'),
+    ('halfplus-lemmas.smt2', 'halfplus-lemmas-checks.txt'),
+]
 
 def replay(program, log):
     if program.endswith('.smt2'):
@@ -41,20 +47,22 @@ def replay(program, log):
                                      fromfile=log, tofile=program)
         sys.stderr.writelines(delta)
         raise SystemExit('Output differs. Inspect the diff before relying on this result.')
-    if program.endswith('.smt2') and run.stdout.splitlines() != ['unsat']*7:
-        raise SystemExit('Expected seven unsatisfiable formulas.')
+    if program.endswith('.smt2'):
+        queries = (BOOK / program).read_text(encoding='utf-8').count('(check-sat)')
+        if not queries or run.stdout.splitlines() != ['unsat']*queries:
+            raise SystemExit(f'Expected {queries} unsatisfiable formulas.')
     print('PASS', program, flush=True)
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--all',action='store_true',help='include Z3 and historical checks')
-    parser.add_argument('--z3',action='store_true',help='include seven real-algebra checks')
+    parser.add_argument('--z3',action='store_true',help='include the eight real-algebra checks for Note 228')
     args=parser.parse_args()
     tasks=CORE.copy()
     if args.z3 or args.all:
-        tasks.extend(FORMAL)
+        tasks.append(FORMAL[0])
     if args.all:
-        tasks.extend(EXTRA)
+        tasks.extend(FORMAL[1:] + EXTRA)
     for item in tasks:
         replay(*item)
     print(len(tasks),'outputs matched. The Gaussian argument still requires independent review.')

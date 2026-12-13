@@ -1,34 +1,22 @@
-# How to audit the small-level argument
+# Auditing the small-level bound
 
-[Project report](README.md) · [Reproduction](REPRODUCE.md) · [References](REFERENCES.md) · [Chinese draft](notebook/223-halfplus.md)
+[English outline](../../preprints/001-gaussian-simes/paper.pdf) · [Chinese proof draft](notebook/228-four-fifths.md) · [Checks](REPRODUCE.md) · [References](REFERENCES.md)
 
-**Status on 13 December 2026.** This is a guide to an AI-generated proof draft. Independent review is pending. The project has no general solution or certified counterexample.
-
-## What is being claimed
-
-For a finite centered Gaussian vector with unit marginal variances, write $p_i=2\Phi(-|Z_i|)$. The draft proposes an absolute $\alpha_0>0$ such that
+The draft proposes absolute constants $\alpha_0,c>0$. Write $a=\Phi^{-1}(1-\alpha/2)$. Under a centered Gaussian law with unit marginal variances, let $F$ be the probability that some nonempty set has every two-sided p-value at most $\alpha$ times its total weight. When the weights sum to one, each is at least $\alpha^{4/5}$ and $0<\alpha\le\alpha_0$, the proposed estimate is
 
 $$
-0<\alpha\le\alpha_0,\quad m\le\alpha^{-101/200}
-\quad\Longrightarrow\quad
-\Pr\{\exists k\le m:\ p_{(k)}\le k\alpha/m\}\le\alpha .
+\alpha-F\ \ge\ c a^2\alpha^2\sum_{i<j}w_iw_j\rho_{ij}^2\sqrt{1-\rho_{ij}^2}.
 $$
 
-All signs of correlation and singular matrices are allowed. The proof uses a more general formulation. Assign positive weights summing to one. A nonempty set succeeds if every member has p-value at most $\alpha$ times the weight of the set. Each weight must be at least $\alpha^{101/200}$. Equal weights recover the displayed claim.
+Equal weights give the ordinary Simes event with $m\le\alpha^{-4/5}$. Neither constant is numerical. This does not settle arbitrary dimensions at a fixed testing level.
 
-The cutoff is existential. In particular, plugging a conventional testing level into the dimension bound alone would be unjustified. The result would imply validity for all sufficiently large $m$ at all levels up to $m^{-200/101}$.
+## Review order
 
-## Which parts to read
+1. [Note 228](notebook/228-four-fifths.md) states the claim. Its near-equality hypothesis replaces strict violation in the supporting notes. Check that the only change is in the initial bound on the weighted sum of local deficits.
+2. [Note 217, Section 2](notebook/217-standalone.md) controls the first local success. [Note 221, Sections 2–5](notebook/221-group-count.md) transfers mass into a short interval by mixing two residual samples. [Note 224](notebook/224-partner-pairs.md) updates their parameters and counts pairs of partners within each row.
+3. [Note 225](notebook/225-triangle-cost.md) improves the lower bound for two unequal weights. In the triple estimate, distinguish the exponent used to count pairs from the one used to value their deficit. Check how the Frobenius norm controls the number of triangles.
+4. [Note 226](notebook/226-weak-support.md) keeps signed inclusion–exclusion terms on weakly correlated sets. Review the interval ending near zero and the case of a strong pair entirely outside the set. The final interpolation is needed when all correlations can vanish arbitrarily fast.
+5. [Note 227](notebook/227-all-groups.md) compares gains and losses when replacing all groups by their representatives. Check the conditional bound for the total outside weight, then the two narrow intervals forced by a set of minimum cardinality among relaxed successes of size at least two.
+6. Return to [Note 228, Section 3](notebook/228-four-fifths.md) to translate the two deficits back to the original correlations.
 
-1. **Allocate a rejection.** [Note 217, Sections 1–2](notebook/217-standalone.md) starts from the largest successful set. Its members divide a unit payout in proportion to their weights. Condition on the Gaussian residual orthogonal to one member. A restricted one-sided rule is monotone as that member's absolute projection increases. The draft bounds the gap in its payout and the variation of its first success location.
-2. **Identify almost identical directions.** [Note 221](notebook/221-group-count.md) mixes two independent residual samples to compare mass above a threshold with mass in a narrow band. This links a median success threshold to the weight of a group of nearly identical directions. The argument uses all rows in a group to bound its diameter.
-3. **Count correlated pairs.** [Note 218, Sections 1–2](notebook/218-global-count.md) bounds simultaneous band hits by using the correlations between the partners themselves. The unknown total count occurs on both sides. Its coefficient on the right tends to zero. [Note 221, Section 6](notebook/221-group-count.md) changes the numerical bounds to include absolute correlations up to 0.51.
-4. **Compare actual merging.** [Note 222](notebook/222-group-loss.md) shows how a gain can occur while all other groups miss the threshold. A loss requires a different set of inequalities. Check the case where only part of an outside group participates. The proposed strict gain would contradict the minimal number of coordinates in a counterexample.
-5. **Compare errors with pair contributions.** [Note 217, Sections 5–7](notebook/217-standalone.md) separates the exact independent contribution and pair deficits. [Note 219](notebook/219-three-weights.md) chooses one pair for each triple using its weights and correlations. [Note 220](notebook/220-selective-triples.md) keeps signed expectations for triples whose correlations are all below 0.001 in absolute value.
-6. **Use the final parameters.** [Note 223](notebook/223-halfplus.md) replaces a density estimate that can fail for singular triples with exponential tilting. It also updates the parameter comparisons. Earlier constants in Notes 217–220 apply to their own versions of the argument.
-
-## What a replication can establish
-
-Run [the checks](REPRODUCE.md) and inspect the [integer box program](notebook/checks/audit_halfplus_triples.py). It bounds functions on continuous parameter boxes using directed integer rounding. A separate [SMT-LIB file](notebook/halfplus-lemmas.smt2) asks seven questions in real algebra. Other scripts enumerate finite examples to test set inclusions. Each method has a different scope.
-
-A reviewer can start with the passage from a sample-dependent successful set to a fixed interval in Note 222, Section 4, or the uniformity of the band estimates in Note 221, Section 5. The programs do not check these analytic steps. A useful correction identifies the exact implication, the assumptions it needs, and which later claims it affects.
+The interval computation covers continuous boxes. The set tests cover specific finite inputs. The SMT-LIB file checks eight real-algebra statements. The analytic proof still awaits independent review.

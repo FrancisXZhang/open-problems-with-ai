@@ -1,6 +1,6 @@
 # Reproduction / 复算
 
-[001 · Paper / 英文稿](../../preprints/001-gaussian-simes/paper.pdf) · [中文证明](notebook/223-halfplus.md) · [Programs / 程序](notebook/checks/) · [Logs / 输出](notebook/results/)
+[001 · Paper / 英文稿](../../preprints/001-gaussian-simes/paper.pdf) · [中文证明](notebook/228-four-fifths.md) · [Programs / 程序](notebook/checks/) · [Logs / 输出](notebook/results/)
 
 Run from the repository root. The first three checks use only the Python standard library.\
 从仓库根目录执行。前三项检查只依赖 Python 标准库。
@@ -12,10 +12,10 @@ python3 -B replay.py
 
 | Check / 检查 | Reference output / 记录 |
 | --- | --- |
-| [Triple exponents / 三项指数](notebook/checks/audit_halfplus_triples.py) | [16,926 + 1,208 boxes](notebook/results/halfplus-triples-checks.txt) |
-| [Merging / 合并](notebook/checks/audit_halfplus.py) | [159,049 cells](notebook/results/halfplus-checks.txt) |
-| [Allocation / 分摊](notebook/checks/audit_selective_triples.py) | [81,466 cells](notebook/results/selective-triples-checks.txt) |
-| [Real algebra / 实代数](notebook/halfplus-lemmas.smt2) | [7 × unsat](notebook/results/halfplus-lemmas-checks.txt) |
+| [Scalar bounds / 标量比较](notebook/checks/audit_four_fifths_bounds.py) | [Exact fractions / 有理数](notebook/results/four-fifths-bounds-checks.txt) |
+| [Triple exponents / 三元组指数](notebook/checks/audit_four_fifths_triples.py) | [1,605,209 + 1,159 boxes](notebook/results/four-fifths-triples-checks.txt) |
+| [Set inclusions / 集合关系](notebook/checks/audit_four_fifths_sets.py) | [87,561 + 716,504 cells](notebook/results/four-fifths-sets-checks.txt) |
+| [Real algebra / 实代数](notebook/four-fifths-lemmas.smt2) | [8 × unsat](notebook/results/four-fifths-lemmas-checks.txt) |
 
 ## Extended checks / 扩展检查
 
@@ -29,5 +29,5 @@ python3 -m pip install -r requirements.txt
 python3 -B replay.py --all
 ~~~
 
-[The runner](replay.py) compares 12 outputs, including eight historical checks. A mismatch produces a diff and a nonzero exit code. The seven algebraic queries cover specific inequalities. The probability arguments still need independent review.\
-完整复算比较 12 份记录，其中 8 份是历史检查。若不匹配，程序会显示差异并返回非零退出码。七项代数检查只覆盖指定不等式，概率论证明仍待独立复核。
+[The runner](replay.py) compares 16 outputs, including twelve historical checks. A mismatch produces a diff and a nonzero exit code. The eight current algebraic queries cover specific inequalities. The probability arguments still need independent review.\
+完整复算比较 16 份记录，其中 12 份是历史检查。若不匹配，程序会显示差异并返回非零退出码。本版八项代数检查只覆盖指定不等式，概率论证明仍待独立复核。

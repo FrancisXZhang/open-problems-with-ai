@@ -4,7 +4,12 @@
 
 ## 2026-12-13
 
-**001 · Gaussian Simes**
+**001 · Gaussian Simes · Revision 2 / 第二版**
+
+- [Note 228](statistics/gaussian-simes/notebook/228-four-fifths.md) extends the proposed small-level range to $m\le\alpha^{-4/5}$ and gives a quantitative deficit and equality criterion. The general problem remains open here.
+- 第 228 篇将草稿的维数范围从 $\alpha^{-0.505}$ 扩大至 $\alpha^{-0.8}$，给出余量下界与等号条件。仍要求水平充分小，尚待独立复核。
+
+**001 · [Revision 1 / 第一版](https://github.com/FrancisXZhang/open-problems-with-ai/blob/f23e7b6417ee5a7110816308ceb10c913d3d1e0a/preprints/001-gaussian-simes/paper.pdf)**
 
 - Added a bilingual overview and an English proof outline for the small-level result. Grouped the working notes by number and separated programs from outputs. The mathematical claim is unchanged.
 - 新增双语概览和小水平结果的英文证明提纲。历史笔记按编号分组，程序和输出分列。本次整理未改变数学主张。

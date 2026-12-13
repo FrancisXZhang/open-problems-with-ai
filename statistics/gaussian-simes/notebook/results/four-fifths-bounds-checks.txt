@@ -1,0 +1,11 @@
+partner count boxes 223 worst upper 52382862000/97051528429 gap > 1/40
+adjacent k 3 intervals 67 floor in millionths 4061
+adjacent k 4 intervals 7 floor in millionths 15089
+adjacent k 5 intervals 4 floor in millionths 45294
+adjacent k 6 intervals 4 floor in millionths 163853
+signed minimum 48827977/250005000 at 3
+disjoint minimum 29991/50000 at 3
+adjacent large minimum 9979/50000 at 7
+relaxed minimum 19997/50000 at 3
+tail margins 727866/166765 23/5
+all scalar comparisons passed

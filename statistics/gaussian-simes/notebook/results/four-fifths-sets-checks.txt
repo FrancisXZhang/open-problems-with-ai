@@ -1,0 +1,7 @@
+support (1, 2, 3, 5) {'at_zero': 622, 'cells': 20736, 'remove': 1764, 'short': 10654, 'two_bands': 192}
+support (1, 1, 1, 1, 1) {'at_zero': 391, 'cells': 7776, 'remove': 1056, 'short': 5880}
+support (1, 1, 1, 2, 3) {'at_zero': 2154, 'cells': 59049, 'remove': 8106, 'short': 57779}
+relaxation (1, 2, 3, 5) {'cells': 49504, 'leader': 7448, 'loss2': 2244, 'loss3': 3930, 'loss4': 2874}
+relaxation (1, 1, 1, 1, 1) {'cells': 100000, 'diffuse': 2076, 'leader': 25770, 'loss2': 9000, 'loss3': 8085, 'loss4': 7126, 'loss5': 2076}
+relaxation (1, 1, 1, 2, 3) {'cells': 567000, 'leader': 180349, 'loss2': 36030, 'loss3': 36646, 'loss4': 48716, 'loss5': 22668}
+total support cells 87561 total relaxation cells 716504

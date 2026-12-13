@@ -1,0 +1,9 @@
+scale 10000000 cutoff 100 weight exponent 8000000 correlation cap 8100000 gap 100000
+mask 1 accepted 163 excluded 0 using triangle 0 depth 13 gap units 104198
+mask 2 accepted 180 excluded 0 using triangle 0 depth 13 gap units 104198
+mask 3 accepted 2881 excluded 2 using triangle 0 depth 20 gap units 100132
+mask 4 accepted 176 excluded 0 using triangle 0 depth 13 gap units 115898
+mask 5 accepted 6365 excluded 16 using triangle 0 depth 25 gap units 100214
+mask 6 accepted 7847 excluded 19 using triangle 0 depth 25 gap units 100031
+mask 7 accepted 1587597 excluded 1122 using triangle 833904 depth 34 gap units 100000
+totals 1605209 1159 833904
