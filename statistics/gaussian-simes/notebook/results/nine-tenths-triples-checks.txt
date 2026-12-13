@@ -1,0 +1,9 @@
+scale 200000 upper 380000 cap 182000 delta 1 gap 400
+mask 1 accepted 319 excluded 1 using triangle 0 depth 16 gap units 576
+mask 2 accepted 321 excluded 0 using triangle 0 depth 16 gap units 576
+mask 3 accepted 3673 excluded 4 using triangle 0 depth 24 gap units 401
+mask 4 accepted 320 excluded 0 using triangle 0 depth 17 gap units 617
+mask 5 accepted 6008 excluded 6 using triangle 0 depth 27 gap units 400
+mask 6 accepted 6289 excluded 10 using triangle 0 depth 27 gap units 400
+mask 7 accepted 7889918 excluded 1535 using triangle 5814039 depth 41 gap units 400
+totals 7906848 1556 5814039

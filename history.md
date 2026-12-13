@@ -4,12 +4,17 @@
 
 ## 2026-12-13
 
+**001 · [Gaussian Simes · Revision 3 / 第三版](preprints/001-gaussian-simes/paper.pdf)**
+
+[Note 235](statistics/gaussian-simes/notebook/235-nine-tenths.md) proposes the same deficit bound up to $m\le\alpha^{-9/10}$ for sufficiently small $\alpha$. Independent review is pending.\
+第 235 篇将草稿的维数指数从 $4/5$ 提高到 $9/10$。仍要求显著性水平充分小，尚未解决一般问题。
+
 **001 · [Weak-correlation supplement / 弱相关补充](statistics/gaussian-simes/notebook/230-growing-constants.md)**
 
 [Notes 229–230](statistics/gaussian-simes/GUIDE.md) give a separate draft with an explicit small-level cutoff for equal weights under a correlation restriction.\
 第 229、230 篇讨论等权且最大绝对相关受限的情形。显式常数只适用于这项补充结果。
 
-**001 · Gaussian Simes · Revision 2 / 第二版**
+**001 · [Gaussian Simes · Revision 2 / 第二版](https://github.com/FrancisXZhang/open-problems-with-ai/blob/198d45e2dc3c63ee4622e38cdb13ff76d70aa6af/preprints/001-gaussian-simes/paper.pdf)**
 
 - [Note 228](statistics/gaussian-simes/notebook/228-four-fifths.md) extends the proposed small-level range to $m\le\alpha^{-4/5}$ and gives a quantitative deficit and equality criterion. The general problem remains open here.
 - 第 228 篇将草稿的维数范围从 $\alpha^{-0.505}$ 扩大至 $\alpha^{-0.8}$，给出余量下界与等号条件。仍要求水平充分小，尚待独立复核。

@@ -6,14 +6,18 @@ from pathlib import Path
 import shutil
 import subprocess
 import sys
+import tempfile
 
 BOOK = Path(__file__).resolve().parent / 'notebook'
 CORE = [
+    ('audit_nine_tenths_bounds.py', 'nine-tenths-bounds-checks.txt'),
+    ('audit_nine_tenths_triples.cpp', 'nine-tenths-triples-checks.txt'),
+    ('audit_spoke_direct.py', 'spoke-direct-checks.txt'),
+]
+EXTRA = [
     ('audit_four_fifths_bounds.py', 'four-fifths-bounds-checks.txt'),
     ('audit_four_fifths_triples.py', 'four-fifths-triples-checks.txt'),
     ('audit_four_fifths_sets.py', 'four-fifths-sets-checks.txt'),
-]
-EXTRA = [
     ('audit_growing_order.py', 'growing-order-checks.txt'),
     ('audit_halfplus_triples.py', 'halfplus-triples-checks.txt'),
     ('audit_halfplus.py', 'halfplus-checks.txt'),
@@ -28,19 +32,27 @@ EXTRA = [
     ('check_moving_tilt.py', 'moving-tilt-checks.txt'),
 ]
 FORMAL = [
+    ('nine-tenths-lemmas.smt2', 'nine-tenths-lemmas-checks.txt'),
+    ('outsider-degree.smt2', 'outsider-degree-checks.txt'),
     ('four-fifths-lemmas.smt2', 'four-fifths-lemmas-checks.txt'),
     ('halfplus-lemmas.smt2', 'halfplus-lemmas-checks.txt'),
 ]
 
-def replay(program, log):
+def replay(program, log, tmp):
     if program.endswith('.smt2'):
         exe = shutil.which('z3')
         if not exe:
             raise SystemExit('Missing z3. Activate the project environment.')
+    elif program.endswith('.cpp'):
+        compiler = shutil.which(os.environ.get('CXX', 'c++'))
+        if not compiler:
+            raise SystemExit('Missing C++17 compiler. Set CXX to the compiler executable.')
+        exe = str(Path(tmp).resolve() / 'triples')
+        subprocess.run([compiler, '-std=c++17', '-O2', str(BOOK / 'checks' / program), '-o', exe], check=True)
     else:
         exe = sys.executable
     env = dict(os.environ, OPENBLAS_NUM_THREADS='1', PYTHONDONTWRITEBYTECODE='1')
-    run = subprocess.run([exe, program], cwd=BOOK if program.endswith('.smt2') else BOOK / 'checks', env=env, check=True,
+    run = subprocess.run([exe] if program.endswith('.cpp') else [exe, program], cwd=BOOK if program.endswith('.smt2') else BOOK / 'checks', env=env, check=True,
                          text=True, encoding='utf-8', stdout=subprocess.PIPE)
     expected = (BOOK / 'results' / log).read_text(encoding='utf-8')
     if run.stdout != expected:
@@ -57,15 +69,16 @@ def replay(program, log):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--all',action='store_true',help='include Z3 and historical checks')
-    parser.add_argument('--z3',action='store_true',help='include the eight real-algebra checks for Note 228')
+    parser.add_argument('--z3',action='store_true',help='include the nine real-algebra checks for Note 235')
     args=parser.parse_args()
     tasks=CORE.copy()
     if args.z3 or args.all:
         tasks.append(FORMAL[0])
     if args.all:
         tasks.extend(FORMAL[1:] + EXTRA)
-    for item in tasks:
-        replay(*item)
+    with tempfile.TemporaryDirectory(prefix='simes-') as tmp:
+        for item in tasks:
+            replay(*item, tmp)
     print(len(tasks),'outputs matched. The Gaussian argument still requires independent review.')
 
 if __name__ == '__main__':

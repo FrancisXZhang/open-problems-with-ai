@@ -1,0 +1,18 @@
+scale 300000000 delta 1500 step 60000 cutoff 120
+occupancy boxes 6023 gap units 3000126
+adjacent order 3 intervals 4500 gap units 2562496
+adjacent order 4 intervals 4500 gap units 1524030
+adjacent order 5 intervals 4500 gap units 7550863
+adjacent order 6 intervals 4500 gap units 18523586
+adjacent order 7 intervals 4500 gap units 33017952
+adjacent order 8 intervals 4500 gap units 50141795
+adjacent order 9 intervals 4500 gap units 69267108
+adjacent order 10 intervals 4500 gap units 89948589
+adjacent order 11 intervals 4500 gap units 111873702
+spoke intervals 4550 tilts 51
+signed gap units 28545600 at 3
+separate gap units 89973000 at 3
+adjacent large gap units 29802000 at 12
+relaxed gap units 59991000 at 3
+tail gap units 1238592737 1020000000
+all scalar comparisons passed

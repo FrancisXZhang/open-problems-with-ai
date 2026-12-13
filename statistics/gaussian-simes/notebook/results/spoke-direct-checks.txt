@@ -1,0 +1,10 @@
+direct check, z intervals 5400 r intervals 5460
+order 3 v 14/25 floor in millionths 5482
+order 4 v 12/25 floor in millionths 4499
+order 5 v 19/50 floor in millionths 7726
+order 6 v 19/50 floor in millionths 61874
+order 7 v 19/50 floor in millionths 102248
+order 8 v 19/50 floor in millionths 137267
+order 9 v 19/50 floor in millionths 177939
+order 10 v 19/50 floor in millionths 234103
+order 11 v 19/50 floor in millionths 299900
