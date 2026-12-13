@@ -1,0 +1,6 @@
+labelled graphs on 3 vertices 27
+labelled graphs on 4 vertices 729
+labelled graphs on 5 vertices 59049
+weights 1 2 4 threshold cells 512 graph and threshold cases 13824
+weights 1 1 1 1 threshold cells 625 graph and threshold cases 455625
+weights 1 1 2 2 threshold cells 2401 graph and threshold cases 1750329

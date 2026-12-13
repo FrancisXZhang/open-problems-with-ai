@@ -36,15 +36,16 @@
     #v(6pt)
     *Partial result* #h(3pt) #label[局部结论 · 待独立复核]
 
-    For sufficiently small $alpha$ the outline treats $m <= alpha^(-0.9)$. A #url(stats+"notebook/238-eleven-twelfths.md")[supplement] proposes #box[$m <= alpha^(-11/12)$]. The cutoff is unknown.
+    Both drafts require sufficiently small $alpha$. The #url(stats+"notebook/238-eleven-twelfths.md")[first] allows any correlation matrix for $m <= alpha^(-11/12)$. The #url(stats+"notebook/243-separated.md")[second] treats $m <= alpha^(-21/20)$ under the condition
+    $ sqrt(1-rho_(i j)^2) >= alpha^(1/500) quad (i != j). $
 
-    仅限 $alpha$ 充分小。提纲讨论 $m <= alpha^(-0.9)$，#url(stats+"notebook/238-eleven-twelfths.md")[补充稿]提出 $m <= alpha^(-11/12)$。尚未给出水平起点，一般问题仍未解决。
+    两份补充稿均要求 $alpha$ 充分小。#url(stats+"notebook/238-eleven-twelfths.md")[第一份]允许任意相关矩阵，覆盖 $m <= alpha^(-11/12)$。#url(stats+"notebook/243-separated.md")[第二份]在上述间隔条件下覆盖 $m <= alpha^(-21/20)$。尚无显式水平起点。
     #v(6pt)
     #label[Supporting material / 核验材料]
     #linebreak()
-    The integer calculations check estimates used in the proof. The probabilistic argument still needs independent review.
+    The checks cover algebraic bounds and finite examples. The general question remains open here.
 
-    整数计算核对了证明中的部分不等式。概率论推导仍待独立复核。
+    程序核对了代数界和有限算例。一般问题仍未解决。
     #v(4pt)
     #url(base+"/blob/main/preprints/001-gaussian-simes/paper.pdf")[Paper (PDF)] #h(9pt)
     #url(stats+"notebook/235-nine-tenths.md")[中文证明] #h(9pt)

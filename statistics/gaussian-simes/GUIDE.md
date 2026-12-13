@@ -38,3 +38,18 @@ $$
 $$
 
 Here $F$ denotes the Simes rejection probability. The estimate applies to any finite number of tests under the stated correlation bound. Its explicit cutoff applies only to this supplement. Check the corner subtraction in the density integral and the count of matchings when sampling indices with replacement. [Finite checks](notebook/checks/audit_growing_order.py) cover integer configurations only.
+
+## A different range with separated directions
+
+[Note 243](notebook/243-separated.md) proposes that for a fixed upper bound $R$ on the largest-to-smallest weight ratio, there are constants $c_R,\alpha_0(R)>0$ such that
+$$
+\alpha-F\ge c_R a^2\alpha^2\sum_{i<j}w_iw_j\rho_{ij}^2
+$$
+whenever $0<\alpha<\alpha_0(R)$, $m\le\alpha^{-21/20}$ and $\sqrt{1-\rho_{ij}^2}\ge\alpha^{1/500}$ for every distinct pair. This permits singular laws and mixed signs. Almost coincident directions may violate the last condition. The cutoff is unknown.
+
+1. [Note 239](notebook/239-triple-obstruction.md) constructs a block where the ratio of the raw triple sum to the pair deficit diverges, starting at the exponent $2\sqrt2/3$. The block satisfies Simes at every level.
+2. [Note 240](notebook/240-local-row-count.md) gives each coordinate a local share. It can use all neighbors whose signed projection agrees strongly enough with that coordinate. Check the transfer of Gaussian mass to a narrow band, especially as the standardized threshold tends to zero. The second moment uses two different bounds on counts of neighboring pairs.
+3. [Note 241](notebook/241-star-decomposition.md) splits the remaining error by the largest successful set. [Note 242](notebook/242-star-errors.md) bounds triples containing both a strong edge and an edge excluded by the local rule. These can be the same edge. The interpolation in Section 5 handles arbitrarily small correlations.
+4. [Note 243](notebook/243-separated.md) first bounds the absolute error. For a hypothetical sequence approaching equality, this restricts the number of strong edges. A second application of the triple estimate makes the error smaller than the available deficit.
+
+The [checks](REPRODUCE.md) cover scalar inequalities and small finite examples. They leave the probabilistic argument and its uniformity in the dimension to be reviewed.

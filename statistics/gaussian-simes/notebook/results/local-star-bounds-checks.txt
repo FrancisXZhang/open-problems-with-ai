@@ -1,0 +1,25 @@
+first count exponent < 29/250 coarse margin 91/460
+order 3 minimum ppm 99600
+order 4 minimum ppm 920200
+order 5 minimum ppm 1773500
+order 6 minimum ppm 2659500
+order 7 minimum ppm 3575700
+order 8 minimum ppm 4489600
+order 9 minimum ppm 5391200
+order 10 minimum ppm 6280500
+order 11 minimum ppm 7157500
+tail exponent 57921/5165 quad gap 729/400
+weak 0 1 loss None boxes 20
+base 0 1 loss None boxes 27334
+local 0 1/5 loss 1/500 boxes 32
+mixed 0 1/5 intervals 76 floor ppm 5078 pair gain ppm 3982
+local 1/5 49/200 loss 31/1000 boxes 53
+mixed 1/5 49/200 intervals 10 floor ppm 5793 pair gain ppm 302333
+local 49/200 7/25 loss 29/500 boxes 69
+mixed 49/200 7/25 intervals 16 floor ppm 5428 pair gain ppm 335574
+local 7/25 39/125 loss 19/250 boxes 78
+mixed 7/25 39/125 intervals 11 floor ppm 5010 pair gain ppm 361500
+local 39/125 7/20 loss 87/1000 boxes 119
+mixed 39/125 7/20 intervals 5 floor ppm 6906 pair gain ppm 388609
+mixed 7/20 1 intervals 9 floor ppm 6048 pair gain ppm 402518
+all exact comparisons passed

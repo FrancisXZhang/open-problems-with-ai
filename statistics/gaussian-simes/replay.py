@@ -38,6 +38,11 @@ SUPPLEMENT = [
     ('audit_joint_sets.py', 'joint-sets-checks.txt'),
     ('tensor-pair.smt2', 'tensor-pair-checks.txt'),
 ]
+SEPARATED = [
+    ('audit_local_star_bounds.py', 'local-star-bounds-checks.txt'),
+    ('local-star.smt2', 'local-star-checks.txt'),
+    ('audit_local_star_sets.py', 'local-star-sets-checks.txt'),
+]
 FORMAL = [
     ('nine-tenths-lemmas.smt2', 'nine-tenths-lemmas-checks.txt'),
     ('outsider-degree.smt2', 'outsider-degree-checks.txt'),
@@ -76,16 +81,19 @@ def replay(program, log, tmp):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--all',action='store_true',help='include Z3 and historical checks')
-    parser.add_argument('--supplement',action='store_true',help='run only the five checks for Notes 236–238')
+    group=parser.add_mutually_exclusive_group()
+    group.add_argument('--separated',action='store_true',help='run only the three checks for Notes 240–243')
+    group.add_argument('--supplement',action='store_true',help='run only the five checks for Notes 236–238')
     parser.add_argument('--z3',action='store_true',help='include the nine real-algebra checks for Note 235')
     args=parser.parse_args()
-    if args.supplement and (args.z3 or args.all):
-        parser.error('Run --supplement by itself or use --all for the full archive.')
-    tasks=SUPPLEMENT.copy() if args.supplement else CORE.copy()
+    if (args.supplement or args.separated) and (args.z3 or args.all):
+        parser.error('Use --supplement or --separated alone, or --all for the full archive.')
+    selected=SEPARATED if args.separated else SUPPLEMENT if args.supplement else CORE
+    tasks=selected.copy()
     if args.z3 or args.all:
         tasks.append(FORMAL[0])
     if args.all:
-        tasks.extend(FORMAL[1:] + SUPPLEMENT + EXTRA)
+        tasks.extend(FORMAL[1:] + SUPPLEMENT + SEPARATED + EXTRA)
     with tempfile.TemporaryDirectory(prefix='simes-') as tmp:
         for item in tasks:
             replay(*item, tmp)

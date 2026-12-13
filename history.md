@@ -4,6 +4,11 @@
 
 ## 2026-12-13
 
+**001 · [Local shares / 局部份额](statistics/gaussian-simes/notebook/243-separated.md)**
+
+With a separation condition, the draft reaches $m\le\alpha^{-21/20}$ for sufficiently small $\alpha$. [Note 239](statistics/gaussian-simes/notebook/239-triple-obstruction.md) shows why summing all triples can fail.\
+第 240 至 243 篇按中心坐标分配份额，要求 $\sqrt{1-\rho_{ij}^2}\ge\alpha^{1/500}$。第 239 篇给出旧估计的反例，原猜想仍未解决。
+
 **001 · [Shared neighbors / 共同伙伴](statistics/gaussian-simes/notebook/238-eleven-twelfths.md)**
 
 The supplement proposes $m\le\alpha^{-11/12}$ for sufficiently small $\alpha$. See the [English guide](statistics/gaussian-simes/GUIDE.md) for the two new counting steps.\
