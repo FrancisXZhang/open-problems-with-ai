@@ -4,6 +4,11 @@
 
 ## 2026-12-13
 
+**001 · [Comparing thresholds / 门槛比较](statistics/gaussian-simes/notebook/313-318/)**
+
+At 5%, the dense-case draft now allows absolute off-diagonal correlations through 0.60 under its row condition. The argument compares two thresholds for the same projection.\
+第 313 至 318 篇将同一投影在两个门槛上的概率联系起来，另有因素数可随检验数增长的显式条件。待独立复核。
+
 **001 · [Two common factors / 两个共同因素](statistics/gaussian-simes/notebook/310-312/)**
 
 The new draft gives explicit thresholds for 13 parameter ranges at the 5% level, including singular examples.\

@@ -25,7 +25,7 @@ $$
 
 [5% example / 一页算例](../../preprints/001-gaussian-simes/five-percent.pdf) · [Derivation / 推导](notebook/268-276/276-five-percent.md) · One model with 1,001 tests and three directions. 仅限一个有三个不同方向的具体模型。
 
-[Dense dependence / 稠密相关](notebook/305-309/) · Levels through 25% for sufficiently large $m$ under row and pair conditions. 逐行与成对相关受限，维数起点未知。
+Dense dependence / 稠密相关 $(i\ne j)$ · [5% with $|\rho_{ij}|\le0.60$](notebook/313-318/) · [25% with $|\rho_{ij}|\le0.50$](notebook/305-309/) · Both require row bounds and sufficiently large $m$. 两者还需逐行条件，维数起点未知。
 
 [Adding tests / 添加检验](notebook/301-304/) · Arbitrary Gaussian extensions of a specified size under subset bounds. 子集相关条件下允许添加限定数量的任意相关高斯检验。
 

@@ -1,0 +1,16 @@
+Scalar bounds passed
+G(1.95) in (5117611, 5117612) / 10^8
+Derivative prefactor in (24417302, 24417303) / 10^8
+Band ratio at t=1.95, x=1 in (107646286, 107646287) / 10^8
+Band ratio at t=4, x=1 in (143610012, 143610013) / 10^8
+Band ratio at t=4, x=1.55 in (972779466, 972779467) / 10^8
+Band ratio at t=5.6, x=1.55 in (355464214, 355464215) / 10^8
+Band ratio at t=5.6, x=1.68 in (629570074, 629570075) / 10^8
+All three bands passed
+F_5.6(0) in (392589, 392590) / 10^16
+delta_5.6 / 19 in (34587352, 34587353) / 10^16
+Amplification exponent in (62452872, 62452873) / 10^8
+Conditional probability cost in (50675270, 50675271) / 10^8
+Ratio after time change in (12350250, 12350251) / 10^8
+Shift and integral bounds passed
+Finite weighted inequalities at x >= 3 passed

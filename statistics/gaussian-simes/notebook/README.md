@@ -7,6 +7,7 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [313–318](313-318/) | Gaussian projections at two thresholds / 两个门槛上的高斯投影 |
 | [310–312](310-312/) | Two common factors at 5% / 两个共同因素下的 5% 检验 |
 | [305–309](305-309/) | Dense Gaussian dependence / 稠密高斯相关 |
 | [301–304](301-304/) | Adding correlated tests / 添加相关检验 |
