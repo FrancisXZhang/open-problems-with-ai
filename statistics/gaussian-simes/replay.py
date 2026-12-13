@@ -80,6 +80,10 @@ QUERIES = [
     ('audit_query_derivatives.py', 'query-derivatives-checks.txt'),
     ('audit_query_geometry.py', 'query-geometry-checks.txt'),
 ]
+HORIZON = [
+    ('certify_horizon.py', 'horizon-checks.txt'),
+    ('horizon.smt2', 'horizon-algebra.txt'),
+]
 CLOSE = [
     ('certify_close_times.py', 'close-times-checks.txt'),
     ('close-times.smt2', 'close-times-algebra.txt'),
@@ -179,6 +183,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--all',action='store_true',help='include Z3 and historical checks')
     group=parser.add_mutually_exclusive_group()
+    group.add_argument('--horizon',action='store_true',help='run the two local checks for Notes 325–330')
     group.add_argument('--close',action='store_true',help='run the two local checks for Notes 319–324')
     group.add_argument('--shift',action='store_true',help='run the two local checks for Notes 313–318')
     group.add_argument('--factors',action='store_true',help='run the two local checks for Notes 310–312')
@@ -196,10 +201,12 @@ def main():
     group.add_argument('--supplement',action='store_true',help='run only the five checks for Notes 236–238')
     parser.add_argument('--z3',action='store_true',help='include the 14 real-algebra checks for Note 250')
     args=parser.parse_args()
-    if (args.supplement or args.separated or args.anchor or args.neighborhood or args.two_pass or args.windows or args.example or args.queries or args.singular or args.growth or args.rows or args.dense or args.factors or args.shift or args.close) and (args.z3 or args.all):
-        parser.error('Use --close, --shift, --factors, --dense, --rows, --growth, --singular, --queries, --windows, --example, --two-pass, --neighborhood, --anchor, --supplement or --separated alone, or --all for the full archive.')
+    if (args.supplement or args.separated or args.anchor or args.neighborhood or args.two_pass or args.windows or args.example or args.queries or args.singular or args.growth or args.rows or args.dense or args.factors or args.shift or args.close or args.horizon) and (args.z3 or args.all):
+        parser.error('Use --horizon, --close, --shift, --factors, --dense, --rows, --growth, --singular, --queries, --windows, --example, --two-pass, --neighborhood, --anchor, --supplement or --separated alone, or --all for the full archive.')
     selected = CORE
-    if args.close:
+    if args.horizon:
+        selected = HORIZON
+    elif args.close:
         selected = CLOSE
     elif args.shift:
         selected = SHIFT
@@ -233,7 +240,7 @@ def main():
     if args.z3 or args.all:
         tasks.append(FORMAL[0])
     if args.all:
-        tasks.extend(FORMAL[1:] + REVISION3 + SUPPLEMENT + SEPARATED + ANCHOR + NEIGHBORHOOD + TWO_PASS + WINDOWS + QUERIES + SINGULAR + GROWTH + ROWS + DENSE + FACTORS + SHIFT + CLOSE + EXTRA)
+        tasks.extend(FORMAL[1:] + REVISION3 + SUPPLEMENT + SEPARATED + ANCHOR + NEIGHBORHOOD + TWO_PASS + WINDOWS + QUERIES + SINGULAR + GROWTH + ROWS + DENSE + FACTORS + SHIFT + CLOSE + HORIZON + EXTRA)
     with tempfile.TemporaryDirectory(prefix='simes-') as tmp:
         for item in tasks:
             replay(*item, tmp)

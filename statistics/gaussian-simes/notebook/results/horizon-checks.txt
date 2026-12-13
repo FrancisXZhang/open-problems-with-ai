@@ -1,0 +1,10 @@
+325 posterior lower bound in (2389015, 2389016) / 10^8
+326 earlier cost in (50530822, 50530823) / 10^8
+326 early gain x 10^10 in (368652741, 368652742) / 10^8
+326: both sets of finite horizon constants passed
+327 eta x 10^12 in (184605387, 184605388) / 10^8
+327 G(3.4) in (67385, 67386) / 10^8
+327 partner gap in (2989930, 2989931) / 10^8
+327 eta q x 10^86 in (485012884, 485012885) / 10^8
+327 tau cutoff x 10^100 in (620433220, 620433221) / 10^8
+328-330: scalar bounds and 17493 integer cyclic inner products passed

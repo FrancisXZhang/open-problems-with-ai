@@ -4,6 +4,11 @@
 
 ## 2026-12-13
 
+**001 · [Conditions on the correlation matrix / 从相关矩阵判断](statistics/gaussian-simes/notebook/325-330/)**
+
+A finite threshold bound leads to conditions on row counts and row mean squares. One low-rank family lies outside the earlier residual condition.\
+第 325 至 330 篇从相关矩阵直接给出充分条件，允许邻居比例或每行平均相关平方降到零。待独立复核。
+
 **001 · [Correlations approaching one / 组内相关趋近 1](statistics/gaussian-simes/notebook/319-324/)**
 
 For a family of singular models with $g$ groups, the upper endpoint $1-1/\log g$ and the within-group correlations both tend to one.\
