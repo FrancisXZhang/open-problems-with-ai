@@ -33,6 +33,7 @@ python3 -m pip install -r requirements.txt
 python3 -B replay.py --supplement
 python3 -B replay.py --separated
 python3 -B replay.py --anchor
+python3 -B replay.py --neighborhood
 python3 -B replay.py --all
 ~~~
 
@@ -66,5 +67,14 @@ Use `--anchor` for [Notes 251–255](notebook/251-255/). The checks cover select
 | [Subset comparisons / 子集比较](notebook/checks/audit_anchor_sets.py) | [108,555 cases / 组](notebook/results/anchor-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/anchor-lemmas.smt2) | [12 × unsat](notebook/results/anchor-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 39 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 39 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and Z3 are needed for these three checks.\
+第 256 至 261 篇的三项复算只需 Python 3 和 Z3。
+
+| Local weight / 邻域总权重 | Output / 记录 |
+| --- | --- |
+| [Rational comparisons / 有理数比较](notebook/checks/audit_neighborhood_bounds.py) | [Margins / 余量](notebook/results/neighborhood-bounds-checks.txt) |
+| [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
+| [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
+
+[The runner](replay.py) compares 42 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 42 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

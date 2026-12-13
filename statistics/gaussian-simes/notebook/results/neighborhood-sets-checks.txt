@@ -1,0 +1,5 @@
+subadditivity checks 352947
+cases 248832 one or fewer retained groups 1590 rescued 1590 multiple 61944 multiple with no merged rejection 2340 single group losses 41472
+cases 248832 one or fewer retained groups 1142 rescued 1142 multiple 49410 multiple with no merged rejection 252 single group losses 24192
+cases 262144 one or fewer retained groups 846 rescued 846 multiple 37316 multiple with no merged rejection 0 single group losses 57344
+total samples, rescues, multi-group differences, single group losses (759808, 3578, 2592, 123008)

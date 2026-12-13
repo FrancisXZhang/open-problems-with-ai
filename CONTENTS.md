@@ -15,6 +15,7 @@ All [drafts](statistics/gaussian-simes/) require sufficiently small $\alpha$. Th
 | --- | --- | --- |
 | [Outline / 提纲](preprints/001-gaussian-simes/paper.pdf) | $m\le\alpha^{-14/15}$ | None / 无 |
 | [Local shares / 局部份额](statistics/gaussian-simes/notebook/243-separated.md) | $m\le\alpha^{-21/20}$ | $\sqrt{1-\rho_{ij}^2}\ge\alpha^{1/500}$ for $i\ne j$ |
+| [Local weight / 邻域总权重](statistics/gaussian-simes/notebook/256-261/) | Any finite $m$ / 任意有限项数 | $\min_i\sum_{j:\sqrt{1-\rho_{ij}^2}\le10^{-4}} 1\ge m\alpha^{14/15}$ |
 
 [Grouped coordinates / 成组情形](statistics/gaussian-simes/notebook/246-group-range.md) · The same exponent can apply to the group count under extra assumptions. 在额外条件下，$21/20$ 可用于限制组数。
 

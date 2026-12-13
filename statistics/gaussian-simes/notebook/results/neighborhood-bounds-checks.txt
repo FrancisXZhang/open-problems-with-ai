@@ -1,0 +1,28 @@
+near group residual exponent 1/10000 > 9/25000000
+group loss absorption 1/1000 > 1/10000
+neighbor median upper 49/25 > 5803/3000
+mean minus quantile limit 299988397/600000000000 > 3/100000
+conditional tail at 2a 899999940000001/20000000000000000 > 1/50
+exceptional weight 199/200 > 2803/3000
+separation 47/2925 > 1/100
+width relative to a group 37/600 > 3/50
+outside conditional probability 19997/300000 > 3/50
+weak residual gate 21294071/900003000 > 1/50
+strong residual gate 71/3000 > 1/50
+gate shift cost 43/1000 > 21/500
+gate stays positive 1/20 > 3/200
+coarse displacement coefficient 9/160000 > 441/1250000000
+coarse tail rate 15625/49 > 201
+large threshold tail rate 625000000/441 > 101
+large threshold series 1584 > 150
+representative cap 77841/40000 > 29/15
+small retained mass 399/200 > 1990921/1000000
+required gap 349/250 > 279/200
+tail Markov 170 > 150
+rare envelope 86/5 > 1001/1000
+small gap relative to Q 20 > 16
+strong pair margin 37/600 > 3/50
+weak tuples (minimum at k=2) 149971/2250000 > 3/50
+big weak set with one band 19528974/1501195 > 10
+retained power 1/50 > 1/1000
+All selected margins passed.

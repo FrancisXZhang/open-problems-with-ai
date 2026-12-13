@@ -33,19 +33,25 @@
     holds for every finite $m$, every $0 < alpha < 1$ and every correlation matrix, including singular ones.
 
     所有原假设都成立时，合并多个双侧高斯检验，误报概率会超过名义水平吗？允许任意正负相关，也允许相关矩阵奇异。
-    #v(6pt)
-    *Partial result* #h(3pt) #label[局部结论 · 待独立复核]
+    #v(13pt)
+    *Partial results* #h(3pt) #label[局部结论 · 待独立复核]
 
-    Both drafts require sufficiently small $alpha$. The #url(stats+"notebook/250-fourteen-fifteenths.md")[main draft] allows any correlation matrix for $m <= alpha^(-14/15)$. A #url(stats+"notebook/243-separated.md")[supplement] treats $m <= alpha^(-21/20)$ under the condition
-    $ sqrt(1-rho_(i j)^2) >= alpha^(1/500) quad (i != j). $
+    Let $sigma_(i j)=sqrt(1-rho_(i j)^2)$. Each draft proposes one sufficient condition for small $alpha$. The cutoff is unknown.
 
-    两份草稿均要求 $alpha$ 充分小。#url(stats+"notebook/250-fourteen-fifteenths.md")[主稿]允许任意相关矩阵，覆盖 $m <= alpha^(-14/15)$。#url(stats+"notebook/243-separated.md")[补充稿]在上述间隔条件下覆盖 $m <= alpha^(-21/20)$。尚无显式水平起点。
-    #v(6pt)
+    每行各列一个充分条件。三份草稿都要求 $alpha$ 充分小，尚无显式起点。
+    #v(5pt)
+    #set text(size:12pt)
+    #grid(columns:(.89fr,1.12fr),column-gutter:8pt,row-gutter:14pt,align:(left+horizon,left+horizon),
+      url(stats+"notebook/250-fourteen-fifteenths.md")[Any correlation / 任意相关], [$m<=alpha^(-14/15)$],
+      url(stats+"notebook/243-separated.md")[Separation / 方向分离], [$m<=alpha^(-21/20), quad sigma_(i j)>=alpha^(1/500) " for " i!=j$],
+      url(stats+"notebook/256-261/261-local-mass.md")[Local weight / 邻域总权重], [$min_i abs({j:sigma_(i j)<=10^(-4)}) >= m alpha^(14/15)$])
+    #set text(size:12.1pt)
+    #v(13pt)
     #label[Supporting material / 核验材料]
     #linebreak()
-    The checks cover algebraic bounds and finite examples. The general question remains open here.
+    The checks cover selected inequalities and finite examples. The general question remains open here.
 
-    程序核对了代数界和有限算例。一般问题仍未解决。
+    程序核对了部分不等式与有限算例。一般问题仍未解决。
     #v(4pt)
     #url(base+"/blob/main/preprints/001-gaussian-simes/paper.pdf")[Paper (PDF)] #h(9pt)
     #url(stats+"notebook/250-fourteen-fifteenths.md")[中文证明] #h(9pt)

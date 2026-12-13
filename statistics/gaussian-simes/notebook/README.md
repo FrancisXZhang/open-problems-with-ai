@@ -7,6 +7,7 @@ Start with Note 250. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [256–261](256-261/) | A minimum total weight in each neighborhood / 每个邻域的总权重下界 |
 | [251–255](251-255/) | Nearly identical tests and a limit of the triple estimate / 近重合检验组与三元组估计的限制 |
 | [250](250-fourteen-fifteenths.md) · [249](249-deficit-split.md) · [248](248-two-neighbor-classes.md) | Revision 4, two neighbor sets and the pair deficit / 第四版、两批邻居与两项余量 |
 | [247](247-necessary-concentration.md) · [246](246-group-range.md) · [245](245-cluster-weak.md) · [244](244-cluster-shares.md) | Local shares within groups / 保留组内坐标的局部份额 |

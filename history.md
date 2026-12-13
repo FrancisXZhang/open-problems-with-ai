@@ -4,6 +4,11 @@
 
 ## 2026-12-13
 
+**001 · [Local weight / 邻域总权重](statistics/gaussian-simes/notebook/256-261/)**
+
+Notes 256–261 extend the small-level draft to systems where each test has enough weight nearby. Three checks accompany the argument.\
+第 256 至 261 篇将单项权重下界放宽为邻域总权重下界。附三项复算，证明待独立复核。
+
 **001 · [Groups of nearly identical tests / 近重合检验组](statistics/gaussian-simes/notebook/251-255/)**
 
 Notes 251–255 examine a limit of the triple estimate and propose a separate bound for tightly grouped tests with a small total weight outside the groups.\

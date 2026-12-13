@@ -17,6 +17,7 @@ $$
 | --- | --- | --- |
 | [Revision 4 / 第四版](notebook/250-fourteen-fifteenths.md) | $m\le\alpha^{-14/15}$ | Any correlation matrix / 任意相关矩阵 |
 | [Local shares / 局部份额](notebook/243-separated.md) | $m\le\alpha^{-21/20}$ | $\sqrt{1-\rho_{ij}^2}\ge\alpha^{1/500}$ for $i\ne j$ |
+| [Local weight / 邻域总权重](notebook/256-261/) | Any finite $m$ / 任意有限项数 | $\min_i\sum_{j:\sqrt{1-\rho_{ij}^2}\le10^{-4}} 1\ge m\alpha^{14/15}$ |
 
 [Grouped coordinates / 成组情形](notebook/246-group-range.md) · See the conditions on group weights and distances. 另需组重及组内外距离条件。
 
