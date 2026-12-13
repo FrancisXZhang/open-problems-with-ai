@@ -8,15 +8,15 @@
 
 **双侧高斯 Simes 不等式**　[Outline / 英文提纲](preprints/001-gaussian-simes/two-passes.pdf) · [Source & build / 源码与编译](preprints/001-gaussian-simes/) · [中文证明](statistics/gaussian-simes/notebook/262-267/267-two-pass.md)
 
-The [bounds](statistics/gaussian-simes/) in the table require sufficiently small $\alpha$. The cutoff is unknown. The proofs await independent review.\
-表中结论均要求 $\alpha$ 充分小，尚无显式起点。允许奇异矩阵与正负相关。一般问题尚未解决。
+The [drafts](statistics/gaussian-simes/) await independent review. The first row requires sufficiently large $m$. The others require sufficiently small $\alpha$. The cutoffs are unknown.\
+首行要求 $m$ 充分大，其余各行要求 $\alpha$ 充分小。起点未知，证明待独立复核。一般问题尚未解决。
 
-| Draft / 稿件 | Equal weights / 等权时的项数 | Extra assumption / 附加条件 |
+| Draft / 稿件 | Range / 适用范围 | Extra assumption / 附加条件 |
 | --- | --- | --- |
+| [Growing row sums / 逐行平方和](statistics/gaussian-simes/notebook/292-296/) | $\alpha\le 1-m^{-10^{-6}}$ | $\max_i\sum_{j\ne i}\rho_{ij}^2\le m^{10^{-6}}$ |
 | [Two passes / 两轮计数](statistics/gaussian-simes/notebook/262-267/) | $m\le\alpha^{-19/20}$ | None / 无 |
 | [Local shares / 局部份额](statistics/gaussian-simes/notebook/243-separated.md) | $m\le\alpha^{-21/20}$ | $\sqrt{1-\rho_{ij}^2}\ge\alpha^{1/500}$ for $i\ne j$ |
 | [Unequal groups / 不等组重](statistics/gaussian-simes/notebook/277-282/) | $m\le\alpha^{-L}$, fixed / 固定 $L\ge1$ | Row and eigenvalue bounds after merging / 合并后须满足行与谱条件 |
-| [Growing dimension / 维数增长](statistics/gaussian-simes/notebook/288-291/) | $m\le\exp(\alpha^{-5\cdot10^{-8}})$ | $\sum_{j\ne i}\rho_{ij}^2\le H$ per row, fixed / 每行有固定上界 $H$ |
 | [Local weight / 邻域总权重](statistics/gaussian-simes/notebook/262-267/267-two-pass.md) | Any finite $m$ / 任意有限项数 | $\min_i\sum_{j:\sqrt{1-\rho_{ij}^2}\le10^{-4}} 1\ge m\alpha^{19/20}$ |
 
 [5% example / 一页算例](preprints/001-gaussian-simes/five-percent.pdf) · [Derivation / 推导](statistics/gaussian-simes/notebook/268-276/276-five-percent.md) · One model with 1,001 tests and three directions. 仅限一个有三个不同方向的具体模型。

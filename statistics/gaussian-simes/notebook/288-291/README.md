@@ -12,6 +12,9 @@ This upper endpoint eventually exceeds $m^{-\gamma}$ for every fixed $\gamma>0$.
 
 若每行非对角相关平方和有固定上界，草稿把可覆盖的显著性水平上限从维数的负幂推到对数的负幂。这个上限仍趋于零，指数很大，维数起点未知。一般猜想尚未解决。
 
+**Scope of the comparison / 比较范围**　The change of rate is relative to [Note 287](../283-287/). For equal weights and fixed $H$, [Notes 73–74](../051-100/73-energy-clusters.md) already address any fixed level below one for sufficiently large $m$. See also [Note 296](../292-296/).\
+这里的增长率只和第 287 篇比较。等权且行平方和有固定上界时，第 73–74 篇的另一条路线已覆盖充分大维数下的固定 5%。
+
 [Note 291](291-growing-degree.md) also allows a growing number of large correlations per row, subject to its explicit counting condition. Singular matrices and repeated directions are allowed. 第 291 篇另给出允许每行较大相关数增长的条件，允许奇异和完全重复的检验。
 
 | Notes / 笔记 | Main step / 关键步骤 |

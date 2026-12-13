@@ -4,10 +4,18 @@
 
 ## 2026-12-13
 
+**001 · [Growing row sums / 逐行平方和可增长](statistics/gaussian-simes/notebook/292-296/)**
+
+The new draft allows both row sums of squared correlations and counts of near copies to grow. Its level ceiling approaches one for sufficiently large dimensions. The cutoff is unknown.\
+第 292 至 296 篇允许每行相关平方和与近邻数同时增长，水平上限趋近 1。起点未知，证明待独立复核。
+
 **001 · [Growing dimension / 维数增长](statistics/gaussian-simes/notebook/288-291/)**
 
 With a fixed bound on the sum of squared correlations in each row, the draft reaches $\alpha\le(\log m)^{-20\,000\,000}$ for sufficiently large $m$. The starting dimension is unknown.\
-第 288 至 291 篇在每行相关平方和有固定上界时将水平上限推到对数的负幂。指数极大，仍不能据此认证固定 5%。证明待独立复核。
+第 288 至 291 篇在第 287 篇的小水平路线中得到对数负幂上限。指数极大，证明待独立复核。
+
+**Correction / 更正**　With equal weights and a fixed row bound, [Notes 73–74](statistics/gaussian-simes/notebook/051-100/73-energy-clusters.md) already include fixed 5% for sufficiently large dimensions.\
+固定行上界及等权条件下，早期第 73–74 篇的另一条路线已覆盖充分大维数下的固定 5%。
 
 **001 · [A row bound / 逐行条件](statistics/gaussian-simes/notebook/283-287/)**
 

@@ -1,0 +1,3 @@
+three-edge and weak error exponents in units of e 214/3 352
+merges, original only, merged only, strict witnesses, with outsiders 281554 12266 13512 1912 980
+entry positions, adjacent steps, ties, mass changes, above cap 25515 24300 3719 1681 6068

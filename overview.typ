@@ -36,16 +36,16 @@
     #v(8pt)
     *Partial results* #h(3pt) #label[局部结论 · 待独立复核]
 
-    Let $sigma_(i j)=sqrt(1-rho_(i j)^2)$. Each row gives a proposed sufficient condition for small $alpha$. The cutoff is unknown.
+    Let $sigma_(i j)=sqrt(1-rho_(i j)^2)$. The first row requires large $m$, the others small $alpha$. The cutoffs are unknown.
 
-    以下条件满足一项即可。均要求 $alpha$ 充分小，尚无显式起点。
+    首行要求 $m$ 充分大，其余各行要求 $alpha$ 充分小。尚无显式起点。
     #v(3pt)
     #set text(size:12pt)
     #grid(columns:(.89fr,1.12fr),column-gutter:8pt,row-gutter:9pt,align:(left+horizon,left+horizon),
+      url(stats+"notebook/292-296/README.md")[Growing row sums / 逐行平方和], [#text(size:11pt)[$e=10^(-6), quad alpha<=1-m^(-e)$ #linebreak() $max_i sum_(j!=i) rho_(i j)^2 <= m^e$]],
       url(stats+"notebook/262-267/267-two-pass.md")[Any correlation / 任意相关], [$m<=alpha^(-19/20)$],
       url(stats+"notebook/243-separated.md")[Separation / 方向分离], [$m<=alpha^(-21/20), quad sigma_(i j)>=alpha^(1/500) " for " i!=j$],
       url(stats+"notebook/277-282/README.md")[Unequal groups / 不等组重], [#text(size:10.7pt)[$m<=alpha^(-L), quad "fixed" L>=1$ #linebreak() Row and eigenvalue bounds after merging #linebreak() 合并后另需满足行与特征值条件]],
-      url(stats+"notebook/288-291/README.md")[Row bound / 逐行条件], [#text(size:10.7pt)[$m<=exp(alpha^(-5 dot 10^(-8)))$ #linebreak() $sum_(j!=i) rho_(i j)^2 <= H$ per row, fixed $H$ #linebreak() 每行非对角相关平方和有固定上界]],
       url(stats+"notebook/262-267/README.md")[Local weight / 邻域总权重], [$min_i abs({j:sigma_(i j)<=10^(-4)}) >= m alpha^(19/20)$])
     #set text(size:12.1pt)
     #v(8pt)
