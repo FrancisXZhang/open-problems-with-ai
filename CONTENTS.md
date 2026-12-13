@@ -27,7 +27,7 @@ Dense dependence / 稠密相关 $(i\ne j)$ · [5% with $|\rho_{ij}|\le0.60$](sta
 
 [Adding tests / 添加检验](statistics/gaussian-simes/notebook/301-304/) · Arbitrary Gaussian extensions of a specified size under subset bounds. 子集相关条件下允许添加限定数量的任意相关高斯检验。
 
-[Grouped coordinates / 成组情形](statistics/gaussian-simes/notebook/246-group-range.md) · The same exponent can apply to the group count under extra assumptions. 在额外条件下，$21/20$ 可用于限制组数。
+[Correlations approaching one / 组内相关趋近 1](statistics/gaussian-simes/notebook/319-324/) · $\alpha\le1-1/\log g$ for sufficiently many groups in one family. 限特定模型，组数起点未知。 · [Earlier group bound / 早期分组界](statistics/gaussian-simes/notebook/246-group-range.md)
 
 - [Computational checks / 复算](statistics/gaussian-simes/REPRODUCE.md) · [Audit guide / 复核导读](statistics/gaussian-simes/GUIDE.md)
 - [Research notes / 研究笔记](statistics/gaussian-simes/notebook/) · [References / 文献](statistics/gaussian-simes/REFERENCES.md) · [Initiator’s prompts / 发起人的提示词](statistics/gaussian-simes/PROMPTS.md)

@@ -4,6 +4,11 @@
 
 ## 2026-12-13
 
+**001 · [Correlations approaching one / 组内相关趋近 1](statistics/gaussian-simes/notebook/319-324/)**
+
+For a family of singular models with $g$ groups, the upper endpoint $1-1/\log g$ and the within-group correlations both tend to one.\
+组内相关和显著性水平上限可同时趋近 1，所需组数起点未知。另有覆盖 5% 至 99% 的固定算例。待独立复核。
+
 **001 · [Comparing thresholds / 门槛比较](statistics/gaussian-simes/notebook/313-318/)**
 
 At 5%, the dense-case draft now allows absolute off-diagonal correlations through 0.60 under its row condition. The argument compares two thresholds for the same projection.\

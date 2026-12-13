@@ -29,6 +29,6 @@ Dense dependence / 稠密相关 $(i\ne j)$ · [5% with $|\rho_{ij}|\le0.60$](not
 
 [Adding tests / 添加检验](notebook/301-304/) · Arbitrary Gaussian extensions of a specified size under subset bounds. 子集相关条件下允许添加限定数量的任意相关高斯检验。
 
-[Grouped coordinates / 成组情形](notebook/246-group-range.md) · See the conditions on group weights and distances. 另需组重及组内外距离条件。
+[Correlations approaching one / 组内相关趋近 1](notebook/319-324/) · $\alpha\le1-1/\log g$ for sufficiently many groups in one family. 限特定模型，组数起点未知。 · [Earlier group bound / 早期分组界](notebook/246-group-range.md)
 
 [Audit guide / 复核导读](GUIDE.md) · [References / 文献](REFERENCES.md) · [Initiator’s prompts / 发起人的提示词](PROMPTS.md) · [Catalogue / 总目录](../../CONTENTS.md)

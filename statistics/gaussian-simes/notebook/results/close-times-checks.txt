@@ -1,0 +1,15 @@
+Minimum sigma^2 a^2 in (1617343421, 1617343422) / 10^8
+319: derivative and log-concave slice endpoints passed
+Maximum baseline probability bound in (25162907, 25162908) / 10^8
+320: both starting conditions and shift cost passed
+321: early ranks, late ranks, and strict slack passed
+a at b=0.90 in (1080990488, 1080990489) / 10^8
+x0 at g=10^64 in (1734134817, 1734134818) / 10^8
+10^64 (D+L) in (81000000, 81000001) / 10^8
+10^60 G(a)^2/x0^4 in (10557429972, 10557429973) / 10^8
+322: explicit singular model at levels 0.05 to 0.25 passed
+323: variable level and convex combination constants passed
+a at b=0.90 and kappa=0.01 in (1903846422, 1903846423) / 10^8
+x0 at g=10^180 in (2884700173, 2884700174) / 10^8
+log10 of spectral cutoff in (-17001389946, -17001389945) / 10^8
+324: explicit singular model at levels 0.05 to 0.99 passed
