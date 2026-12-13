@@ -1,7 +1,7 @@
 # 双侧高斯 Simes 猜想研究记录
 # Research log on the two-sided Gaussian Simes conjecture
 
-[中文](#中文) · [English](#english) · [Proof guide](GUIDE.md) · [证明与证据 / Evidence](#evidence) · [提示词 / Prompts](PROMPTS.md) · [复算 / Reproduction](REPRODUCE.md) · [文献 / References](REFERENCES.md) · [完整笔记 / Notebook](notebook/README.md)
+[中文](#中文) · [English](#english) · [Proof guide](GUIDE.md) · [证明与证据 / Evidence](#evidence) · [发起人的提示词 / Initiator’s prompts](PROMPTS.md) · [复算 / Reproduction](REPRODUCE.md) · [文献 / References](REFERENCES.md) · [完整笔记 / Notebook](notebook/README.md)
 
 **2026-12-13 · 探索中 / In progress**
 

@@ -1,6 +1,6 @@
 # 复算说明 / Reproduction guide
 
-[项目报告 / Report](README.md) · [复现提示词 / Prompts](PROMPTS.md) · [第 223 篇 / Note 223](notebook/223-halfplus.md)
+[项目报告 / Report](README.md) · [发起人的提示词 / Initiator’s prompts](PROMPTS.md) · [第 223 篇 / Note 223](notebook/223-halfplus.md)
 
 ## 快速检查 / Quick check
 

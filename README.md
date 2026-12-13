@@ -5,7 +5,7 @@
 给 AI 一个开放问题，把能被复核的过程留下来。  
 Give AI an open problem. Keep a record others can check.
 
-[中文](#中文) · [English](#english) · [项目目录 / Projects](#projects) · [提示词 / Prompts](statistics/gaussian-simes/PROMPTS.md) · [复算 / Reproduce](statistics/gaussian-simes/REPRODUCE.md)
+[中文](#中文) · [English](#english) · [项目目录 / Projects](#projects) · [发起人的提示词 / Initiator’s prompts](statistics/gaussian-simes/PROMPTS.md) · [复算 / Reproduce](statistics/gaussian-simes/REPRODUCE.md)
 
 ## 中文
 

@@ -1,7 +1,7 @@
 # 中文课题名 / Project title in English
 
 > 个人探索记录。请按本课题的实际情况填写以下各节，删去不适用的提示。  
-> A personal research experiment. Describe the work done on this particular project and remove unused prompts.
+> A personal research experiment. Describe the work done on this particular project and remove unused sections.
 
 ## 动机与问题 / Motivation and question
 
