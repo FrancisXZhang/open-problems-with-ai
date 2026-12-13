@@ -21,6 +21,8 @@ The [drafts](statistics/gaussian-simes/) await independent review. The first row
 
 [5% example / 一页算例](preprints/001-gaussian-simes/five-percent.pdf) · [Derivation / 推导](statistics/gaussian-simes/notebook/268-276/276-five-percent.md) · One model with 1,001 tests and three directions. 仅限一个有三个不同方向的具体模型。
 
+[Adding tests / 添加检验](statistics/gaussian-simes/notebook/301-304/) · Arbitrary Gaussian extensions of a specified size under subset bounds. 子集相关条件下允许添加限定数量的任意相关高斯检验。
+
 [Grouped coordinates / 成组情形](statistics/gaussian-simes/notebook/246-group-range.md) · The same exponent can apply to the group count under extra assumptions. 在额外条件下，$21/20$ 可用于限制组数。
 
 - [Computational checks / 复算](statistics/gaussian-simes/REPRODUCE.md) · [Audit guide / 复核导读](statistics/gaussian-simes/GUIDE.md)

@@ -4,6 +4,11 @@
 
 ## 2026-12-13
 
+**001 · [Adding tests / 添加检验](statistics/gaussian-simes/notebook/301-304/)**
+
+A draft bound on how many neighbors cross a threshold covers an example with about $\sqrt m$ correlated partners per original test and a small set of arbitrary additional tests.\
+第 301 至 304 篇控制邻域内实际过线的指标数，允许在指定模型上加入少量任意相关的高斯检验。仅对充分大的维数，待复核。
+
 **001 · [Significance levels and dependence / 显著性水平与相关性](statistics/gaussian-simes/notebook/297-300/)**
 
 For sufficiently large $m$, the common exponent in the row and level bounds increases from $10^{-6}$ to $1/1500$. The cutoff is unknown.\

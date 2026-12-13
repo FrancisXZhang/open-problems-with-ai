@@ -1,0 +1,4 @@
+local counting, middle-range exponents and augmentation constraints passed
+signed negative triples, weights, cases excluding some samples 4 19682 18433
+minimum good fraction for the small three-draw examples 27/32
+orthogonal family, draws 3 through 8, last exact fraction 117235373409/156250000000

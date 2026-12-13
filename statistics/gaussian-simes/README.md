@@ -23,6 +23,8 @@ $$
 
 [5% example / 一页算例](../../preprints/001-gaussian-simes/five-percent.pdf) · [Derivation / 推导](notebook/268-276/276-five-percent.md) · One model with 1,001 tests and three directions. 仅限一个有三个不同方向的具体模型。
 
+[Adding tests / 添加检验](notebook/301-304/) · Arbitrary Gaussian extensions of a specified size under subset bounds. 子集相关条件下允许添加限定数量的任意相关高斯检验。
+
 [Grouped coordinates / 成组情形](notebook/246-group-range.md) · See the conditions on group weights and distances. 另需组重及组内外距离条件。
 
 [Audit guide / 复核导读](GUIDE.md) · [References / 文献](REFERENCES.md) · [Initiator’s prompts / 发起人的提示词](PROMPTS.md) · [Catalogue / 总目录](../../CONTENTS.md)
