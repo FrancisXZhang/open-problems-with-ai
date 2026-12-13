@@ -1,0 +1,2 @@
+second coefficients by forward differences and external ranks 81
+anchored and centered coefficients 3200 nonzero 3098

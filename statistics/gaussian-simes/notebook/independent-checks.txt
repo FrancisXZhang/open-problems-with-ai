@@ -1,0 +1,4 @@
+Single identity, grid 7: 12005 cases
+75 x PQD on corners: 0 8
+75 x Simes gap, Bernstein coefficient counts: [('0', 35), ('1/2', 2), ('15/2', 1), ('2', 2), ('4', 1), ('5', 3), ('5/2', 1)]
+Pair composition: 4525 / 5625 = 181/225 excess 1/225

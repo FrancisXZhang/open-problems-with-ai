@@ -1,0 +1,21 @@
+weak order three 43643/102000
+orders 4 to 15 75073/206000
+sixteen, positive limit 67/23
+sixteen, limit zero 1
+sixteen, Taylor 71/25
+strongest pair over cutoff 593/40414
+3nu-2 994/1003
+2nu-1 997/1003
+all four weak 3291/202606
+star sqrt 1/16
+lower spectrum 1261/2000
+derivative 1832862/833569
+3nu-2 174/913
+2nu-1 1261/2739
+one strong spoke 2671/20086
+second moment left 1/120
+second moment middle 1/500
+second moment right 541/27000
+selective weights (1, 1, 1, 1, 1) cells 7776 selections per cell 1024
+selective weights (1, 2, 3, 4) cells 14641 selections per cell 16
+selective weights (1, 1, 1, 2, 3) cells 59049 selections per cell 1024

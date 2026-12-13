@@ -1,0 +1,9 @@
+mask 1 certified 31 outside 2 max depth 7 minimum certified gap units 30381
+mask 2 certified 34 outside 1 max depth 7 minimum certified gap units 30641
+mask 3 certified 241 outside 31 max depth 12 minimum certified gap units 22344
+mask 4 certified 30 outside 1 max depth 7 minimum certified gap units 30641
+mask 5 certified 279 outside 43 max depth 13 minimum certified gap units 22344
+mask 6 certified 372 outside 44 max depth 13 minimum certified gap units 21737
+mask 7 certified 15939 outside 1086 max depth 21 minimum certified gap units 20481
+total certified 16926 outside 1208
+scale 1024000 minimum required gap units 20480

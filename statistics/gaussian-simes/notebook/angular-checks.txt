@@ -1,0 +1,8 @@
+rank 2 alpha 1/20 A/alpha 99/1000 cells 16384 formula [0.05366 +/- 7.23e-6] upper endpoint [0.0536672265421 +/- 1.91e-14]
+rank 3 alpha 1/20 A/alpha 129/1000 cells 8192 formula [0.0592 +/- 1.80e-5] upper endpoint [0.0592164092952 +/- 2.27e-15]
+rank 4 alpha 1/20 A/alpha 147/1000 cells 4096 formula [0.0646 +/- 7.19e-5] upper endpoint [0.0646263943929 +/- 4.31e-14]
+rank 6 alpha 1/20 A/alpha 87/500 cells 4096 formula [0.074 +/- 5.06e-4] upper endpoint [0.0745055334354 +/- 2.31e-14]
+rank 2 alpha 1/2 A/alpha 309/1000 cells 4096 formula [0.545 +/- 2.08e-4] upper endpoint [0.545207029961 +/- 2.77e-13]
+rank 2 alpha 1/1000 A/alpha 9/200 cells 4096 formula [0.001050 +/- 6.66e-7] upper endpoint [0.00105066557194 +/- 7.15e-17]
+rank 3 alpha 1/1000 A/alpha 7/125 cells 4096 formula [0.00113 +/- 1.39e-6] upper endpoint [0.00113063740642 +/- 1.89e-15]
+rank 4 alpha 1/1000 A/alpha 63/1000 cells 4096 formula [0.00121 +/- 1.43e-6] upper endpoint [0.00121142487529 +/- 4.24e-15]

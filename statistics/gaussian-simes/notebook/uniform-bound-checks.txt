@@ -1,0 +1,12 @@
+symbolic identities OK. final polynomial 1806*h**3/25 - 441*h**2/10 + 199*h/100
+toy admissible tables 27000 with k=2 19953 with k=3 519 with both 384
+prec 144 constants OK
+alpha=10^(-12) upper ratio [1.00362782969196261425692 +/- 1.57e-24]
+alpha=10^(-16) upper ratio [1.00018533600747122330280 +/- 4.05e-24]
+alpha=10^(-20) upper ratio [1.00000926680037356116514 +/- 2.03e-25]
+alpha=10^(-40) upper ratio [1.00000000000251539661835 +/- 3.74e-24]
+prec 224 constants OK
+alpha=10^(-12) upper ratio [1.00362782969196261425692 +/- 1.57e-24]
+alpha=10^(-16) upper ratio [1.00018533600747122330280 +/- 4.05e-24]
+alpha=10^(-20) upper ratio [1.00000926680037356116514 +/- 2.03e-25]
+alpha=10^(-40) upper ratio [1.00000000000251539661835 +/- 3.74e-24]

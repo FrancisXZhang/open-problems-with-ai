@@ -1,0 +1,1 @@
+Relaxation only. m 1024 angular cells 32768 last cell 19307 scenario mass 1, used marginal mass [0.589187210429343 +/- 4.72e-16] certified lower sum [0.0536600393027305031408 +/- 3.08e-23]

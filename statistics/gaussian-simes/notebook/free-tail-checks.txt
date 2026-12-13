@@ -1,0 +1,10 @@
+bits 192
+a c b L L2 k
+[1.959963984540054 +/- 2.36e-16] [2.004654461765096 +/- 6.04e-17] [2.807033768343804 +/- 1.18e-16] [1.964891616743201 +/- 1.47e-16] [2.093425789502344 +/- 2.07e-16] [0.9152204212376403 +/- 4.77e-17]
+merge 25 degrees, 4096 cells, gap at nonnegative RHS > [0.0177005661 +/- 2.86e-12]
+all small 0 .21 2048 verified > -.0056 minimum lower endpoint [-0.00535684778 +/- 1.93e-12]
+all medium .21 .42 2048 verified > .0021 minimum lower endpoint [0.00257415174 +/- 3.73e-13]
+all large first .42 .7 2048 verified > .0021 minimum lower endpoint [0.0282058097 +/- 3.90e-11]
+all large second .7 .91 2048 verified > .0021 minimum lower endpoint [0.0675017187 +/- 1.88e-11]
+reduced small .03 .21 4096 verified > 0 minimum lower endpoint [0.000386005706 +/- 1.16e-13]
+mass split passed

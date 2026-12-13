@@ -1,0 +1,31 @@
+"""Elementary interval comparisons in 89-92. Requires python-flint 0.9.0."""
+from flint import arb,ctx
+ctx.prec=160
+def n(s):return arb(str(s))
+def less(name,left,right):
+    if not left<right:raise ArithmeticError(name)
+    print(name,'verified, margin', (right-left).str(9))
+def G(z):return (z/n(2).sqrt()).erfc()
+def g(z):return (2/arb.pi()).sqrt()*(-z*z/2).exp()
+if __name__=="__main__":
+    less('G(1)/g(1)',n('.6'),G(n(1))/g(n(1)))
+    less('G(sqrt(2))',n('.1'),G(n(2).sqrt()))
+    less('M lower',n('.78'),n(2)/3*(n(125)/33-n(545)/132*n(10)**(-n(1)/5)))
+    less('M upper',n('.4')**(-n(1)/3),n('1.37'))
+    less('G(3) via Mills',n(1)/800,3*g(n(3))/10)
+    less('large-level cut',g(n(3))/n(3),n('-5.5').exp())
+    less('series log bound',n(3).log()+n(9)/8,n(9)/4)
+    less('series ratio',n('1.4')*n(1).exp(),n(4))
+    less('alpha cutoff',n('.825').exp()/1024,n(1)/400)
+    less('K growth', (n(101)*500).log(),n('.023')*500)
+    less('b growth', n(1000).log()/2,n(5))
+    less('a lower',n(3).log()+n(500).log()/2,n('.457')*500)
+    less('tail Chernoff',n('1.001')*8,n(9))
+    less('tail union',n(10),n(100)/9-1)
+    less('fourth derivative',n('1.01')**2*(n(105).sqrt()+6*n(3).sqrt()+3),n(100))
+    less('conditional shift',n(3).sqrt()*n('.001')/n('.999'),n('.002'))
+    less('density exponent',3*n('.001')/(2*n('.999')),n('.002'))
+    less('triple constant',n(16)*(64+2+48+2),n(10000))
+    less('power check',n(400)*(-n('1.999')*500).exp()+10**7*(-n('.085')*500).exp(),n('.1'))
+    less('medium m overlap',4*(500+n(512).log()),n(2048))
+    less('high level overlap',n(-5).exp(),n('.01'))

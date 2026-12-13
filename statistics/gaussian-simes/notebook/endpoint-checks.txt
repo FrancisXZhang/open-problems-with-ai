@@ -1,0 +1,8 @@
+exponent gaps 22/25 43/2500 3/100 871/20000
+exponent gaps 37/50 69/5000 1/50 311/20000
+projection gaps 7/25 59/625 21/500
+projection gaps 43/100 3/500 39/5000
+notes 31 (3) and 32 (3) 12660 admissible cases
+note 33 (3), major directions 0 186880 nonempty cases
+note 33 (3), major directions 1 186880 nonempty cases
+note 33 (3), major directions 2 93440 nonempty cases

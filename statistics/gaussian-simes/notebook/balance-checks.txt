@@ -1,0 +1,4 @@
+82. Rational interval intersections 10251
+81. Floating only, models 11
+max compared with angular columns 2.654126918244515e-16
+max compared with directed rows 9.159339953157541e-16

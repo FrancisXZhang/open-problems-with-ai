@@ -1,0 +1,4 @@
+weights (1, 1, 1, 1) cases, cases with missing share, minority incidences (40000, 20532, 9600)
+weights (1, 1, 2, 3) cases, cases with missing share, minority incidences (262144, 169706, 166712)
+layer identity 800 cases, positive deficit 717
+random subset variance 160 exact finite spaces. PASS

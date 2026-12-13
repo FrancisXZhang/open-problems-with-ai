@@ -1,0 +1,3 @@
+projection and coefficient identities 12 nonzero 12 labeled cells 50406
+multigraph sums including fixed labels 6891
+rational exponent checks 4040

@@ -1,0 +1,3 @@
+individual tilted even moments 90
+polynomials interpolated at i 224
+singular Walsh covariances 5 Fourier shift identities 1589 nonzero 825 exact cancellations 764

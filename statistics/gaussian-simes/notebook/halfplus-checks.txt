@@ -1,0 +1,27 @@
+quantile 79/10000
+pair tilt 337/1000
+small pair 477/500
+second moment derivative 6/625
+second moment bound 1/500
+degree gap 1/200
+outsider below .2 14629/250000
+outsider numerator 1/5 18129/250000
+outsider numerator 51/100 13890529/100000000
+small distance 1/200
+lost mass 1/500
+projection range 1/40
+cluster weight 1/50
+two narrow bands 32239/151000
+polynomial leading terms 31150
+weighted outlier comparison 7/500
+weak triple 927387/2600000
+weak 4 to 15 45099/200000
+weak tail 91/100
+tiny triple 44413/2037400
+weak quadruple 15373/601800
+star spectrum 613/1000
+star weights 226/1387
+star derivative 4036212/1923769
+star quadruple 1585079/16921400
+loss input (1, 1, 2, 2, 2) cells 59049 spread, narrow, other [643, 0, 0]
+loss input (1, 1, 4, 1, 2) cells 100000 spread, narrow, other [0, 891, 37]

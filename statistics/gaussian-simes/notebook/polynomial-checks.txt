@@ -1,0 +1,17 @@
+m^(-100) implies mass condition exponent margin 1/20 power 1
+minimum sine exponent margin 1/400 power 2
+local deficit exponent margin 323/202000 power 1
+symmetric tail exponent margin 63/38000 power 1
+conditional error I exponent margin 1/100 power 0
+conditional error II exponent margin 21/1000 power 1
+conditional error III exponent margin 1/500 power 1
+increase under conditioning exponent margin 9/2000 power 0
+triple vs pair exponent margin 427/8000 power 0
+small correlation covariance exponent margin 69/2000 power 0
+small correlation triple rate exponent margin 1/25 power 0
+Taylor remainder vs pair exponent margin 57/1000 power 0
+chain length bound 2 chains 3 assignments 8
+chain length bound 3 chains 13 assignments 126
+chain length bound 4 chains 75 assignments 3296
+chain length bound 5 chains 541 assignments 130150
+Möbius, forced coordinates, pair correction: 4721 cases

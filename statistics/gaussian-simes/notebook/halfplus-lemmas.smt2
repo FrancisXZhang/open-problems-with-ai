@@ -1,0 +1,68 @@
+; Real-algebraic checks for the proposed exponent 101/200.
+; Each block asserts the existence of a counterexample to ONE implication.
+; All decimal constants in SMT-LIB denote exact rationals.
+(set-logic QF_NRA)
+(declare-const r Real)
+(declare-const s Real)
+(declare-const t Real)
+(declare-const v Real)
+(declare-const x Real)
+(declare-const y Real)
+(declare-const z Real)
+(assert (and (<= 0 r) (<= r 0.51) (<= 0 s) (<= s 0.51)
+             (<= 0 t) (<= t 0.51)))
+; 1. Note 221, section 6. Covariance exponent vs. the count for t.
+; v is bounded above by min(0.51, 3.02/(1+t)-2).
+(push)
+(assert (and (<= v 0.51) (<= (* (+ 2 v) (+ 1 t)) 3.02)))
+(assert (< (* (- 1 r) (- 1 t))
+           (* (+ v 0.005) (- (+ 1 t) (* 2 r r)))))
+(check-sat)
+(pop)
+; 2. Note 222, section 1. The cost of an outlier exceeds its multiplicity.
+(push)
+(assert (and (<= v 0.51) (<= (* (+ 2 v) (+ 1 r)) 3.02)))
+(assert (<= (* (- 1 (* 1.23 r)) (- 1 (* 1.23 r)))
+            (* (+ v 0.05) (- 1 (* r r)))))
+(check-sat)
+(pop)
+; 3. Note 222, section 3. x >= y. E = x + lambda(r)*y >= 2.
+(push)
+(assert (and (<= 1 y) (<= y x) (<= x 1.51)))
+(assert (>= (+ (* x (+ 1 r)) (* y (- 1 r))) (* 2 (+ 1 r))))
+(assert (< (* (- 1 r) (+ (* (- 2 x) (+ 1 r)) (* 2 r y)))
+           (* 0.49 (+ 1 r) (+ 1 r))))
+(check-sat)
+(pop)
+; 4. Same cost when x <= y. E = y + lambda(r)*x.
+(push)
+(assert (and (<= 1 x) (<= x y) (<= y 1.51)))
+(assert (< (* (- 1 r) (- (* 2 (+ 1 r)) (* x (- 1 r))))
+           (* 0.49 (+ 1 r) (+ 1 r))))
+(check-sat)
+(pop)
+; 5. If x >= L(r), y >= L(s), v >= x+y then (r+s)/2 has the required bound.
+(push)
+(assert (and (>= x 0) (>= y 0) (>= v (+ x y))))
+(assert (>= (* (+ x 1) (- 1 r)) (* 0.49 (+ 1 r))))
+(assert (>= (* (+ y 1) (- 1 s)) (* 0.49 (+ 1 s))))
+(assert (> (* (+ r s) (+ 2.98 v)) (* 2 (+ 1.02 v))))
+(check-sat)
+(pop)
+; 6. Note 222, (4) before the 0.002 loss. z bounds the sum r+s.
+(push)
+(assert (and (<= 0 v) (<= v 1.02) (<= 0 z)))
+(assert (<= (* z (+ 2.98 v)) (* 2 (+ 1.02 v))))
+(assert (<= (* t (- 2 v)) v))
+(assert (> (* (- 2.055 v) (+ 3 (* 2 (+ z t)))) 9))
+(check-sat)
+(pop)
+; 7. Note 223. Weighted four-coordinate comparison on the whole middle interval.
+(push)
+(assert (and (<= 0.001 r) (<= r 0.22)))
+; (4+0.505)/(1.002+1.75*r) - 3*0.505 > 2/(1+r).
+(assert (<= (* 4.505 (+ 1 r))
+            (* (+ 1.002 (* 1.75 r)) (+ (* 1.515 (+ 1 r)) 2))))
+(check-sat)
+(pop)
+(exit)

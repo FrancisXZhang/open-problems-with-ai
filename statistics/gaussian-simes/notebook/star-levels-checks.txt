@@ -1,0 +1,3 @@
+pair acceptance cells, selected-set groups, CDF inequalities 366654 55 1460
+61 and 62 partial rational checks passed
+No analytic Gaussian inequality is proved by this test.

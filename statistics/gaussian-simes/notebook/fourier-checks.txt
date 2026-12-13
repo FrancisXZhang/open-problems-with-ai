@@ -1,0 +1,38 @@
+truncated moment verified
+smoothing exponent verified
+low frequency integral verified
+tail integral verified
+hub node example verified
+triple prefactor verified
+triple power verified
+4+ prefactor verified
+pair vs errors verified
+flat star cap verified
+flat star log verified
+cosine verified
+grid power verified
+marked coordinate verified
+sample square mgf verified
+retained second moment verified
+Hoeffding exponent verified
+tilted variance verified
+small-argument sine verified
+product damping verified
+central characteristic function verified
+normal curvature verified
+tilted derivative verified
+finite contour verified
+short and long errors verified
+positive event verified
+full cancellation verified
+small norm fallback verified
+equal coefficients at 10^14 verified
+Hessian Fourier bound verified
+group low integration domain verified
+group error budget verified
+group residual verified
+small-level main bound verified
+triple errors verified
+low-correlation series verified
+low-correlation ratio verified
+comparisons: 37

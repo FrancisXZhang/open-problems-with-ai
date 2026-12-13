@@ -1,0 +1,3 @@
+m=3 polynomial example, 64 cells, total 1
+rejection probability 4076891813/8153726976 excess 28325/8153726976
+step construction recurrence 108 parameter pairs passed

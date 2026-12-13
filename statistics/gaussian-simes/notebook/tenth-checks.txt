@@ -1,0 +1,14 @@
+ten 1/1000
+first conditional Markov 21/2000
+first conditional density 1/200
+second tail slack 9/31000
+second conditional Markov 1/200
+second conditional density 1/250
+diffuse triple 1/37
+nonzero limiting correlation 402/143375
+vanishing moderate 22/125
+positive definiteness 9/1000
+tiny Taylor 13/500
+response/overlap counts: 40392
+diffuse mass vectors: 79625
+full five-coordinate configurations: 66825

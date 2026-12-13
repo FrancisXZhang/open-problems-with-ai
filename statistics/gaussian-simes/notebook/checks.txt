@@ -1,0 +1,25 @@
+Sat Dec 12 23:55:11 UTC 2026
+Python 3.10.12
+python3 audit_dense.py
+PASS 1,8  capped shares, ties, independence, pair residual: 26476 grid cases
+PASS 2    single-edge coefficients by exact polarization: 158967 identities
+PASS 4    mixed-jump support: 67790 checks
+PASS 7    graph dichotomy: 168144 checks
+Time 8.1s
+python3 audit_critical.py
+PASS 04.3  positive grid paths: 131841
+PASS 04.1, 05.1  Schur powers, moments, row bounds: 6116
+PASS 05.3  labeled edge patterns: 18 integer inequalities: 72
+PASS 05.2  tuple bounds at selected sizes: 24180
+python3 audit_bridge.py
+PASS 06    exponent comparisons
+PASS 06    OU eigenvalues for degrees 0..39
+PASS 06.4  centered-indicator graph terms: 89463
+PASS 07    at alpha=1/20: 1836487479143858/10^18 < alpha^2*g_prime(alpha)/2 < 1836487479143859/10^18
+python3 audit_constant.py
+PASS 07.1  singular covariance and spectra: group sizes 3..13
+PASS 08.2  insertion into count paths: 145632
+PASS 08.2  Poisson derivative coefficients: 200
+python3 audit_blocks.py
+PASS 09/10 graphs, common neighbors, free endpoints: 33866 larger blocks: 33748 one edge: 35
+PASS 10    component exponent checks: 2424

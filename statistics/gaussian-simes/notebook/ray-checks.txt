@@ -1,0 +1,13 @@
+Rank bounds with 8192 cells
+rank 2 alpha 1/20 eta 109/125 RHS/alpha [1.573 +/- 4.86e-4] RHS [0.0787 +/- 4.25e-5]
+rank 3 alpha 1/20 eta 37/40 RHS/alpha [2.375 +/- 4.17e-4] RHS [0.1188 +/- 6.72e-5]
+rank 2 alpha 1/1000 eta 109/125 RHS/alpha [1.255 +/- 3.30e-4] RHS [0.001255 +/- 3.30e-7]
+rank 3 alpha 1/1000 eta 37/40 RHS/alpha [1.606 +/- 5.56e-4] RHS [0.001606 +/- 5.56e-7]
+rank 4 alpha 1/1000 eta 479/500 RHS/alpha [2.111 +/- 6.12e-4] RHS [0.002111 +/- 6.12e-7]
+rank 2 alpha 1/10000000000 eta 109/125 RHS/alpha [1.0518 +/- 7.72e-5] RHS [1.0518e-10 +/- 7.72e-15]
+rank 4 alpha 1/10000000000 eta 479/500 RHS/alpha [1.164 +/- 4.26e-4] RHS [1.164e-10 +/- 4.26e-14]
+rank 6 alpha 1/10000000000 eta 989/1000 RHS/alpha [1.291 +/- 2.93e-4] RHS [1.291e-10 +/- 2.93e-14]
+Bounds using only m, alpha and eta=1/2
+m 100 alpha 10^-100 RHS/alpha [1.0658546019569 +/- 2.66e-14]
+m 1000000 alpha 10^-200 RHS/alpha [1.0864732782824 +/- 8.70e-15]
+m 100000000000000000000 alpha 10^-1000 RHS/alpha [1.0545967886950 +/- 3.76e-14]

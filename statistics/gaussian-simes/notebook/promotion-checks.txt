@@ -1,0 +1,6 @@
+states, upper witnesses, lower witnesses, multiple upper witnesses, lower outside new singleton
+(3, 3, 4, 1, 1) (371293, 53182, 43940, 23350, 37518)
+(3, 5, 2, 1) (20736, 1607, 1440, 517, 1248)
+(4, 4, 1, 2) (20736, 4782, 3456, 1848, 2496)
+boundary assignments, collisions, inside-threshold exceptions (12960, 0, 496)
+rational exponent comparisons 10100

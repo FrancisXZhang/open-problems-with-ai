@@ -1,0 +1,18 @@
+207 separation 33/400 approx 0.0825
+207 quantiles 73/1000 approx 0.073
+weak minimum order 3
+208 subset 357091/27000000 approx 0.013225593
+208 positive limit tail 1793/1500 approx 1.195333333
+208 zero limit tail 431/500 approx 0.862
+208 Taylor tail 1637/500 approx 3.274
+209 small triples 4759/2710500 approx 0.001755765
+209 c>=2 33/1000 approx 0.033
+209 last gap at 1/3 1/15 approx 0.066666667
+209 last gap at 9/25 13/1075 approx 0.012093023
+209 last gap at 183/500 11/216500 approx 5.0808e-05
+three exact algebraic comparisons OK
+weights (1, 1, 1, 1, 1) cells 7776 nonzero full coefficients 660 positive H 1274 heavy 360 diffuse 648
+weights (1, 2, 3, 4) cells 14641 nonzero full coefficients 2175 positive H 2339 heavy 1861 diffuse 0
+weights (1, 1, 2, 4) cells 6561 nonzero full coefficients 1029 positive H 924 heavy 750 diffuse 0
+weights (2, 3, 5) cells 1331 nonzero full coefficients 304 positive H 158 heavy 128 diffuse 0
+205 triples (x,X,z) 45020

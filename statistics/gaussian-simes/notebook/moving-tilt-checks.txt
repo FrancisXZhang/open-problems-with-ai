@@ -1,0 +1,2 @@
+prec 144 scalar checks OK. 21 paths of 257 points early 3 terminal 6 excluded 12 verified points 3965
+prec 224 scalar checks OK. 21 paths of 257 points early 3 terminal 6 excluded 12 verified points 3965

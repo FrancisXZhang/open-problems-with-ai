@@ -1,0 +1,4 @@
+grid 4 dimensions 4 including zero masses and ties: 17920
+paired zero faces 107520 nonzero L on those faces {1: 5952, -1: 5739} changed on completion 85
+chains 541 non-first 466 denominator assignments 130150 extra h derivative 449750
+two insertions on arbitrary discrete prefix, grid 9 : 126

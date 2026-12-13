@@ -1,0 +1,11 @@
+masses 3/10 3/10 1/100 squared correlations 1/2 1/2
+bound on increment / s [0.99891121231154839372 +/- 4.96e-21] lower bound on gap [1.088787688451606275e-5 +/- 4.60e-25]
+masses 3/10 3/10 1/200 squared correlations 1/2 1/2
+bound on increment / s [0.94263850398283016228 +/- 1.13e-21] lower bound on gap [0.0002868074800858491886 +/- 5.64e-24]
+masses 3/10 3/10 1/200 squared correlations 49/100 49/100
+bound on increment / s [0.94938825273668853131 +/- 1.23e-21] lower bound on gap [0.0002530587363165573435 +/- 4.39e-23]
+masses 1/5 1/2 1/200 squared correlations 16/25 9/25
+bound on increment / s [0.97615240887233162760 +/- 4.46e-21] lower bound on gap [0.0001192379556383418620 +/- 2.23e-23]
+masses 499/20000 499/20000 1/10000 squared correlations 81/100 19/100
+bound on increment / s [0.97785206502911156111 +/- 4.06e-21] lower bound on gap [2.214793497088843889e-6 +/- 4.06e-25]
+family at alpha 1/20 increment / s <= [0.9934921487840088838844 +/- 8.49e-24]

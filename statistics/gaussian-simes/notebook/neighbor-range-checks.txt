@@ -1,0 +1,22 @@
+211 conditional covariance 23/2800 approx 0.008214286
+211 second moment 131/1175 approx 0.111489362
+212 weak terms 1949/15000 approx 0.129933333
+212 tail 2/5 approx 0.4
+212 three terms 18507/145000 approx 0.127634483
+212 fourth item 100/103 28/103 approx 0.27184466
+212 fourth item 25/31 54/155 approx 0.348387097
+213 small triples 94/18765 approx 0.005009326
+213 derivative 1/49 approx 0.020408163
+213 singletons 1 12/125 approx 0.096
+213 outside 1 13/125 approx 0.104
+213 singletons 2 129/2500 approx 0.0516
+213 diffuse 2 37/500 approx 0.074
+213 outside 2 47/2500 approx 0.0188
+213 singletons 3 67/10395 approx 0.006445406
+213 diffuse 3 9/77 approx 0.116883117
+213 outside 3 13/495 approx 0.026262626
+weights (1, 1, 1, 1, 1) cells 7776 sorted 360 narrow 3240 H4 nonzero 1365 H4 positive 813
+weights (1, 2, 3, 4) cells 14641 sorted 1861 narrow 5467 H4 nonzero 2175 H4 positive 1111
+weights (1, 1, 2, 4) cells 6561 sorted 750 narrow 2250 H4 nonzero 1029 H4 positive 531
+weights (2, 3, 5) cells 1331 sorted 128 narrow 304 H4 nonzero 0 H4 positive 0
+weights (1, 1, 1, 2, 3) cells 59049 sorted 8523 narrow 29403 H4 nonzero 13516 H4 positive 7682

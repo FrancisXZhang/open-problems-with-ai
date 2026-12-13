@@ -1,0 +1,3 @@
+circular starting intervals checked 12012
+external sorted grid configurations checked 59279 at 4 levels
+even Gaussian Wick identities checked 5663 negative distinct-index terms 2075

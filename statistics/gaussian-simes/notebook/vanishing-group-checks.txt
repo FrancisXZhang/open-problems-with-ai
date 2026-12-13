@@ -1,0 +1,4 @@
+baseline acceptance cases, new rejections, lower band, upper band, single witnesses
+70664 45477 13728 26546 58255
+zero-mass partitions 72576
+rational bounds on scaling constants 16800

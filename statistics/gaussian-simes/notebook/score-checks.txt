@@ -1,0 +1,2 @@
+monotone identities 18 full sorted grids 14112 negative signed densities 0
+oscillating identities 18 full sorted grids 14112 negative signed densities 4661

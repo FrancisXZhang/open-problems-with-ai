@@ -1,0 +1,4 @@
+68. Centered expansion coefficients for two stopping orders 4092
+68--70. Eight rational comparisons passed
+69. Elimination distributions 1016 mass vectors, 375 mass checks, 382 subset histograms, 5250 fixed core responses
+69--70. Cluster configurations 243264 original-only witnesses 14679 merged-only sufficient events 138 at most two active 1604

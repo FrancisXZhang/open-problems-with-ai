@@ -1,0 +1,5 @@
+weak orders of masses 13
+indicator cells checked 1414
+54 merge inclusions, 54 (3) disjoint union and two-item baseline: pass
+55 (1), (3) and both overlap identities: pass
+No check of Gaussian bounds or limits by this script.

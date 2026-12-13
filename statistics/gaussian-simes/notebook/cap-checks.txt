@@ -1,0 +1,22 @@
+bits 192
+146 d=2 sphere density passed
+146 cap d=2 passed
+146 cap d>=3 passed
+146 low passed
+146 shell passed
+146 large projection passed
+146 shell angular passed
+146 middle small radius passed
+146 middle large radius passed
+146 middle interval passed
+146 middle final passed
+147 low passed
+147 high range passed
+147 high short passed
+147 high medium passed
+147 high long passed
+147 middle r passed
+147 near axis passed
+147 second zone passed
+147 third zone passed
+147 last zone passed

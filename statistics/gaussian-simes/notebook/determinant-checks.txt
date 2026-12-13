@@ -1,0 +1,5 @@
+4-D determinant polynomial laws checked. Increasing events: 168
+Rank-one principal-minor differences checked: 15
+Symbolic 3-D determinant and inverse identities: OK
+Subset square sums and rational constants: OK. First prefactor: 14175/64
+Finite-difference grid cases: 8474

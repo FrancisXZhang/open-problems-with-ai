@@ -1,0 +1,10 @@
+Floating-point diagnostic only. Models 79
+Circle sections 2607
+Intervals 369841
+clipped 0 internal centers 89786
+clipped 1 internal centers 38590
+clipped 2+ internal centers 14316
+inside 0 internal centers 173242
+inside 1 internal centers 41698
+inside 2+ internal centers 12209
+All angular excesses <= 1e-11: True

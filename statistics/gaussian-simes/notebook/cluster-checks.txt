@@ -1,0 +1,4 @@
+74. Signed comparisons 219936 positive excess witnesses 65520 outside cannot join 4232
+74. Monotone conditional paths 142884 equal 119841 strict 23043
+76. Whole-group rule 28450 accepted null 11664 rejected null 16786
+75. Covariance and projection identities 98 sizes

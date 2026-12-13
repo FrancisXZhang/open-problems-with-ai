@@ -1,0 +1,3 @@
+3-item configurations 84000 new rejection without new singleton 9240
+coupled band configurations 53248 both contributions charged 2218
+rational length identities 8192

@@ -1,0 +1,7 @@
+spectral split m 4 pivots 0 latent trace 1/2
+spectral split m 8 pivots 4 latent trace 35/8
+spectral split m 12 pivots 4 latent trace 41/8
+spectral split m 16 pivots 4 latent trace 41/8
+ball angular moments 11466
+unequal even products, two derivative formulas and odd cancellation 15
+signed support regroupings 30 accepted labeled cells 109482

@@ -1,0 +1,7 @@
+Taylor test passed, exponent 7/5000 factor 10000000000 power 6
+Taylor test passed, exponent 1/5000 factor 3 power 1
+Taylor test passed, exponent 1/1250 factor 12 power 0
+Taylor test passed, exponent 11/5000 factor 3600/31 power 0
+Taylor test passed, exponent 9/1000 factor 2 power 0
+Taylor test passed, exponent 3/50 factor 298 power 0
+finite comparisons passed; high-correlation exponent gap: 6539/286750
