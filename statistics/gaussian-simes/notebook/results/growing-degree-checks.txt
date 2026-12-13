@@ -1,0 +1,3 @@
+capped comparisons, global changes, nonlocal differences, tail cases 253800 11022 22310 515
+open ordering cells, ties, identical pairs, opposite nonzero pairs 9125 11238 2058 588
+labelled graphs, mixed graphs, separate pairs, one attachment, many 63145 63141 20 9796 32976

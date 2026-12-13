@@ -21,6 +21,20 @@ python3 -B replay.py
 The first three rows run by default. With Z3 installed, use `--z3` for the first four. The full run includes the alternative grid.\
 基础复算检查前三项。安装 Z3 后可用 `--z3` 检查前四项。完整复算包含第五项。
 
+## Growing dimension / 维数增长
+
+[Notes 288–291](notebook/288-291/) use Python 3 and Z3. In the project directory, run the following command.\
+在项目目录中用 Python 3 和 Z3 复算。
+
+~~~sh
+python3 -B replay.py --growth
+~~~
+
+| Check / 检查 | Output / 记录 |
+| --- | --- |
+| [Capped thresholds, ordering and graphs / 截断门槛、排序与图](notebook/checks/audit_growing_degree.py) | [Finite cases / 有限枚举](notebook/results/growing-degree-checks.txt) |
+| [Selected inequalities / 局部不等式](notebook/growing-degree.smt2) | [12 × unsat](notebook/results/growing-degree-algebra.txt) |
+
 ## Singular and nearly repeated tests / 奇异与近乎重复的检验
 
 [Notes 283–287](notebook/283-287/) use Python 3 and Z3. Run in the project directory.\
@@ -146,5 +160,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 60 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 60 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 62 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 62 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

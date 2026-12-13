@@ -4,6 +4,11 @@
 
 ## 2026-12-13
 
+**001 · [Growing dimension / 维数增长](statistics/gaussian-simes/notebook/288-291/)**
+
+With a fixed bound on the sum of squared correlations in each row, the draft reaches $\alpha\le(\log m)^{-20\,000\,000}$ for sufficiently large $m$. The starting dimension is unknown.\
+第 288 至 291 篇在每行相关平方和有固定上界时将水平上限推到对数的负幂。指数极大，仍不能据此认证固定 5%。证明待独立复核。
+
 **001 · [A row bound / 逐行条件](statistics/gaussian-simes/notebook/283-287/)**
 
 For equally weighted tests and any fixed polynomial growth rate, the draft allows singular matrices and arbitrarily close directions under a bound on large correlations in each row.\

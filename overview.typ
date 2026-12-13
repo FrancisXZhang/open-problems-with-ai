@@ -45,7 +45,7 @@
       url(stats+"notebook/262-267/267-two-pass.md")[Any correlation / 任意相关], [$m<=alpha^(-19/20)$],
       url(stats+"notebook/243-separated.md")[Separation / 方向分离], [$m<=alpha^(-21/20), quad sigma_(i j)>=alpha^(1/500) " for " i!=j$],
       url(stats+"notebook/277-282/README.md")[Unequal groups / 不等组重], [#text(size:10.7pt)[$m<=alpha^(-L), quad "fixed" L>=1$ #linebreak() Row and eigenvalue bounds after merging #linebreak() 合并后另需满足行与特征值条件]],
-      url(stats+"notebook/283-287/README.md")[Row bound / 逐行条件], [#text(size:10.7pt)[$m<=alpha^(-L), quad "fixed" L>=1$ #linebreak() Bound on large correlations in each row #linebreak() 每行较大相关的平方和有界]],
+      url(stats+"notebook/288-291/README.md")[Row bound / 逐行条件], [#text(size:10.7pt)[$m<=exp(alpha^(-5 dot 10^(-8)))$ #linebreak() $sum_(j!=i) rho_(i j)^2 <= H$ per row, fixed $H$ #linebreak() 每行非对角相关平方和有固定上界]],
       url(stats+"notebook/262-267/README.md")[Local weight / 邻域总权重], [$min_i abs({j:sigma_(i j)<=10^(-4)}) >= m alpha^(19/20)$])
     #set text(size:12.1pt)
     #v(8pt)
