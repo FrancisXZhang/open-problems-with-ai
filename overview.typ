@@ -44,7 +44,7 @@
     #grid(columns:(.89fr,1.12fr),column-gutter:8pt,row-gutter:12pt,align:(left+horizon,left+horizon),
       url(stats+"notebook/262-267/267-two-pass.md")[Any correlation / 任意相关], [$m<=alpha^(-19/20)$],
       url(stats+"notebook/243-separated.md")[Separation / 方向分离], [$m<=alpha^(-21/20), quad sigma_(i j)>=alpha^(1/500) " for " i!=j$],
-      url(stats+"notebook/268-276/README.md")[Unequal groups / 不等组重], [#text(size:10.7pt)[$m<=alpha^(-gamma), quad 1<=gamma<2$ #linebreak() Row and eigenvalue bounds after merging #linebreak() 合并后另需满足行与特征值条件]],
+      url(stats+"notebook/277-282/README.md")[Unequal groups / 不等组重], [#text(size:10.7pt)[$m<=alpha^(-L), quad "fixed" L>=1$ #linebreak() Row and eigenvalue bounds after merging #linebreak() 合并后另需满足行与特征值条件]],
       url(stats+"notebook/262-267/README.md")[Local weight / 邻域总权重], [$min_i abs({j:sigma_(i j)<=10^(-4)}) >= m alpha^(19/20)$])
     #set text(size:12.1pt)
     #v(13pt)

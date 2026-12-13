@@ -1,0 +1,3 @@
+one-coordinate identities, nested restrictions 46305 15435
+insertion histories by depth 1 9 108 1620 29160 612360
+rational parameter choices 20

@@ -4,6 +4,11 @@
 
 ## 2026-12-13
 
+**001 · [Repeated tests / 重复检验](statistics/gaussian-simes/notebook/277-282/)**
+
+The new draft allows any fixed exponent $L\ge1$ in $n\le\alpha^{-L}$, with arbitrary multiplicities. It retains row and eigenvalue conditions after merging and requires sufficiently small $\alpha$.\
+第 277 至 282 篇删去了最大组重与平均组重之比的限制。合并后仍有相关结构条件。水平须充分小，证明待独立复核。
+
 **001 · [Unequal weights / 不等权重](statistics/gaussian-simes/notebook/268-276/) · [5% example / 一页算例](preprints/001-gaussian-simes/five-percent.pdf)**
 
 Notes 268–275 propose a small-level bound under row and eigenvalue conditions after merging identical tests. Note 276 computes one model at 5% independently of the draft.\

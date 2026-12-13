@@ -21,6 +21,23 @@ python3 -B replay.py
 The first three rows run by default. With Z3 installed, use `--z3` for the first four. The full run includes the alternative grid.\
 基础复算检查前三项。安装 Z3 后可用 `--z3` 检查前四项。完整复算包含第五项。
 
+## Repeated tests / 重复检验
+
+For [Notes 277–282](notebook/277-282/), use Python 3.10 or later in the project directory. Both checks use only the standard library.\
+在项目目录中运行以下命令。两项检查仅依赖 Python 标准库。
+
+~~~sh
+python3 -B replay.py --queries
+~~~
+
+| Check / 检查 | Output / 记录 |
+| --- | --- |
+| [Derivatives / 移动门槛求导](notebook/checks/audit_query_derivatives.py) | [Exact integrals / 有理数积分](notebook/results/query-derivatives-checks.txt) |
+| [Insertions / 连续插入](notebook/checks/audit_query_geometry.py) | [Finite cases / 枚举](notebook/results/query-geometry-checks.txt) |
+
+The tests cover finite identities and parameter choices. The Gaussian integral estimates still need review.\
+程序检查有限恒等式与参数选择。高斯积分及其一致误差界仍需解析复核。
+
 ## A finite example at 5% / 5% 算例
 
 In the project directory, use Python 3.10 or later and python-flint 0.9.0 for [Note 276](notebook/268-276/276-five-percent.md). The full set of six checks for [Notes 268–276](notebook/268-276/) also uses Z3. The environment setup below installs both packages.\
@@ -113,5 +130,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 54 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 54 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 56 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 56 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
