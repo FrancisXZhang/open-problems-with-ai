@@ -53,3 +53,9 @@ whenever $0<\alpha<\alpha_0(R)$, $m\le\alpha^{-21/20}$ and $\sqrt{1-\rho_{ij}^2}
 4. [Note 243](notebook/243-separated.md) first bounds the absolute error. For a hypothetical sequence approaching equality, this restricts the number of strong edges. A second application of the triple estimate makes the error smaller than the available deficit.
 
 The [checks](REPRODUCE.md) cover scalar inequalities and small finite examples. They leave the probabilistic argument and its uniformity in the dimension to be reviewed.
+
+### When directions form groups
+
+[Note 246](notebook/246-group-range.md) proposes a bound with the factor $\sqrt{1-\rho_{ij}^2}$ restored in the deficit. Assume $w_i\ge\alpha^2$ and a fixed partition for the given system into at most $\alpha^{-21/20}$ groups. The largest-to-smallest ratio of total group weights is bounded by a fixed $R$. Write $\sigma_{ij}=\sqrt{1-\rho_{ij}^2}$. Require $\sigma_{ij}\le a^{-8}$ within groups and $\sigma_{ij}\ge\alpha^{1/500}$ between groups. The level must still be sufficiently small.
+
+[Note 244](notebook/244-cluster-shares.md) retains every member in the local calculation. [Note 245](notebook/245-cluster-weak.md) compares the original and representative systems on small sets of weakly correlated groups. When a successful set is maximal, the total weight of the groups it touches is at most twice its own weight outside a controlled exceptional event. This forces a core member to participate. Section 4 of Note 246 handles the case of tiny internal deviations with no strong edges between groups. An arbitrary correlation matrix need not admit the required partition.

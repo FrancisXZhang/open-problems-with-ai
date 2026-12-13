@@ -2,11 +2,12 @@
 
 [001 · Paper / 英文稿](../../../preprints/001-gaussian-simes/paper.pdf) · [中文证明](235-nine-tenths.md) · [Checks / 复算](../REPRODUCE.md)
 
-Start with Note 235. The 243 numbered entries are working notes for a single problem. Earlier estimates may have been revised.\
+Start with Note 235. The 246 numbered entries are working notes for a single problem. Earlier estimates may have been revised.\
 建议从第 235 篇读起。以下是同一课题的工作笔记，后文可能修订早期估计。
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [246](246-group-range.md) · [245](245-cluster-weak.md) · [244](244-cluster-shares.md) | Local shares within groups / 保留组内坐标的局部份额 |
 | [243](243-separated.md) · [242](242-star-errors.md) · [241](241-star-decomposition.md) · [240](240-local-row-count.md) | Local shares with separated directions / 方向有间隔时的局部份额 |
 | [239](239-triple-obstruction.md) | Failure of a triple estimate / 三项求和的限制 |
 | [238](238-eleven-twelfths.md) · [237](237-shared-neighbors.md) · [236](236-weak-neighbor-pairs.md) | Extension using weakly correlated neighbors / 共同伙伴计数与补充结论 |

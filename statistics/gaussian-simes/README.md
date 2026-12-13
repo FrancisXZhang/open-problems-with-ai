@@ -10,12 +10,14 @@ $$
 \Pr\left(\exists\, k\in\{1,\ldots,m\}:\ p_{(k)}\le k\alpha/m\right)\le\alpha .
 $$
 
-**Open here / 尚未解决**　Both drafts require sufficiently small $\alpha$. The cutoff is unknown. Independent review is pending.\
-两份补充稿都要求 $\alpha$ 充分小，尚无显式起点。证明待独立复核。
+**Open here / 尚未解决**　The drafts require sufficiently small $\alpha$. The cutoff is unknown. Independent review is pending.\
+各份草稿都要求 $\alpha$ 充分小，尚无显式起点。证明待独立复核。
 
 | Supplement / 补充稿 | Range / 维数 | Assumption / 相关条件 |
 | --- | --- | --- |
 | [Shared neighbors / 共同伙伴](notebook/238-eleven-twelfths.md) | $m\le\alpha^{-11/12}$ | Any correlation matrix / 任意相关矩阵 |
 | [Local shares / 局部份额](notebook/243-separated.md) | $m\le\alpha^{-21/20}$ | $\sqrt{1-\rho_{ij}^2}\ge\alpha^{1/500}$ for $i\ne j$ |
+
+[Grouped coordinates / 成组情形](notebook/246-group-range.md) · See the conditions on group weights and distances. 另需组重及组内外距离条件。
 
 [Audit guide / 复核导读](GUIDE.md) · [References / 文献](REFERENCES.md) · [Initiator’s prompts / 发起人的提示词](PROMPTS.md) · [Catalogue / 总目录](../../CONTENTS.md)

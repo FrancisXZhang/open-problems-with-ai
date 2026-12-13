@@ -9,6 +9,9 @@
 With a separation condition, the draft reaches $m\le\alpha^{-21/20}$ for sufficiently small $\alpha$. [Note 239](statistics/gaussian-simes/notebook/239-triple-obstruction.md) shows why summing all triples can fail.\
 第 240 至 243 篇按中心坐标分配份额，要求 $\sqrt{1-\rho_{ij}^2}\ge\alpha^{1/500}$。第 239 篇给出旧估计的反例，原猜想仍未解决。
 
+[Note 246](statistics/gaussian-simes/notebook/246-group-range.md) allows nearly coincident directions within groups of comparable total weight.\
+第 244 至 246 篇保留每组内部真实的坐标，在组间仍要求方向间隔。
+
 **001 · [Shared neighbors / 共同伙伴](statistics/gaussian-simes/notebook/238-eleven-twelfths.md)**
 
 The supplement proposes $m\le\alpha^{-11/12}$ for sufficiently small $\alpha$. See the [English guide](statistics/gaussian-simes/GUIDE.md) for the two new counting steps.\

@@ -42,6 +42,7 @@ SEPARATED = [
     ('audit_local_star_bounds.py', 'local-star-bounds-checks.txt'),
     ('local-star.smt2', 'local-star-checks.txt'),
     ('audit_local_star_sets.py', 'local-star-sets-checks.txt'),
+    ('audit_group_shares.py', 'group-shares-checks.txt'),
 ]
 FORMAL = [
     ('nine-tenths-lemmas.smt2', 'nine-tenths-lemmas-checks.txt'),
@@ -82,7 +83,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--all',action='store_true',help='include Z3 and historical checks')
     group=parser.add_mutually_exclusive_group()
-    group.add_argument('--separated',action='store_true',help='run only the three checks for Notes 240–243')
+    group.add_argument('--separated',action='store_true',help='run only the four checks for Notes 240–246')
     group.add_argument('--supplement',action='store_true',help='run only the five checks for Notes 236–238')
     parser.add_argument('--z3',action='store_true',help='include the nine real-algebra checks for Note 235')
     args=parser.parse_args()

@@ -1,0 +1,15 @@
+weights 1 1 1 1 samples 425 partial groups 26 with graphs 11475
+weights 1 2 2 1 1 samples 12800 partial groups 1730 with graphs 345600
+weights 2 2 1 1 2 samples 21609 partial groups 2410 with graphs 583443
+disagreements 16132 all in strips outlier-only maxima 0
+weak group order 2 margin 9857/10000
+weak group order 3 margin 19611/10000
+weak group order 4 margin 14621/5000
+weak group order 5 margin 31/8
+weak group order 6 margin 9627/2000
+weak group order 7 margin 57397/10000
+weak group order 8 margin 8317/1250
+weak group order 9 margin 4722/625
+weak group order 10 margin 16889/2000
+weak group order 11 margin 18643/2000
+all exact comparisons passed
