@@ -33,9 +33,9 @@ def replay(program, log):
     else:
         exe = sys.executable
     env = dict(os.environ, OPENBLAS_NUM_THREADS='1', PYTHONDONTWRITEBYTECODE='1')
-    run = subprocess.run([exe, program], cwd=BOOK, env=env, check=True,
+    run = subprocess.run([exe, program], cwd=BOOK if program.endswith('.smt2') else BOOK / 'checks', env=env, check=True,
                          text=True, encoding='utf-8', stdout=subprocess.PIPE)
-    expected = (BOOK / log).read_text(encoding='utf-8')
+    expected = (BOOK / 'results' / log).read_text(encoding='utf-8')
     if run.stdout != expected:
         delta = difflib.unified_diff(expected.splitlines(True), run.stdout.splitlines(True),
                                      fromfile=log, tofile=program)

@@ -64,9 +64,11 @@ $$
 
 ## 4　覆盖整个参数盒的整数证书
 
-[程序](audit_global_triples.py) 只使用整数。运行命令如下。
+[程序](checks/audit_global_triples.py) 只使用整数。运行命令如下。
 
 ~~~sh
+# 从仓库根目录执行
+cd statistics/gaussian-simes/notebook/checks
 python3 guard.py -- python3 audit_global_triples.py
 ~~~
 
@@ -77,4 +79,4 @@ python3 guard.py -- python3 audit_global_triples.py
 3. 每个 $A_i$ 用两条相关的上端计算下界，向下取整。因 $A_i\ge1/2$，用下端权重指数所得的 $C_1,C_3$ 均为下界，仍向下取整。第 2 步的边上界及权重指数上端代入 (2) 得 $B$ 的上界。若整盒下界减上界至少为 $1/50$，则整盒通过。
 4. 其余盒在最长边中点向下取整处分成两个闭盒，公共端点在两侧均保留。若无法再分而尚未通过，程序报错。所有量均以 $1/1024000$ 为单位计算。
 
-[实际输出](global-triples-checks.txt) 中 13,322 个终端盒通过比较，1,021 个终端盒无须比较，最大细分深度为 21。搜索型浮点优化不参与证明。整数证书仅验证 (3)，不验证第 1 至 3 节的概率及极限步骤。
+[实际输出](results/global-triples-checks.txt) 中 13,322 个终端盒通过比较，1,021 个终端盒无须比较，最大细分深度为 21。搜索型浮点优化不参与证明。整数证书仅验证 (3)，不验证第 1 至 3 节的概率及极限步骤。

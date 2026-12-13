@@ -50,7 +50,7 @@ $$
 - 分散质量时用同一门槛 $G^{-1}(\alpha Q)$，按 217 第 6 节的乘积权重求和。得幂次至少 $C_2=(c-2)x+y+z\ge C_1$。
 - 含大权重时令 $L=w_1$，三项门槛都取 $G^{-1}(4\alpha L)$。此时未达到前两项联合门槛的那项 $l$ 还须满足 $p_l\ge\alpha L$。在倾斜后，$p_l/\alpha$ 在 $[L,4L]$ 上的密度至多 $K/L$，由一维正态密度有界、$G^{-1}(4\alpha L)\ge1$ 及 $g_{\rm N}(b)=2\phi(b)\ge bG(b)$ 即得。按 217 第 6 节令 $u=p_l/\alpha-w_1-w_2$，对 $w_3/\max(u,\alpha^g)$ 积分至多损失 $K(1+\log(1/\alpha))w_3/L$。乘回尾因子，幂次至少 $C_3=(c-1)x+z$。
 
-因此三类上界仅带来 $\alpha^{-o(1)}$ 的统一损失，所需幂次均与 219 相同。第 3、4 节的参数盒可改为权重指数上界 $1.51$、相关上界 $0.51$，其余步骤不变。此时 $A_i\ge1/2.02$，三者之和仍严格大于 1，整数下取整后也大于 1，保证 $C_3$ 的区间下界合法。用[扩大的整数证书](audit_halfplus_triples.py)，[输出](halfplus-triples-checks.txt) 覆盖所有七种非空强边选择。16,926 个终端盒上 $\min(C_1,C_3)-B\ge1/50$，另 1,208 个终端盒与前提不相容，这里的 $B$ 是 219 式 (2)。因 (1) 保证 $E_{ij}\ge2-o(1)$，由该篇第 3 节的紧性论证可取一致正差 $1/100$。所有含强边的三元组贡献合计为 $o(D)$。
+因此三类上界仅带来 $\alpha^{-o(1)}$ 的统一损失，所需幂次均与 219 相同。第 3、4 节的参数盒可改为权重指数上界 $1.51$、相关上界 $0.51$，其余步骤不变。此时 $A_i\ge1/2.02$，三者之和仍严格大于 1，整数下取整后也大于 1，保证 $C_3$ 的区间下界合法。用[扩大的整数证书](checks/audit_halfplus_triples.py)，[输出](results/halfplus-triples-checks.txt) 覆盖所有七种非空强边选择。16,926 个终端盒上 $\min(C_1,C_3)-B\ge1/50$，另 1,208 个终端盒与前提不相容，这里的 $B$ 是 219 式 (2)。因 (1) 保证 $E_{ij}\ge2-o(1)$，由该篇第 3 节的紧性论证可取一致正差 $1/100$。所有含强边的三元组贡献合计为 $o(D)$。
 
 ## 3　弱三元组及高阶误差
 
@@ -77,17 +77,17 @@ $$
 
 ## 4　可复核证据与限制
 
-- [分数计算](audit_halfplus.py) 和 [输出](halfplus-checks.txt) 检查 221 至本篇使用的标量常数，另在两组五项整数权重下的 159,049 个 p 值格子核对 222 中损失事件蕴含的质量和区间限制。三种分支在这些格子上都有出现。
-- [整数盒证书](audit_halfplus_triples.py) 和 [输出](halfplus-triples-checks.txt) 检查三项幂次。[逐样本分摊检查](audit_selective_triples.py) 和 [输出](selective-triples-checks.txt) 中的有限权重格子不依赖 $g$，原有常数模块只针对 220。
-- [实代数形式化文件](halfplus-lemmas.smt2) 将七个辅助不等式分别写成存在反例的实闭域判定问题。[Z3 4.13.4 输出](halfplus-lemmas-checks.txt) 为七行 `unsat`，即各自所编码的反例条件不可满足。它仅处理写进文件的代数约束。没有形式化概率推导或检查器本身。
-
-本目录中运行
+- [分数计算](checks/audit_halfplus.py) 和 [输出](results/halfplus-checks.txt) 检查 221 至本篇使用的标量常数，另在两组五项整数权重下的 159,049 个 p 值格子核对 222 中损失事件蕴含的质量和区间限制。三种分支在这些格子上都有出现。
+- [整数盒证书](checks/audit_halfplus_triples.py) 和 [输出](results/halfplus-triples-checks.txt) 检查三项幂次。[逐样本分摊检查](checks/audit_selective_triples.py) 和 [输出](results/selective-triples-checks.txt) 中的有限权重格子不依赖 $g$，原有常数模块只针对 220。
+- [实代数形式化文件](halfplus-lemmas.smt2) 将七个辅助不等式分别写成存在反例的实闭域判定问题。[Z3 4.13.4 输出](results/halfplus-lemmas-checks.txt) 为七行 `unsat`，即各自所编码的反例条件不可满足。它仅处理写进文件的代数约束。没有形式化概率推导或检查器本身。
 
 ~~~sh
+# 从仓库根目录执行
+cd statistics/gaussian-simes/notebook/checks
 python3 guard.py -- python3 audit_halfplus.py
 python3 guard.py -- python3 audit_halfplus_triples.py
 python3 guard.py -- python3 audit_selective_triples.py
-python3 guard.py -- z3 halfplus-lemmas.smt2
+python3 guard.py -- z3 ../halfplus-lemmas.smt2
 ~~~
 
 优先复核 221 第 2 至 5 节的带内转移、不同代表下对同一组的使用，222 第 2 至 4 节对任何丢失事件的分类，以及第 2 节倾斜后带权积分在奇异极限下的一致性。这个版本没有给出可数值代入的 $\alpha_0$，更没有得到固定 $5\%$ 水平下的任意项数结论。

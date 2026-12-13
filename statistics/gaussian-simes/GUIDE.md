@@ -29,6 +29,6 @@ The cutoff is existential. In particular, plugging a conventional testing level 
 
 ## What a replication can establish
 
-Run [the checks](REPRODUCE.md) and inspect the [integer box program](notebook/audit_halfplus_triples.py). It bounds functions on continuous parameter boxes using directed integer rounding. A separate [SMT-LIB file](notebook/halfplus-lemmas.smt2) asks seven questions in real algebra. Other scripts enumerate finite examples to test set inclusions. Each method has a different scope.
+Run [the checks](REPRODUCE.md) and inspect the [integer box program](notebook/checks/audit_halfplus_triples.py). It bounds functions on continuous parameter boxes using directed integer rounding. A separate [SMT-LIB file](notebook/halfplus-lemmas.smt2) asks seven questions in real algebra. Other scripts enumerate finite examples to test set inclusions. Each method has a different scope.
 
 A reviewer can start with the passage from a sample-dependent successful set to a fixed interval in Note 222, Section 4, or the uniformity of the band estimates in Note 221, Section 5. The programs do not check these analytic steps. A useful correction identifies the exact implication, the assumptions it needs, and which later claims it affects.

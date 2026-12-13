@@ -1,0 +1,57 @@
+#set document(title: "Open Problems with AI — Research catalogue", author: "Open Problems with AI", date: datetime(year: 2026, month: 12, day: 13))
+#let ink = rgb("#1a252c")
+#let accent = rgb("#155f60")
+#let sub = rgb("#4d6062")
+#let base = "https://github.com/FrancisXZhang/open-problems-with-ai"
+#let stats = base + "/blob/main/statistics/gaussian-simes/"
+#let url(path, body) = link(path)[#text(fill: accent, weight:"medium")[#body]]
+#let label(body) = text(font: ("Libertinus Serif","Noto Sans CJK SC"),size: 10pt,fill: sub)[#body]
+#let rule() = line(length: 100%, stroke: .45pt + rgb("#90aaaa"))
+#set page(paper:"a4",margin:(x:23mm,top:20mm,bottom:22mm),footer:[
+ #rule()
+ #label[Open Problems with AI #h(1fr) Research catalogue #h(10pt) 1 / 1]
+])
+#set text(font:("Libertinus Serif","Noto Serif CJK SC"),size:12.1pt,fill:ink,lang:"en")
+#set par(leading:.74em,spacing:1em)
+#label[#smallcaps[Open Problems with AI] #h(1fr) 13 December 2026]
+#v(4pt)
+#text(size:26pt,weight:"bold")[Research catalogue] #h(7pt) #text(size:18pt)[研究目录]
+#v(3pt)
+#rule()
+#v(5pt)
+#text(size:15pt,weight:"bold")[Statistics] #h(3pt) #text(size:12pt)[统计学]
+#v(4pt)
+#grid(columns:(32pt,1fr),gutter:6pt,
+  text(fill:accent,size:14pt,weight:"bold")[001],
+  [
+    #text(size:16pt,weight:"bold")[The two-sided Gaussian Simes inequality]
+    #linebreak()
+    #text(size:12pt)[双侧高斯 Simes 不等式]
+    #v(5pt)
+    Can a collection of two-sided Gaussian tests reject too often under the global null? Let $Z$ have standard normal marginals and any joint Gaussian law. Sort $p_i = 2 Phi(-abs(Z_i))$ in increasing order. The question is whether
+    $ Pr( exists k in {1, dots, m} : p_((k)) <= (k alpha) / m ) <= alpha $
+    holds for every finite $m$, every $0 < alpha < 1$ and every correlation matrix, including singular ones.
+
+    所有原假设都成立时，合并多个双侧高斯检验，误报概率会超过名义水平吗？允许任意正负相关，也允许相关矩阵奇异。
+    #v(6pt)
+    *Partial result* #h(3pt) #label[局部结论 · 待独立复核]
+
+    The draft proposes this bound for sufficiently small $alpha$ when $m <= alpha^(-0.505)$. It gives no numerical cutoff. The general question remains unresolved here.
+
+    仅限 $alpha$ 充分小且 $m <= alpha^(-0.505)$，具体界限未知。一般问题仍未解决。
+    #v(6pt)
+    #label[Supporting material / 核验材料]
+    #linebreak()
+    The integer calculations check estimates used in the proof. The probabilistic argument still needs independent review.
+
+    整数计算核对了证明中的部分不等式。概率论推导仍待独立复核。
+    #v(4pt)
+    #url(base+"/blob/main/preprints/001-gaussian-simes/paper.pdf")[Paper (PDF)] #h(9pt)
+    #url(stats+"notebook/223-halfplus.md")[中文证明] #h(9pt)
+    #url(stats+"REPRODUCE.md")[Checks / 复算] #h(9pt)
+    #url(stats+"REFERENCES.md")[References / 文献]
+  ])
+#v(1fr)
+#rule()
+#label[The initiator selected the question. OpenAI Codex drafted the mathematics and ran the checks. Credit for earlier results belongs to their authors. #linebreak()
+本项目是个人探索。发起人选题，OpenAI Codex 撰写证明草稿并执行核验。已有成果归原作者。]
