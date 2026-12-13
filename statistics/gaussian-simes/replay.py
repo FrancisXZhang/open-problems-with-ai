@@ -80,6 +80,10 @@ QUERIES = [
     ('audit_query_derivatives.py', 'query-derivatives-checks.txt'),
     ('audit_query_geometry.py', 'query-geometry-checks.txt'),
 ]
+FACTORS = [
+    ('certify_two_factors.py', 'two-factors-checks.txt'),
+    ('two-factors.smt2', 'two-factors-algebra.txt'),
+]
 DENSE = [
     ('audit_tangent.py', 'tangent-checks.txt'),
     ('tangent.smt2', 'tangent-algebra.txt'),
@@ -111,6 +115,28 @@ FORMAL = [
     ('halfplus-lemmas.smt2', 'halfplus-lemmas-checks.txt'),
 ]
 
+def check_factor_table(output):
+    """Compare Note 312 with the actual outward bounds, including all endpoints."""
+    rows = []
+    group = 0
+    for line in output.splitlines():
+        fields = line.split()
+        if line.startswith('B='):
+            group += 1
+            high = int(fields[0][2:].split('/')[0])
+        elif fields and fields[0].endswith('/100') and fields[0][0].isdigit():
+            low = int(fields[0].split('/')[0])
+            size, bound = int(fields[1]), int(fields[-1])
+            if not 0 < bound < 5_000_000:
+                raise SystemExit('The two-factor upper bound must be below 5%.')
+            rows.append(f"| {'I'*group} | 0.{low:02} | 0.{high:02} | {size:,} | 0.{bound:08} |")
+    source = (BOOK / '310-312' / '312-two-factors.md').read_text(encoding='utf-8')
+    actual = [line for line in source.splitlines() if line.startswith('| I') and line.count('|') == 6]
+    if len(rows) != 13 or rows != actual:
+        raise SystemExit('The table in Note 312 differs from the certified values.')
+    print('PASS Note 312 table (13 rows)')
+
+
 def replay(program, log, tmp):
     if program.endswith('.smt2'):
         exe = shutil.which('z3')
@@ -127,6 +153,8 @@ def replay(program, log, tmp):
     env = dict(os.environ, OPENBLAS_NUM_THREADS='1', PYTHONDONTWRITEBYTECODE='1')
     run = subprocess.run([exe] if program.endswith('.cpp') else [exe, program], cwd=BOOK if program.endswith('.smt2') else BOOK / 'checks', env=env, check=True,
                          text=True, encoding='utf-8', stdout=subprocess.PIPE)
+    if program == 'certify_two_factors.py':
+        check_factor_table(run.stdout)
     expected = (BOOK / 'results' / log).read_text(encoding='utf-8')
     if run.stdout != expected:
         delta = difflib.unified_diff(expected.splitlines(True), run.stdout.splitlines(True),
@@ -143,6 +171,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--all',action='store_true',help='include Z3 and historical checks')
     group=parser.add_mutually_exclusive_group()
+    group.add_argument('--factors',action='store_true',help='run the two local checks for Notes 310–312')
     group.add_argument('--dense',action='store_true',help='run the two local checks for Notes 305–309')
     group.add_argument('--rows',action='store_true',help='run the seven checks for Notes 292–304 and their prerequisites')
     group.add_argument('--growth',action='store_true',help='run the two checks for Notes 288–291')
@@ -157,10 +186,12 @@ def main():
     group.add_argument('--supplement',action='store_true',help='run only the five checks for Notes 236–238')
     parser.add_argument('--z3',action='store_true',help='include the 14 real-algebra checks for Note 250')
     args=parser.parse_args()
-    if (args.supplement or args.separated or args.anchor or args.neighborhood or args.two_pass or args.windows or args.example or args.queries or args.singular or args.growth or args.rows or args.dense) and (args.z3 or args.all):
-        parser.error('Use --dense, --rows, --growth, --singular, --queries, --windows, --example, --two-pass, --neighborhood, --anchor, --supplement or --separated alone, or --all for the full archive.')
+    if (args.supplement or args.separated or args.anchor or args.neighborhood or args.two_pass or args.windows or args.example or args.queries or args.singular or args.growth or args.rows or args.dense or args.factors) and (args.z3 or args.all):
+        parser.error('Use --factors, --dense, --rows, --growth, --singular, --queries, --windows, --example, --two-pass, --neighborhood, --anchor, --supplement or --separated alone, or --all for the full archive.')
     selected = CORE
-    if args.dense:
+    if args.factors:
+        selected = FACTORS
+    elif args.dense:
         selected = DENSE
     elif args.rows:
         selected = ROWS
@@ -188,7 +219,7 @@ def main():
     if args.z3 or args.all:
         tasks.append(FORMAL[0])
     if args.all:
-        tasks.extend(FORMAL[1:] + REVISION3 + SUPPLEMENT + SEPARATED + ANCHOR + NEIGHBORHOOD + TWO_PASS + WINDOWS + QUERIES + SINGULAR + GROWTH + ROWS + DENSE + EXTRA)
+        tasks.extend(FORMAL[1:] + REVISION3 + SUPPLEMENT + SEPARATED + ANCHOR + NEIGHBORHOOD + TWO_PASS + WINDOWS + QUERIES + SINGULAR + GROWTH + ROWS + DENSE + FACTORS + EXTRA)
     with tempfile.TemporaryDirectory(prefix='simes-') as tmp:
         for item in tasks:
             replay(*item, tmp)

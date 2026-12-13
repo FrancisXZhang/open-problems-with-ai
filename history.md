@@ -4,6 +4,11 @@
 
 ## 2026-12-13
 
+**001 · [Two common factors / 两个共同因素](statistics/gaussian-simes/notebook/310-312/)**
+
+The new draft gives explicit thresholds for 13 parameter ranges at the 5% level, including singular examples.\
+第 310 至 312 篇为 13 组条件给出固定 5% 的有限维上界，含奇异例子。待独立复核。
+
 **001 · [Dense dependence / 稠密相关](statistics/gaussian-simes/notebook/305-309/)**
 
 The new draft compares conditional Gaussian tails and allows a positive lower bound on each row’s mean squared correlation. The example has rank at most $3n+2$ for $6n$ tests.\

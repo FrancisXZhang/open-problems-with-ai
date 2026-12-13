@@ -21,6 +21,27 @@ python3 -B replay.py
 The first three rows run by default. With Z3 installed, use `--z3` for the first four. The full run includes the alternative grid.\
 基础复算检查前三项。安装 Z3 后可用 `--z3` 检查前四项。完整复算包含第五项。
 
+## Two common factors / 两个共同因素
+
+[Notes 310–312](notebook/310-312/) use python-flint 0.9.0 and Z3. Run from the project directory to check the bounds and the 13 printed rows.\
+在项目目录运行。区间程序核对 13 组连续参数界及文中的结果表，实代数检查覆盖十个局部步骤。解析推导仍需独立复核。
+
+~~~sh
+python3 -B replay.py --factors
+~~~
+
+| Check / 检查 | Output / 记录 |
+| --- | --- |
+| [Interval bounds / 区间上界](notebook/checks/certify_two_factors.py) | [13 cases / 13 组条件](notebook/results/two-factors-checks.txt) |
+| [Local algebra / 局部代数](notebook/two-factors.smt2) | [10 × unsat](notebook/results/two-factors-algebra.txt) |
+
+For a finer check, set the working precision to 256 bits and call the same bounds on a different grid. This produces new upper bounds, so compare them with 0.05.\
+加密复核可在项目目录下用以下命令。请核对最后一列每个数均小于 5,000,000，计量单位为 $10^{-8}$。
+
+~~~sh
+python3 -B notebook/checks/certify_two_factors.py --fine
+~~~
+
 ## Dense dependence / 稠密相关
 
 [Notes 305–309](notebook/305-309/) use python-flint 0.9.0 and Z3. These checks cover local algebra and a finite grid of scalar functions.\
@@ -193,5 +214,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 71 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 71 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 73 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 73 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
