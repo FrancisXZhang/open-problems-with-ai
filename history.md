@@ -4,6 +4,11 @@
 
 ## 2026-12-13
 
+**001 · [An average over pairs / 对检验对取平均](statistics/gaussian-simes/notebook/340-354/)**
+
+One exponential average suffices for a fixed range of levels in sufficiently large systems. A second bound allows some fixed correlations.\
+第 349 篇给出固定水平区间上的充分条件。第 354 篇在平均平方很小时还容许少数不随维数变小的相关。常数和起始维数未知，待独立复核。
+
 **001 · [Weak and mixed correlations / 弱相关与混合相关](statistics/gaussian-simes/notebook/331-339/)**
 
 Two averages over the correlation matrix give a strict bound for sufficiently large systems. Another result allows unrestricted cross-correlations between two sets of tests subject to positive semidefiniteness.\

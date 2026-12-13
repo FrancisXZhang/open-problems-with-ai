@@ -1,0 +1,4 @@
+340: checked 378369 ordered grid cells, 45 zero coefficients
+347: checked 106245 ordered external cells and 249 symmetric pair contrasts
+342, 345: checked 33866 labelled simple graphs
+346: checked 15625 nonnegative weighted arrays

@@ -1,0 +1,3 @@
+351: 26476 sorted grids with cap, 13204273 ordered grids, 1026396 ordered pair checks on sorted grids, 2277315 strict by multiplicity
+350: 77820 sign-vector Gram multisets with repetitions
+353: 33866 labelled simple graphs, 100490 matching bounds

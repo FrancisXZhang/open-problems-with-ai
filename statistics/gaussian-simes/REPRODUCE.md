@@ -21,6 +21,22 @@ python3 -B replay.py
 The first three rows run by default. With Z3 installed, use `--z3` for the first four. The full run includes the alternative grid.\
 基础复算检查前三项。安装 Z3 后可用 `--z3` 检查前四项。完整复算包含第五项。
 
+## An average over pairs / 对检验对取平均
+
+[Notes 340–354](notebook/340-354/) use Python 3.10 or later and Z3. The checks cover finite grids, pair contributions, Gram matrices, graphs and 38 algebraic implications.\
+在项目目录运行。程序枚举小规模有序网格、单对贡献、Gram 阵及图，并核对 38 条代数关系。概率估计和渐近论证仍需独立复核。
+
+~~~sh
+python3 -B replay.py --flat
+~~~
+
+| Check / 检查 | Output / 记录 |
+| --- | --- |
+| [Integer checks / 整数检查](notebook/checks/check_flat_density.py) | [Counts / 计数](notebook/results/flat-density-checks.txt) |
+| [Local algebra / 局部代数](notebook/flat-density.smt2) | [22 × unsat](notebook/results/flat-density-algebra.txt) |
+| [Capped ranks and Gram matrices / 排名上限与 Gram 阵](notebook/checks/check_capped_boundary.py) | [Counts / 计数](notebook/results/capped-boundary-checks.txt) |
+| [Additional algebra / 补充代数](notebook/capped-boundary.smt2) | [16 × unsat](notebook/results/capped-boundary-algebra.txt) |
+
 ## Weak and mixed correlations / 弱相关与混合相关
 
 [Notes 331–339](notebook/331-339/) use python-flint 0.9.0 and Z3. These checks cover the scalar estimates, finite examples and 31 algebraic implications.\
@@ -270,5 +286,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 81 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 81 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 85 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 85 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

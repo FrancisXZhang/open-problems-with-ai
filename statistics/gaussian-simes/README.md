@@ -25,6 +25,8 @@ $$
 
 [5% example / 一页算例](../../preprints/001-gaussian-simes/five-percent.pdf) · [Derivation / 推导](notebook/268-276/276-five-percent.md) · One model with 1,001 tests and three directions. 仅限一个有三个不同方向的具体模型。
 
+[An average over pairs / 对检验对取平均](notebook/340-354/) · All $0<\alpha\le a$ for fixed $a<1$ under a dependence condition. 对角置零，常数和起始维数未知。
+
 [Two averages at 5% / 5% 与两个平均值](notebook/331-339/) · Both sums include the diagonal. 允许正负相关和重复项，维数起点未知。
 
 Dense dependence / 稠密相关 $(i\ne j)$ · [Row counts / 逐行计数](notebook/325-330/) · [5% with $|\rho_{ij}|\le0.60$](notebook/313-318/) · [25% with $|\rho_{ij}|\le0.50$](notebook/305-309/) · Each bound has its own row conditions. 各有逐行条件，维数起点未知。
