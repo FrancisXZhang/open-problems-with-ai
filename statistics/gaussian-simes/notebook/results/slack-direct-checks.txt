@@ -1,0 +1,19 @@
+scale 1000000000 r boxes 8550
+order 3 weak only intervals 9 floor 6240185
+order 3 general grid intervals 19 floor 2696082
+order 4 weak only intervals 8 floor 14629416
+order 4 general grid intervals 10 floor 11577227
+order 5 weak only intervals 8 floor 11173577
+order 5 general grid intervals 7 floor 7147658
+order 6 general grid intervals 6 floor 22918210
+order 7 general grid intervals 5 floor 23578379
+order 8 general grid intervals 4 floor 4849627
+order 9 general grid intervals 3 floor 5812173
+order 10 general grid intervals 2 floor 27945747
+order 11 general grid intervals 1 floor 46220499
+order 12 general grid intervals 1 floor 60262976
+order 13 general grid intervals 1 floor 70026576
+order 14 general grid intervals 1 floor 75473970
+order 15 general grid intervals 1 floor 141323566
+order 16 general grid intervals 1 floor 142659469
+order 17 general grid intervals 1 floor 139630527

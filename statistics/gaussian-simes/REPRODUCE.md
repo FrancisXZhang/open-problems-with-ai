@@ -1,6 +1,6 @@
 # Reproduction / 复算
 
-[001 · Paper / 英文稿](../../preprints/001-gaussian-simes/paper.pdf) · [中文证明](notebook/235-nine-tenths.md) · [Programs / 程序](notebook/checks/) · [Logs / 输出](notebook/results/)
+[001 · Paper / 英文稿](../../preprints/001-gaussian-simes/paper.pdf) · [中文证明](notebook/250-fourteen-fifteenths.md) · [Programs / 程序](notebook/checks/) · [Logs / 输出](notebook/results/)
 
 From the repository root, use Python 3 and a C++17 compiler. Set the environment variable `CXX` to the compiler executable if it is not named `c++`. The default run uses Python’s standard library and a temporary directory for the compiled check.\
 从仓库根目录执行。基础复算使用 Python 3 标准库与 C++17 编译器。编译器命令默认为 `c++`，也可以用环境变量 `CXX` 指定。临时文件会自动清理。
@@ -12,10 +12,14 @@ python3 -B replay.py
 
 | Check / 检查 | Reference output / 记录 |
 | --- | --- |
-| [Scalar bounds / 标量比较](notebook/checks/audit_nine_tenths_bounds.py) | [Exact intervals / 整数区间](notebook/results/nine-tenths-bounds-checks.txt) |
-| [Triple exponents / 三元组指数](notebook/checks/audit_nine_tenths_triples.cpp) | [7,906,848 + 1,556 boxes](notebook/results/nine-tenths-triples-checks.txt) |
-| [Direct comparison / 直接枚举](notebook/checks/audit_spoke_direct.py) | [Nine orders / 九种阶数](notebook/results/spoke-direct-checks.txt) |
-| [Real algebra with Z3 / 实代数](notebook/nine-tenths-lemmas.smt2) | [9 × unsat](notebook/results/nine-tenths-lemmas-checks.txt) |
+| [Scalar bounds / 标量比较](notebook/checks/audit_slack_bounds.py) | [Intervals / 区间](notebook/results/slack-bounds-checks.txt) |
+| [Triple exponents / 三元组指数](notebook/checks/audit_slack_triples.cpp) | [10,918,199 + 542 boxes / 盒](notebook/results/slack-triples-checks.txt) |
+| [Logarithm table / 对数表](notebook/checks/audit_slack_logs.py) | [300,000 enclosures / 区间](notebook/results/slack-logs-checks.txt) |
+| [Real algebra with Z3 / 实代数](notebook/slack-lemmas.smt2) | [14 × unsat](notebook/results/slack-lemmas-checks.txt) |
+| [Alternative grid with NumPy / 另一网格](notebook/checks/audit_slack_direct.py) | [Direct minimization / 直接取最小值](notebook/results/slack-direct-checks.txt) |
+
+The first three rows run by default. With Z3 installed, use `--z3` for the first four. The full run includes the alternative grid.\
+基础复算检查前三项。安装 Z3 后可用 `--z3` 检查前四项。完整复算包含第五项。
 
 ## Extended checks / 扩展检查
 
@@ -52,5 +56,5 @@ Use `--separated` for [Note 243](notebook/243-separated.md) and [Note 246](noteb
 | [Sample decomposition / 样本分解](notebook/checks/audit_local_star_sets.py) | [Finite cases / 有限枚举](notebook/results/local-star-sets-checks.txt) |
 | [Group comparisons / 按组比较](notebook/checks/audit_group_shares.py) | [Finite cases and scalar bounds / 枚举与标量界](notebook/results/group-shares-checks.txt) |
 
-[The runner](replay.py) compares 31 outputs, including the [weak-correlation supplement](notebook/results/growing-order-checks.txt) and historical checks. With Z3 on the search path, the option `--z3` adds only the nine current algebraic queries to the default checks. A mismatch produces a diff and a nonzero exit code. The probability arguments still need independent review.\
-完整复算比较 31 份记录，包含[弱相关补充检查](notebook/checks/audit_growing_order.py)与历史检查。已安装 Z3 时，可用 `--z3` 选项仅在基础复算上添加本版九项代数检查。输出不匹配时程序会显示差异并返回非零退出码。概率论证明仍待独立复核。
+[The runner](replay.py) compares 36 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 36 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

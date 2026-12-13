@@ -10,11 +10,17 @@ import tempfile
 
 BOOK = Path(__file__).resolve().parent / 'notebook'
 CORE = [
+    ('audit_slack_bounds.py', 'slack-bounds-checks.txt'),
+    ('audit_slack_triples.cpp', 'slack-triples-checks.txt'),
+    ('audit_slack_logs.py', 'slack-logs-checks.txt'),
+]
+REVISION3 = [
     ('audit_nine_tenths_bounds.py', 'nine-tenths-bounds-checks.txt'),
     ('audit_nine_tenths_triples.cpp', 'nine-tenths-triples-checks.txt'),
     ('audit_spoke_direct.py', 'spoke-direct-checks.txt'),
 ]
 EXTRA = [
+    ('audit_slack_direct.py', 'slack-direct-checks.txt'),
     ('audit_four_fifths_bounds.py', 'four-fifths-bounds-checks.txt'),
     ('audit_four_fifths_triples.py', 'four-fifths-triples-checks.txt'),
     ('audit_four_fifths_sets.py', 'four-fifths-sets-checks.txt'),
@@ -45,6 +51,7 @@ SEPARATED = [
     ('audit_group_shares.py', 'group-shares-checks.txt'),
 ]
 FORMAL = [
+    ('slack-lemmas.smt2', 'slack-lemmas-checks.txt'),
     ('nine-tenths-lemmas.smt2', 'nine-tenths-lemmas-checks.txt'),
     ('outsider-degree.smt2', 'outsider-degree-checks.txt'),
     ('four-fifths-lemmas.smt2', 'four-fifths-lemmas-checks.txt'),
@@ -85,7 +92,7 @@ def main():
     group=parser.add_mutually_exclusive_group()
     group.add_argument('--separated',action='store_true',help='run only the four checks for Notes 240–246')
     group.add_argument('--supplement',action='store_true',help='run only the five checks for Notes 236–238')
-    parser.add_argument('--z3',action='store_true',help='include the nine real-algebra checks for Note 235')
+    parser.add_argument('--z3',action='store_true',help='include the 14 real-algebra checks for Note 250')
     args=parser.parse_args()
     if (args.supplement or args.separated) and (args.z3 or args.all):
         parser.error('Use --supplement or --separated alone, or --all for the full archive.')
@@ -94,7 +101,7 @@ def main():
     if args.z3 or args.all:
         tasks.append(FORMAL[0])
     if args.all:
-        tasks.extend(FORMAL[1:] + SUPPLEMENT + SEPARATED + EXTRA)
+        tasks.extend(FORMAL[1:] + REVISION3 + SUPPLEMENT + SEPARATED + EXTRA)
     with tempfile.TemporaryDirectory(prefix='simes-') as tmp:
         for item in tasks:
             replay(*item, tmp)

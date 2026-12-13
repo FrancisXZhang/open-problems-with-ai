@@ -1,6 +1,6 @@
 # 001 · 双侧高斯 Simes 不等式
 
-[Paper / 英文稿](../../preprints/001-gaussian-simes/paper.pdf) · [中文证明](notebook/235-nine-tenths.md) · [Checks / 复算](REPRODUCE.md) · [Notes / 笔记](notebook/)
+[Paper / 英文稿](../../preprints/001-gaussian-simes/paper.pdf) · [中文证明](notebook/250-fourteen-fifteenths.md) · [Checks / 复算](REPRODUCE.md) · [Notes / 笔记](notebook/)
 
 Let $Z\sim N_m(0,R)$, with $R$ any correlation matrix, possibly singular. Set $p_i=2\Phi(-|Z_i|)$ and sort in increasing order. Does the following hold for every finite $m$ and every $0<\alpha<1$?
 
@@ -13,9 +13,9 @@ $$
 **Open here / 尚未解决**　The drafts require sufficiently small $\alpha$. The cutoff is unknown. Independent review is pending.\
 各份草稿都要求 $\alpha$ 充分小，尚无显式起点。证明待独立复核。
 
-| Supplement / 补充稿 | Range / 维数 | Assumption / 相关条件 |
+| Draft / 稿件 | Range / 维数 | Assumption / 相关条件 |
 | --- | --- | --- |
-| [Shared neighbors / 共同伙伴](notebook/238-eleven-twelfths.md) | $m\le\alpha^{-11/12}$ | Any correlation matrix / 任意相关矩阵 |
+| [Revision 4 / 第四版](notebook/250-fourteen-fifteenths.md) | $m\le\alpha^{-14/15}$ | Any correlation matrix / 任意相关矩阵 |
 | [Local shares / 局部份额](notebook/243-separated.md) | $m\le\alpha^{-21/20}$ | $\sqrt{1-\rho_{ij}^2}\ge\alpha^{1/500}$ for $i\ne j$ |
 
 [Grouped coordinates / 成组情形](notebook/246-group-range.md) · See the conditions on group weights and distances. 另需组重及组内外距离条件。

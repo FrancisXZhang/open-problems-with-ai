@@ -1,0 +1,23 @@
+scale 360000000 delta 1200 step 60000 cutoff 240 z bins 5600 r bins 5700
+occupancy boxes 16322 gap units 200111
+order 3 weak leader 10948808 strong or unrestricted gap 4807639 first minimum 2541
+order 4 weak leader 14109699 strong or unrestricted gap 12656109 first minimum 66
+order 5 weak leader 12433852 strong or unrestricted gap 10935542 first minimum 66
+order 6 weak leader None strong or unrestricted gap 19948192 first minimum 65
+order 7 weak leader None strong or unrestricted gap 27976799 first minimum 65
+order 8 weak leader None strong or unrestricted gap 17886788 first minimum 65
+order 9 weak leader None strong or unrestricted gap 22886333 first minimum 65
+order 10 weak leader None strong or unrestricted gap 26904220 first minimum 65
+order 11 weak leader None strong or unrestricted gap 29940461 first minimum 65
+order 12 weak leader None strong or unrestricted gap 31995106 first minimum 65
+order 13 weak leader None strong or unrestricted gap 33068175 first minimum 65
+order 14 weak leader None strong or unrestricted gap 32678647 first minimum 3
+order 15 weak leader None strong or unrestricted gap 56609066 first minimum 3
+order 16 weak leader None strong or unrestricted gap 54744000 first minimum 0
+order 17 weak leader None strong or unrestricted gap 51698400 first minimum 0
+signed gap units 22236320 at 3
+separate gap units 71978400 at 3
+adjacent large gap units 47632800 at 18
+relaxed gap units 47992800 at 3
+tail gap units 2859222792 2160000000
+all scalar comparisons passed

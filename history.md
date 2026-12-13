@@ -4,6 +4,11 @@
 
 ## 2026-12-13
 
+**001 · [Gaussian Simes · Revision 4 / 第四版](preprints/001-gaussian-simes/paper.pdf)**
+
+[Note 250](statistics/gaussian-simes/notebook/250-fourteen-fifteenths.md) proposes $m\le\alpha^{-14/15}$ for sufficiently small $\alpha$ and arbitrary correlations. It uses a new count of edges between two sets of neighbors and separates cases by the pair deficit.\
+第 248 至 250 篇把任意相关下的维数指数提高到 $14/15$。仍无显式水平起点，证明待独立复核。
+
 **001 · [Local shares / 局部份额](statistics/gaussian-simes/notebook/243-separated.md)**
 
 With a separation condition, the draft reaches $m\le\alpha^{-21/20}$ for sufficiently small $\alpha$. [Note 239](statistics/gaussian-simes/notebook/239-triple-obstruction.md) shows why summing all triples can fail.\
@@ -17,7 +22,7 @@ With a separation condition, the draft reaches $m\le\alpha^{-21/20}$ for suffici
 The supplement proposes $m\le\alpha^{-11/12}$ for sufficiently small $\alpha$. See the [English guide](statistics/gaussian-simes/GUIDE.md) for the two new counting steps.\
 第 236 至 238 篇用共同伙伴之间的弱相关收紧计数。仍无显式水平起点。
 
-**001 · [Gaussian Simes · Revision 3 / 第三版](preprints/001-gaussian-simes/paper.pdf)**
+**001 · [Gaussian Simes · Revision 3 / 第三版](https://github.com/FrancisXZhang/open-problems-with-ai/blob/b200262aadf30bc8897edc139606e1acea2967ba/preprints/001-gaussian-simes/paper.pdf)**
 
 [Note 235](statistics/gaussian-simes/notebook/235-nine-tenths.md) proposes the same deficit bound up to $m\le\alpha^{-9/10}$ for sufficiently small $\alpha$. Independent review is pending.\
 第 235 篇将草稿的维数指数从 $4/5$ 提高到 $9/10$。仍要求显著性水平充分小，尚未解决一般问题。

@@ -1,6 +1,6 @@
 # 001 · The two-sided Gaussian Simes inequality at small levels
 
-[Paper / 英文稿](paper.pdf) · [Source / 源文件](paper.typ) · [中文证明](../../statistics/gaussian-simes/notebook/235-nine-tenths.md) · [Checks / 复算](../../statistics/gaussian-simes/REPRODUCE.md)
+[Paper / 英文稿](paper.pdf) · [Source / 源文件](paper.typ) · [中文证明](../../statistics/gaussian-simes/notebook/250-fourteen-fifteenths.md) · [Checks / 复算](../../statistics/gaussian-simes/REPRODUCE.md)
 
 13 December 2026 · Research draft · Independent review pending\
 2026 年 12 月 13 日 · 研究草稿 · 待独立复核
