@@ -4,6 +4,11 @@
 
 ## 2026-12-14
 
+**001 · [Crossing at different times / 不同时间的越界](statistics/gaussian-simes/notebook/459-465/)**
+
+The draft assigns a time window to each retained test. An additional noise condition controls the union of rare events across many small groups. Note 465 gives an example beyond the criterion of Note 448.\
+第 462 篇把不同时间的主要贡献分给互不相交的检验组。第 463 篇在小组和独立噪声条件下给出渐近上界。第 465 篇有一个无法直接通过第 448 篇判据的例子。待独立复核。
+
 **001 · [Several correlation scales / 多种相关强度](statistics/gaussian-simes/notebook/448-458/)**
 
 The draft allows the correlation threshold to vary across p values. A sampling argument preserves the first crossing with controlled error and yields a strict example when combined with the new bound.\

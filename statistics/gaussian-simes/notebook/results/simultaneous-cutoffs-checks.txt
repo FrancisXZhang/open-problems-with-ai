@@ -1,0 +1,13 @@
+Independent family, m = 1 cutoff times 10^12 in (3906039324305, 3906039324306)
+Independent family, m = 2 cutoff times 10^12 in (4592910741107, 4592910741108)
+Independent family, m = 3 cutoff times 10^12 in (4996275536896, 4996275536897)
+Independent family, m = 8 cutoff times 10^12 in (5974473451954, 5974473451955)
+Independent family, m = 16 cutoff times 10^12 in (6666829937304, 6666829937305)
+Independent family, m = 32 cutoff times 10^12 in (7359581545705, 7359581545706)
+Signed density derivative comparisons: 800
+Boundary and interior phase counts: 9870
+Conditional survival product checks: 7776
+Exact independent survival identities: 1875
+Five percent, union-only bound as probability: [0.051293294387550533 +/- 4.27e-19]
+Ordered within-layer pairs: 157464
+PASS: finite checks only
