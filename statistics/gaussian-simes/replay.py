@@ -80,6 +80,10 @@ QUERIES = [
     ('audit_query_derivatives.py', 'query-derivatives-checks.txt'),
     ('audit_query_geometry.py', 'query-geometry-checks.txt'),
 ]
+UPPER_THREE = [
+    ('check_three_high.py', 'three-high-level-checks.txt'),
+    ('check_last_three.py', 'last-three-checks.txt'),
+]
 THREE_LOW = [
     ('check_three_inner.py', 'three-inner-checks.txt'),
     ('check_three_outer.py', 'three-outer-checks.txt'),
@@ -301,6 +305,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--all',action='store_true',help='include Z3 and historical checks')
     group=parser.add_mutually_exclusive_group()
+    group.add_argument('--upper-three',action='store_true',help='run two checks for Notes 567–572')
     group.add_argument('--three-low',action='store_true',help='run four local checks for Notes 559–566')
     group.add_argument('--pruning',action='store_true',help='run four local checks for Notes 553–558')
     group.add_argument('--angle-window',action='store_true',help='run three local checks for Notes 548–552')
@@ -346,10 +351,12 @@ def main():
     group.add_argument('--supplement',action='store_true',help='run only the five checks for Notes 236–238')
     parser.add_argument('--z3',action='store_true',help='include the 14 real-algebra checks for Note 250')
     args=parser.parse_args()
-    if (args.supplement or args.separated or args.anchor or args.neighborhood or args.two_pass or args.windows or args.example or args.queries or args.singular or args.growth or args.rows or args.dense or args.factors or args.shift or args.close or args.horizon or args.slices or args.flat or args.transfer or args.residual or args.poisson or args.quadratic or args.groups or args.energy or args.retained or args.transition or args.partners or args.clocks or args.neighbours or args.variable or args.cutoffs or args.rare_union or args.late_crossings or args.spectral_limit or args.cluster_transfer or args.pick_gap or args.joint_return or args.finite_extremizer or args.mixed_curvature or args.three_lines or args.angle_window or args.pruning or args.three_low) and (args.z3 or args.all):
-        parser.error('Use --three-low, --pruning, --angle-window, --three-lines, --mixed-curvature, --finite-extremizer, --joint-return, --pick-gap, --cluster-transfer, --spectral-limit, --late-crossings, --rare-union, --cutoffs, --variable, --neighbours, --clocks, --partners, --transition, --retained, --energy, --groups, --quadratic, --poisson, --residual, --transfer, --flat, --slices, --horizon, --close, --shift, --factors, --dense, --rows, --growth, --singular, --queries, --windows, --example, --two-pass, --neighborhood, --anchor, --supplement or --separated alone, or --all for the full archive.')
+    if (args.supplement or args.separated or args.anchor or args.neighborhood or args.two_pass or args.windows or args.example or args.queries or args.singular or args.growth or args.rows or args.dense or args.factors or args.shift or args.close or args.horizon or args.slices or args.flat or args.transfer or args.residual or args.poisson or args.quadratic or args.groups or args.energy or args.retained or args.transition or args.partners or args.clocks or args.neighbours or args.variable or args.cutoffs or args.rare_union or args.late_crossings or args.spectral_limit or args.cluster_transfer or args.pick_gap or args.joint_return or args.finite_extremizer or args.mixed_curvature or args.three_lines or args.angle_window or args.pruning or args.three_low or args.upper_three) and (args.z3 or args.all):
+        parser.error('Use --upper-three, --three-low, --pruning, --angle-window, --three-lines, --mixed-curvature, --finite-extremizer, --joint-return, --pick-gap, --cluster-transfer, --spectral-limit, --late-crossings, --rare-union, --cutoffs, --variable, --neighbours, --clocks, --partners, --transition, --retained, --energy, --groups, --quadratic, --poisson, --residual, --transfer, --flat, --slices, --horizon, --close, --shift, --factors, --dense, --rows, --growth, --singular, --queries, --windows, --example, --two-pass, --neighborhood, --anchor, --supplement or --separated alone, or --all for the full archive.')
     selected = CORE
-    if args.three_low:
+    if args.upper_three:
+        selected = UPPER_THREE
+    elif args.three_low:
         selected = THREE_LOW
     elif args.pruning:
         selected = PRUNING
@@ -439,7 +446,7 @@ def main():
     if args.z3 or args.all:
         tasks.append(FORMAL[0])
     if args.all:
-        tasks.extend(FORMAL[1:] + REVISION3 + SUPPLEMENT + SEPARATED + ANCHOR + NEIGHBORHOOD + TWO_PASS + WINDOWS + QUERIES + SINGULAR + GROWTH + ROWS + DENSE + FACTORS + SHIFT + CLOSE + HORIZON + SLICES + FLAT + TRANSFER + RESIDUAL + POISSON + QUADRATIC + GROUPS + ENERGY + RETAINED + TRANSITION + PARTNERS + CLOCKS + NEIGHBOURS + VARIABLE + CUTOFFS + RARE_UNION + LATE_CROSSINGS + SPECTRAL_LIMIT + CLUSTER_TRANSFER + PICK_GAP + JOINT_RETURN + FINITE_EXTREMIZER + MIXED_CURVATURE + THREE_LINES + ANGLE_WINDOW + PRUNING + THREE_LOW + EXTRA)
+        tasks.extend(FORMAL[1:] + REVISION3 + SUPPLEMENT + SEPARATED + ANCHOR + NEIGHBORHOOD + TWO_PASS + WINDOWS + QUERIES + SINGULAR + GROWTH + ROWS + DENSE + FACTORS + SHIFT + CLOSE + HORIZON + SLICES + FLAT + TRANSFER + RESIDUAL + POISSON + QUADRATIC + GROUPS + ENERGY + RETAINED + TRANSITION + PARTNERS + CLOCKS + NEIGHBOURS + VARIABLE + CUTOFFS + RARE_UNION + LATE_CROSSINGS + SPECTRAL_LIMIT + CLUSTER_TRANSFER + PICK_GAP + JOINT_RETURN + FINITE_EXTREMIZER + MIXED_CURVATURE + THREE_LINES + ANGLE_WINDOW + PRUNING + THREE_LOW + UPPER_THREE + EXTRA)
     with tempfile.TemporaryDirectory(prefix='simes-') as tmp:
         for item in tasks:
             replay(*item, tmp)

@@ -21,6 +21,23 @@ python3 -B replay.py
 The first three rows run by default. With Z3 installed, use `--z3` for the first four. The full run includes the alternative grid.\
 基础复算检查前三项。安装 Z3 后可用 `--z3` 检查前四项。完整复算包含第五项。
 
+## Three tests and the last three ranks / 三项检验与最后三档
+
+Use Python 3.10 or later with python-flint 0.9.0 and assertions enabled. From this directory run\
+第 567 至 572 篇用 Python 3.10 或更高版本和 python-flint 0.9.0，保留断言。在项目目录运行
+
+~~~sh
+python3 -B replay.py --upper-three
+~~~
+
+| Check / 检查 | Result / 记录 |
+| --- | --- |
+| [Three tests / 三项](notebook/checks/check_three_high.py) | [Bin identities and bounds / 事件恒等式与常数](notebook/results/three-high-level-checks.txt) |
+| [Last three ranks / 最后三档](notebook/checks/check_last_three.py) | [Counts and bounds / 计数与常数](notebook/results/last-three-checks.txt) |
+
+The [proof](notebook/567-572/proof.md) uses analytic arguments for arbitrary test counts and references the comparison in [Note 553](notebook/553-558/553-joint-tail.md). The two programs verify its finite comparisons.\
+[三项推导](notebook/567-572/567-three-overlap.md)与[任意项数的三档推导](notebook/567-572/570-last-three.md)仍待独立复核。后者依赖第 553 篇。程序核对有限部分。
+
 ## Three tests up to 5% / 三项与全部不超过 5% 的水平
 
 Use Python 3.10 or later with python-flint 0.9.0 and assertions enabled. From this directory run the [Notes 559–566](notebook/559-566/) checks with\
@@ -699,5 +716,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 143 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 143 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 145 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 145 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

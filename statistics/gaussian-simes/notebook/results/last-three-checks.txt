@@ -1,0 +1,4 @@
+Tail, overlap, covariance and conditional density constants passed.
+Two-pair bounds passed.
+135716 rank count vectors checked for m from 4 to 40.
+All 625 four-test bin assignments passed.

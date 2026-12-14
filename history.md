@@ -4,6 +4,11 @@
 
 ## 2026-12-14
 
+**001 · [Three tests and the last three ranks / 三项检验与最后三档](statistics/gaussian-simes/notebook/567-572/)**
+
+The new draft covers three equally weighted tests when $0.9\le\alpha<1$. For $m\ge4$ it covers the final three crossings together only when $0<1-\alpha\le1/(4096m^4)$. Independent review is pending.\
+三项等权检验的草稿覆盖 $0.9\le\alpha<1$，任意相关。更多项时，在 $0<1-\alpha\le1/(4096m^4)$ 控制最后三档的联合事件。待独立复核。
+
 **001 · [Three tests up to 5% / 三项与全部不超过 5% 的水平](statistics/gaussian-simes/notebook/559-566/)**
 
 A computer-assisted proof draft covers three equally weighted tests at every level $0<\alpha\le0.05$ for arbitrary Gaussian correlations, including singular matrices. The proof and equality cases await independent review.\

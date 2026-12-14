@@ -1,0 +1,6 @@
+All 64 acceptance cells passed.
+Quantile and normal density bounds passed.
+Middle-band lower bounds passed on 90 intervals.
+Both level ranges passed on 45 intervals of squared correlation sum.
+Nearly identical tests, residual and small-band bounds passed.
+The C versus B comparison passed on 4,870 boxes.
