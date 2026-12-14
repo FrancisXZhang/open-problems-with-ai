@@ -2,9 +2,12 @@
 
 [Overview / 概览](overview.pdf) · [Contents / 目录](CONTENTS.md) · [History / 更新](history.md)
 
-I started this personal experiment to see how far AI could get on an open problem. I chose the first question. OpenAI Codex developed the arguments, wrote the code and ran the initial checks.
+I started this project because I wanted to experience firsthand how AI explores the frontiers of knowledge. Sometimes the very counterexample that overturns a promising idea offers a clue about where to look next. Moments like these have made the exploration itself meaningful to me, even while the problem remains open.
 
-我出于好奇发起这项个人实验，想看看 AI 能把开放问题推进多远。首个课题由我选定，推导、代码和初步核验由 OpenAI Codex 完成。
+我发起这个项目，是想亲身感受 AI 探索知识前沿的过程。有时，一个看似很有希望的思路被反例推翻了，而下一步的线索恰好就藏在这个反例里。这样的时刻让我越来越觉得，即使问题还没解开，探索本身就很有意义。
+
+I chose the first question. OpenAI Codex developed the arguments, wrote the code and ran the initial checks.\
+首个课题由我选定，推导、代码和初步核验由 OpenAI Codex 完成。
 
 | No. | Statistics / 统计学 | Draft / 草稿 |
 | --- | --- | --- |
