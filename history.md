@@ -4,6 +4,11 @@
 
 ## 2026-12-14
 
+**001 · [Groups on different scales / 不同尺度的检验组](statistics/gaussian-simes/notebook/383-389/)**
+
+A sufficient condition lets groups of tests end their comparisons at different thresholds. A separate limit formula accounts for overlaps between Gaussian subspaces.\
+第 386 篇允许各组单独检查秩与相关分布。第 389 篇计算两个符号和模型及加入内部独立检验后的极限。待独立复核。
+
 **001 · [Many tests from few Gaussian variables / 少数高斯变量生成大量检验](statistics/gaussian-simes/notebook/377-382/)**
 
 A rank condition covers some singular matrices. For all signed sums of independent standard Gaussians, the draft derives a limiting Simes rejection probability.\

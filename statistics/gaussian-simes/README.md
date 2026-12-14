@@ -25,6 +25,8 @@ $$
 
 [5% example / 一页算例](../../preprints/001-gaussian-simes/five-percent.pdf) · [Derivation / 推导](notebook/268-276/276-five-percent.md) · One model with 1,001 tests and three directions. 仅限一个有三个不同方向的具体模型。
 
+[Groups on different scales / 不同尺度的检验组](notebook/383-389/) · A sufficient condition within groups, with arbitrary cross-correlations. 组间只要求联合矩阵半正定。
+
 [Many tests from few Gaussian variables / 少数高斯变量生成大量检验](notebook/377-382/) · A rank condition and a limit for signed sums. 5% 水平下，符号和模型的误报率极限约为 0.7188%。
 
 [A correlation bound independent of dimension / 与维数无关的相关上限](notebook/370-376/) · All finite $m$ with a fixed noise floor and sufficiently weak correlations. 固定水平区间，相关上限未数值化。

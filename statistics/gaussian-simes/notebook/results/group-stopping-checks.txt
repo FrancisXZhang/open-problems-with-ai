@@ -1,0 +1,10 @@
+73728 stopping paths with four prefixes, 18334 requiring a correction
+18423 exact product comparisons
+Five rational parameter sets passed
+20 quadratic covariance checks
+79 binomial exponential moments below 3
+alpha=1/2: two scales in (1137607627106152, 1137607627106153) / 10^16 with final group in (2354976869010349, 2354976869010350) / 10^16
+alpha=1/10: two scales in (147512757550921, 147512757550922) / 10^16 with final group in (426352334049542, 426352334049543) / 10^16
+alpha=1/20: two scales in (66866411257448, 66866411257449) / 10^16 with final group in (209247479974855, 209247479974856) / 10^16
+alpha=1/100: two scales in (11356941653328, 11356941653329) / 10^16 with final group in (40661638241190, 40661638241191) / 10^16
+No finite-dimensional rejection probability or asymptotic assertion is certified here.

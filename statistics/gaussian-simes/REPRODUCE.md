@@ -21,6 +21,20 @@ python3 -B replay.py
 The first three rows run by default. With Z3 installed, use `--z3` for the first four. The full run includes the alternative grid.\
 基础复算检查前三项。安装 Z3 后可用 `--z3` 检查前四项。完整复算包含第五项。
 
+## Groups on different scales / 不同尺度的检验组
+
+[Notes 383–389](notebook/383-389/) use Python 3.10 or later, python-flint 0.9.0 and Z3 for local checks. From the project directory, run the command below to check 73,728 paths, 18,423 product identities, finite moments, interval enclosures and 24 algebraic implications.\
+在项目目录运行。复算覆盖有限路径、有理数乘积、有限维矩、极限公式右侧的数值及局部实代数。高斯条件概率和极限的推导仍需独立审查。
+
+~~~sh
+python3 -B replay.py --groups
+~~~
+
+| Check / 检查 | Output / 记录 |
+| --- | --- |
+| [Enumeration and intervals / 枚举与区间](notebook/checks/check_group_stopping.py) | [Results / 输出](notebook/results/group-stopping-checks.txt) |
+| [Local algebra / 局部代数](notebook/group-stopping.smt2) | [24 × unsat](notebook/results/group-stopping-algebra.txt) |
+
 ## Many tests from few Gaussian variables / 少数高斯变量生成大量检验
 
 [Notes 377–382](notebook/377-382/) use Python 3.10 or later, python-flint 0.9.0 and Z3 for local checks. Run in the project directory. The code checks 65,534 relative sign vectors, second moments at five dimensions, and 24 algebraic implications.\
@@ -349,5 +363,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 93 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 93 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 95 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 95 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
