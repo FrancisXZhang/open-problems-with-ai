@@ -7,6 +7,7 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [448–458](448-458/) | Several correlation scales / 多种相关强度 |
 | [439–447](439-447/) | Overlapping neighbourhoods / 重叠的相关邻域 |
 | [428–438](428-438/) | Unequal weights / 权重相差很大的检验 |
 | [417–427](417-427/) | Nearly identical tests / 高度相似的检验 |

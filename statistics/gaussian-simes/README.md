@@ -25,6 +25,8 @@ $$
 
 [5% example / 一页算例](../../preprints/001-gaussian-simes/five-percent.pdf) · [Derivation / 推导](notebook/268-276/276-five-percent.md) · One model with 1,001 tests and three directions. 仅限一个有三个不同方向的具体模型。
 
+[Several correlation scales / 多种相关强度](notebook/448-458/) · A bound with variable cutoffs and a sampling argument. 第 458 篇在一个具体模型中允许大组数任意变化。
+
 [Overlapping neighbourhoods / 重叠的相关邻域](notebook/439-447/) · Each test has its own cutoff. 第 440 篇有一个三项算例，第 447 篇用顶点间的差构造一族有严格余量的模型。
 
 [Unequal weights / 权重相差很大的检验](notebook/428-438/) · A bound independent of the smallest weight. 第 438 篇给出一个无重复项的多尺度严格例子。

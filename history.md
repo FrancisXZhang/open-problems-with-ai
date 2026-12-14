@@ -4,6 +4,11 @@
 
 ## 2026-12-14
 
+**001 · [Several correlation scales / 多种相关强度](statistics/gaussian-simes/notebook/448-458/)**
+
+The draft allows the correlation threshold to vary across p values. A sampling argument preserves the first crossing with controlled error and yields a strict example when combined with the new bound.\
+第 448 篇允许相关门槛随 p 值变化。第 457 篇控制抽样错过首次越界的概率。两种方法在一个多层模型中给出严格余量。待独立复核。
+
 **001 · [Overlapping neighbourhoods / 重叠的相关邻域](statistics/gaussian-simes/notebook/439-447/)**
 
 A conditional median sets the time for each test. The bound restricts intermediate correlations and allows large, overlapping neighbourhoods. An extra condition yields a strict gap.\

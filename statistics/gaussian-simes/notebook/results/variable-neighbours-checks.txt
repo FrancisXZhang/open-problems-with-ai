@@ -1,0 +1,7 @@
+Rational exponent schedules: 961
+Simultaneous scores, configurations and positive deletions: 102400 57861
+Staggered first-crossing payments on a discrete grid: 21870
+Moving Gaussian scales, two interval identities per sample: 1404
+Ordered pairs in finite versions of the three-scale construction: 665500
+Retention masks at a fixed crossing, exact cases: 3584
+PASS: finite comparisons only
