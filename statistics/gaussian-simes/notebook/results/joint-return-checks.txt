@@ -1,0 +1,3 @@
+522/523: 46656 tables, 26125 positive scales, 15588 unattained suprema, 5719 permutation selections
+525: 4095 subsets, max inverse-min sum 1583/715 and 205 failures of the product substitute
+524/525: 6069 inversions, 15989 forward bounds, 18183 inverse bounds

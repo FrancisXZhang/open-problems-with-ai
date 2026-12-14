@@ -37,7 +37,7 @@ def invisible():
     assert a/c > a+arb(24)/1000
     assert (C-a)/(2*c) < a-arb(24)/1000
     assert C-arb(1)/1000 > b
-    assert (C+D-arb(2)/1000)/(2*c)-2*h*h+arb(13)/1000 > b
+    assert (C+a-arb(2)/1000)/(2*c)-2*h*h+arb(20)/1000 > b
     assert arb(1)/1000+2*h**4 < arb(2)/1000
     assert arb(22)/1000+2*h*h < arb(24)/1000
     assert h*h+2*h**4 < arb(2)/1000

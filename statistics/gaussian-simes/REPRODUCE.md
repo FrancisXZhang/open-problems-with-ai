@@ -21,6 +21,24 @@ python3 -B replay.py
 The first three rows run by default. With Z3 installed, use `--z3` for the first four. The full run includes the alternative grid.\
 基础复算检查前三项。安装 Z3 后可用 `--z3` 检查前四项。完整复算包含第五项。
 
+## Random representatives under arbitrary correlations / 任意相关下的随机代表
+
+For [Notes 521–528](notebook/521-528/) use Python 3.10 or later with python-flint and Z3. The checks include 46,656 finite tables, all 4,095 nonempty subsets of one grid, rational projection identities, 17 algebraic implications and 33 interval comparisons.\
+第 521 至 528 篇的局部核验包括 46,656 张有限表、一张网格的全部 4,095 个非空子集、有理投影算例、17 条代数推论以及 33 个区间比较。
+
+~~~sh
+python3 -B replay.py --joint-return
+~~~
+
+| Check / 检查 | Result / 记录 |
+| --- | --- |
+| [Finite tables and projections / 有限表与投影](notebook/checks/check_joint_return.py) | [Results / 输出](notebook/results/joint-return-checks.txt) |
+| [Real algebra / 实代数](notebook/joint-return.smt2) | [17 × unsat](notebook/results/joint-return-algebra.txt) |
+| [Coefficient 1 / 系数端点](notebook/checks/check_endpoint_coefficient.py) | [Intervals / 区间](notebook/results/endpoint-coefficient-checks.txt) |
+
+The scripts do not verify the full Gaussian integrations or limits. To check the revised rectangle in Note 520, also run the next command.\
+程序没有验证完整的高斯积分或极限步骤。核验第 520 篇更正后的矩形还需运行下一节的命令。
+
 ## When representatives disagree / 代表的决定不一致时
 
 For [Notes 512–520](notebook/512-520/) use Python 3.10 or later with python-flint and Z3. The finite checks cover 20 interval comparisons, 3,375 scores, 17,131 box comparisons, 32 disagreement identities and 13 algebraic implications.\
@@ -573,5 +591,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 122 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 122 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 125 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 125 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

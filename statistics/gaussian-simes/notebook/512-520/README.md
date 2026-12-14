@@ -4,6 +4,8 @@
 
 **Partial proof draft, pending independent review / 局部证明草稿，待独立复核**
 
+[Update / 更新](../521-528/) · Note 521 removes the conditional independence assumption. The event in Section 3 of [Note 520](520-sharpness.md) was corrected. 第 521 篇去掉条件独立假设。第 520 篇第 3 节的事件已更正。
+
 Suppose the tests form a fixed number of groups, each carrying at least a fixed positive weight. Draw one representative per group with probability proportional to its weight. Give that representative the whole group weight. Let $F$ be the original rejection probability, $\bar F$ its average after this replacement, and $2D$ the probability that two independently drawn tables disagree on the same data.\
 把检验分成固定数目的组，每组权重有固定正下界。各组按权重随机抽一项代表全组。原表误报率记为 $F$，替换后误报率的平均值为 $\bar F$。同一份数据上独立抽两次代表，两个决定不同的概率记为 $2D$。
 

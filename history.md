@@ -4,6 +4,11 @@
 
 ## 2026-12-14
 
+**001 · [Random representatives under arbitrary correlations / 任意相关下的随机代表](statistics/gaussian-simes/notebook/521-528/)**
+
+Note 521 removes the conditional independence assumption for tight groups on interior level intervals. Note 527 gives examples at 5% and 50% where coefficient 1 fails. The lower-bound event in Note 520 was corrected because its old rectangle could already trigger rejection. Independent review is pending.\
+第 521 篇在内部水平闭区间上去掉了组间条件独立的假设，仍要求组内充分集中。第 527 篇说明系数恰取 1 在 5% 和 50% 水平都可能失败。第 520 篇原矩形内可能已经拒绝，现已更正下界使用的事件。待独立复核。
+
 **001 · [When representatives disagree / 代表的决定不一致时](statistics/gaussian-simes/notebook/512-520/)**
 
 Notes 513 and 520 compare the original rejection probability with the average for representatives of tight groups, using the probability that two choices disagree on the same data. The sharp comparison needs conditional independence. Note 519 allows arbitrary correlations with an additive error. Independent review is pending.\

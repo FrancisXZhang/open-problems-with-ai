@@ -7,6 +7,7 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [521–528](521-528/) | Random representatives under arbitrary correlations / 任意相关下的随机代表 |
 | [512–520](512-520/) | When representatives disagree / 代表的决定不一致时 |
 | [498–511](498-511/) | Nearly repeated tests and random representatives / 近乎重复的检验与随机代表 |
 | [489–497](489-497/) | Early and late crossings, and a fixed-noise reduction / 两段误报概率的合并与固定噪声归约 |
