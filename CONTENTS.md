@@ -21,6 +21,8 @@ The [drafts](statistics/gaussian-simes/) await independent review. The drafts co
 | [Unequal groups / 不等组重](statistics/gaussian-simes/notebook/277-282/) | $m\le\alpha^{-L}$, fixed / 固定 $L\ge1$ | Row and eigenvalue bounds after merging / 合并后须满足行与谱条件 |
 | [Local weight / 邻域总权重](statistics/gaussian-simes/notebook/262-267/267-two-pass.md) | Any finite $m$ / 任意有限项数 | $\min_i\sum_{j:\sqrt{1-\rho_{ij}^2}\le10^{-4}} 1\ge m\alpha^{19/20}$ |
 
+[Identical tests / 完全重合的检验](statistics/gaussian-simes/notebook/636-649/) · In the selected minimizing model a unit atom must be isolated up to sign. 在选出的最小模型中，带正质量的单位方向在忽略正负号后必须孤立。
+
 [Support of a minimizer / 最小元的支撑](statistics/gaussian-simes/notebook/630-635/) · If a strict counterexample exists, one can choose a limiting model with a positive lower bound on every supported direction’s mean squared correlation. 假如存在严格反例，可选出一个极限模型，使每个支撑方向的平均相关平方都有共同正下界。
 
 [Critical scale / 临界规模](statistics/gaussian-simes/notebook/615-629/) · A Brownian bridge formula, an endpoint restriction on minimizers and a bound on the number of tests needed to witness a specified shortfall. 布朗桥极限、最小值的端点限制及从给定超额推算有限项数。一般猜想尚未解决。

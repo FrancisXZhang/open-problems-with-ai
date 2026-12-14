@@ -4,6 +4,11 @@
 
 ## 2026-12-14
 
+**001 · [Identical tests / 完全重合的检验](statistics/gaussian-simes/notebook/636-649/)**
+
+The draft rules out other supported directions arbitrarily close to a positive-mass unit direction in the selected minimizer, up to sign. It also derives a density for the first variation and gives an example where the leading square-root term vanishes. The general inequality remains open in this project. Independent review is pending.\
+在选出的最小模型中，若一个单位方向带正质量，草稿排除了其他支撑方向无限靠近它或其反向的可能。另给出一阶变化的密度分解，以及平方根主项消失的例子。项目仍未解决一般猜想，推导待独立复核。
+
 **001 · [Support of a minimizer / 最小元的支撑](statistics/gaussian-simes/notebook/630-635/)**
 
 A first variation of the bridge barrier gives a conditional restriction. If a strict finite counterexample exists, one can choose a minimizing model in which a common finite-dimensional subspace captures a positive fraction of every supported direction. Orthogonal residuals remain. The proof awaits independent review.\

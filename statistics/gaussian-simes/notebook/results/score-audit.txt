@@ -1,0 +1,5 @@
+Hermite products and fourth moments, exact degrees 0 through 24
+Share intervals, exact witnesses 7343 singletons and pairs 26355
+Insertion comparisons 216000 reverse events 14554 unit-slope intervals 17504
+Scaled density above one jump, floating-point checks 12 relative tolerance 0.002
+One-atom split vs differentiated integral, floating-point checks 24 absolute tolerance 3e-6
