@@ -1,0 +1,12 @@
+One line, alpha=0.05, sigma=2^-8: loss/leading term in [9141, 9142] / 10000
+One line, alpha=0.05, sigma=2^-12: loss/leading term in [9500, 9501] / 10000
+One line, alpha=0.05, sigma=2^-16: loss/leading term in [9636, 9637] / 10000
+One line, alpha=0.05, sigma=2^-24: loss/leading term in [9761, 9762] / 10000
+One line, alpha=0.05, sigma=2^-32: loss/leading term in [9822, 9823] / 10000
+One line, alpha=0.05, sigma=2^-48: loss/leading term in [9882, 9883] / 10000
+One line, alpha=0.05, sigma=2^-64: loss/leading term in [9912, 9913] / 10000
+One line, alpha=0.05, sigma=2^-96: loss/leading term in [9941, 9942] / 10000
+One-line enclosures: 8
+Dilation checks: 540
+Exact singular Gram matrices: 78
+Partial selection comparisons: 2541

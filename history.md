@@ -4,6 +4,11 @@
 
 ## 2026-12-14
 
+**001 · [Nearly repeated tests / 近乎重复的检验](statistics/gaussian-simes/notebook/498-511/)**
+
+Notes 507 and 510 compare groups of nearly repeated tests with one representative per group. The number of groups is fixed and each has weight bounded below. The draft covers all levels for two groups. Independent review is pending.\
+第 507、510 篇比较组内近乎重复的检验与每组只选一项的代表系统。要求组数固定、每组总权重有正下界。两组的结果覆盖全部水平。证明待独立复核。
+
 **001 · [Early and late crossings / 两段误报概率的合并](statistics/gaussian-simes/notebook/489-497/)**
 
 Notes 494–495 give sufficient conditions based on a Gram matrix fit or two correlation averages. Note 497 preserves the worst-case error probability at each fixed level by taking limits of replicated tests with independent noise. Independent review is pending.\

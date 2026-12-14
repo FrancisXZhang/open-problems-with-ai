@@ -21,6 +21,23 @@ python3 -B replay.py
 The first three rows run by default. With Z3 installed, use `--z3` for the first four. The full run includes the alternative grid.\
 基础复算检查前三项。安装 Z3 后可用 `--z3` 检查前四项。完整复算包含第五项。
 
+## Nearly repeated tests / 近乎重复的检验
+
+For [Notes 498–511](notebook/498-511/), use Python 3.10 or later with python-flint and Z3. The checks concern specific steps in Notes 498–508. They cover eight one-dimensional loss intervals, 540 dilations, 78 singular Gram matrices and 2,541 finite selection comparisons.\
+第 498 至 511 篇中，程序检查第 498 至 508 篇的部分步骤，包括 8 组一维损失区间、540 组缩放、78 个奇异格拉姆矩阵和 2,541 组有限选择比较。
+
+~~~sh
+python3 -B replay.py --cluster-transfer
+~~~
+
+| Check / 检查 | Result / 记录 |
+| --- | --- |
+| [Interval and rational arithmetic / 区间与有理数](notebook/checks/check_cluster_transfer.py) | [Results / 输出](notebook/results/cluster-transfer-checks.txt) |
+| [Real algebra / 实代数](notebook/cluster-transfer.smt2) | [14 × unsat](notebook/results/cluster-transfer-algebra.txt) |
+
+The probability estimates, passage to the limits and random representative argument require separate review.\
+概率估计、极限过程与随机代表论证仍需单独复核。
+
 ## Early and late crossings / 两段误报概率的合并
 
 For [Notes 489–497](notebook/489-497/), use Python 3.10 or later with python-flint and Z3. The script checks 1,080 Gaussian section comparisons, 72 Gram matrices, 432 noise margins, 19,900 exact probability calculations, 65,536 paired score comparisons and 192 radial tail comparisons.\
@@ -539,5 +556,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 118 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 118 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 120 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 120 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

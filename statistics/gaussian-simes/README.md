@@ -25,6 +25,8 @@ $$
 
 [5% example / 一页算例](../../preprints/001-gaussian-simes/five-percent.pdf) · [Derivation / 推导](notebook/268-276/276-five-percent.md) · One model with 1,001 tests and three directions. 仅限一个有三个不同方向的具体模型。
 
+[Nearly repeated tests / 近乎重复的检验](notebook/498-511/) · All levels for two sufficiently tight groups, each with weight bounded below. 两组各占固定正比例、组内足够集中时，组间相关可任意。距离上限未知。
+
 [Early and late crossings / 两段误报概率的合并](notebook/489-497/) · Two strict bounds and an equivalent question at each fixed level. 第 495 篇给出关于两个平均数的充分条件。第 497 篇的归约保持原显著性水平。
 
 [Mean squared correlation / 平均平方相关](notebook/478-488/) · A bound uniform in the testing level as the mean squared correlation tends to zero. 第 478 篇给出渐近界，第 488 篇在一个模型中给出 5% 水平下的严格余量。
