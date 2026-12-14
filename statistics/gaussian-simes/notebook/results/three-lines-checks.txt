@@ -1,0 +1,14 @@
+alpha=1/2, weights proportional to (1, 1, 1): 425125527 < 10^9 F < 425125528
+alpha=1/2, weights proportional to (1, 2, 7): 459031156 < 10^9 F < 459031157
+alpha=1/2, weights proportional to (1, 19, 80): 477889229 < 10^9 F < 477889230
+alpha=1/20, weights proportional to (1, 1, 1): 46564120 < 10^9 F < 46564121
+alpha=1/20, weights proportional to (1, 2, 7): 47504843 < 10^9 F < 47504844
+alpha=1/20, weights proportional to (1, 19, 80): 48388649 < 10^9 F < 48388650
+alpha=1/200, weights proportional to (1, 1, 1): 4849050 < 10^9 F < 4849051
+alpha=1/200, weights proportional to (1, 2, 7): 4887846 < 10^9 F < 4887847
+alpha=1/200, weights proportional to (1, 19, 80): 4926517 < 10^9 F < 4926518
+alpha=991/1000, weights proportional to (991, 1, 8): 990925307 < 10^9 F < 990925308
+relaxed: 49657405 < 10^9 value < 49657406
+bad-weight: 133281 < 10^9 value < 133282
+sum: 49790687 < 10^9 value < 49790688
+Both the radial midpoint bound and the conditional integral give F < 0.0499.

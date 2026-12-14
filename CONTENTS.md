@@ -23,6 +23,8 @@ The [drafts](statistics/gaussian-simes/) await independent review. The first row
 
 [5% example / 一页算例](preprints/001-gaussian-simes/five-percent.pdf) · [Derivation / 推导](statistics/gaussian-simes/notebook/268-276/276-five-percent.md) · One model with 1,001 tests and three directions. 仅限一个有三个不同方向的具体模型。
 
+[Three equiangular lines / 三条等角直线](statistics/gaussian-simes/notebook/545-547/) · All weights and levels for this geometry, plus an explicit neighbourhood at 5%. 该几何结构下的任意权重和全部水平，另有 5% 下的显式邻域。
+
 [Joint changes of mass and direction / 同时改变质量与方向](statistics/gaussian-simes/notebook/536-544/) · A necessary second-order condition for a counterexample and two interval checks. 严格反例须满足的二阶条件及两个区间算例。
 
 [A finite worst case at fixed rank / 固定秩下最坏情形可由有限项达到](statistics/gaussian-simes/notebook/529-535/) · A finite real-weight maximizer and a test for adding any direction. 有限实权重极值表及新增任意方向的必要条件。

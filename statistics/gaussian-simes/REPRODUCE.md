@@ -21,6 +21,23 @@ python3 -B replay.py
 The first three rows run by default. With Z3 installed, use `--z3` for the first four. The full run includes the alternative grid.\
 基础复算检查前三项。安装 Z3 后可用 `--z3` 检查前四项。完整复算包含第五项。
 
+## Three equiangular lines / 三条等角直线
+
+Run the [Notes 545–547](notebook/545-547/) checks in the project directory with Python 3.10 or later, python-flint and Z3.\
+第 545 至 547 篇的局部核验需要 Python 3.10 或更新版本、python-flint 和 Z3。在项目目录运行
+
+~~~sh
+python3 -B replay.py --three-lines
+~~~
+
+| Check / 检查 | Result / 记录 |
+| --- | --- |
+| [Conditional and radial integrals / 条件积分与径向积分](notebook/checks/check_three_lines.py) | [Intervals / 区间](notebook/results/three-lines-checks.txt) |
+| [Local algebra / 局部代数](notebook/three-lines.smt2) | [13 × unsat](notebook/results/three-lines-algebra.txt) |
+
+The ten examples and the 5% perturbation bound supplement the analytic argument. The programs do not verify the global maximum argument or the limit at either endpoint.\
+十组算例和 5% 扰动界的核验是对解析证明的补充。程序没有验证最大值论证或两个端点的极限。
+
 ## Joint changes of mass and direction / 同时改变质量与方向
 
 Run the [Notes 536–544](notebook/536-544/) checks in the project directory with Python 3.10 or later, python-flint and Z3.\
@@ -626,5 +643,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 130 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 130 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 132 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 132 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

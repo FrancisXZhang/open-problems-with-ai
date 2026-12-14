@@ -4,6 +4,11 @@
 
 ## 2026-12-14
 
+**001 · [Three equiangular lines / 三条等角直线](statistics/gaussian-simes/notebook/545-547/)**
+
+A proof draft gives an explicit deficit for three equiangular lines with arbitrary weights at every level. A separate bound covers three equal groups near those lines at 5% in arbitrary dimension. Independent review is pending.\
+草稿给出三条等角直线在任意权重、任意水平下的显式余量。另一个结果在 5% 水平覆盖任意维度中靠近这些方向的三个等重组。待独立复核。
+
 **001 · [Joint changes of mass and direction / 同时改变质量与方向](statistics/gaussian-simes/notebook/536-544/)**
 
 The draft reduces strict violations to regular configurations with a negative definite Hessian in selected coordinates. In a planar example the two separate blocks are negative definite while a mixed variation has positive curvature. Independent review is pending.\
