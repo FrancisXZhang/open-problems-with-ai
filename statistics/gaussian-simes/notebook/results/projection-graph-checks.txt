@@ -1,0 +1,4 @@
+At m=19 the two endpoint ratios exceed 1.062 and 1.029.
+At m=17 all integer ranks from 3 to 8 pass.
+Both endpoints of degree three: m=6 through 15 passed, L=3 excluded from m=16 on.
+Degrees >=4: 127 rank checks, 46 possible ranks, 55 pairs.

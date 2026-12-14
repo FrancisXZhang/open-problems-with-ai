@@ -23,6 +23,8 @@ $$
 | [Unequal groups / 不等组重](notebook/277-282/) | $m\le\alpha^{-L}$, fixed / 固定 $L\ge1$ | Row and eigenvalue bounds after merging / 合并后须满足行与谱条件 |
 | [Local weight / 邻域总权重](notebook/262-267/267-two-pass.md) | Any finite $m$ / 任意有限项数 | $\min_i\sum_{j:\sqrt{1-\rho_{ij}^2}\le10^{-4}} 1\ge m\alpha^{19/20}$ |
 
+[Central projection / 中心投影](notebook/583-591/) · Strict gain for triangle-free graphs, with a conditional reduction near level one. 无三角形图上的严格投影增益，及接近 1 时的条件性降维。
+
 [Last three ranks / 最后三档](notebook/567-572/) · $m\ge4$, $1-\alpha\le1/(4096m^4)$. This separate result covers the final three ranks. 这条单独的结论控制最后三档。
 
 [Two factors at 5% / 双因素与明确门槛](notebook/310-312/) · 13 explicit conditions. 13 组条件均有明确门槛。

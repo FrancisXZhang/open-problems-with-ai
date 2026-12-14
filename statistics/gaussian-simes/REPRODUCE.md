@@ -21,6 +21,27 @@ python3 -B replay.py
 The first three rows run by default. With Z3 installed, use `--z3` for the first four. The full run includes the alternative grid.\
 基础复算检查前三项。安装 Z3 后可用 `--z3` 检查前四项。完整复算包含第五项。
 
+## Projection and correlation graphs / 中心投影与相关图
+
+Use Python 3.10 or later and python-flint 0.9.0. Run from this directory with assertions enabled.\
+在本目录用 Python 3.10 或更高版本及 python-flint 0.9.0 运行，保留断言。
+
+~~~sh
+python3 -B replay.py --projection-graph
+~~~
+
+| Arithmetic / 算术 | Output / 记录 |
+| --- | --- |
+| [Arb at 120 bits / 120 位 Arb](notebook/checks/check_projection_graph.py) | [Endpoint and rank comparisons / 端点与排名比较](notebook/results/projection-graph-checks.txt) |
+| [Integer intervals / 整数区间](notebook/checks/audit_projection_graph.py) | [103 quantiles / 103 个分位数](notebook/results/projection-graph-audit.txt) |
+
+The second program can also run alone with the standard library. Both check the finite comparisons in the [geometric proof](notebook/583-591/proof.md). The reduction to lower-dimensional Simes inequalities is conditional.\
+第二份程序也可仅用标准库单独运行。两者核对[几何证明](notebook/583-591/590-all-triangle-free.md)的有限比较。[降维推论](notebook/583-591/591-high-alternative.md)仍有低维假设。
+
+~~~sh
+python3 -I -S -B notebook/checks/audit_projection_graph.py
+~~~
+
 ## Four tests near level one / 四项检验在接近 1 的水平
 
 Use Python 3.10 or later, python-flint 0.9.0 and a C++17 compiler with pthread support. Run from this directory with assertions enabled.\
@@ -748,5 +769,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 148 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 148 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 150 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 150 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

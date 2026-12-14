@@ -4,6 +4,11 @@
 
 ## 2026-12-14
 
+**001 · [Projection and correlation graphs / 中心投影与相关图](statistics/gaussian-simes/notebook/583-591/)**
+
+The draft proves strict gain in a projection comparison for distinct, equally weighted directions with a nonempty triangle-free graph or a nonempty graph of maximum degree three. Its implication for Simes near level one depends on lower-dimensional inequalities. The general conjecture remains open here.\
+草稿给出严格投影增益，适用于方向互异、等权、图有边且无三角形或最大度不超过三的情形。接近 1 时的 Simes 推论仍需低维不等式。待独立复核，一般猜想仍未解决。
+
 **001 · [Four tests near level one / 四项检验在接近 1 的水平](statistics/gaussian-simes/notebook/577-582/)**
 
 The four-test draft covers all four ranks for $0.9999\le\alpha<1$ under any Gaussian correlation matrix. It uses the three-test result at $3/4$. The reduction to lower-dimensional tests at fixed levels is conditional for larger test counts. Independent review is pending.\

@@ -1,0 +1,2 @@
+Integer interval audit passed for 103 normal quantiles.
+Both endpoint bounds, all degree-three shifts, 46 candidate ranks and 55 rank pairs passed.

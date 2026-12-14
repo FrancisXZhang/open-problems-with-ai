@@ -7,6 +7,7 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [583–591](583-591/) | When standardizing a projection changes the decision / 投影标准化何时改变决定 |
 | [577–582](577-582/) | Four tests near level one and a conditional reduction / 四项检验的高水平区间与条件性降维 |
 | [573–576](573-576/) | Three equally weighted tests at every level / 三项等权检验的全部显著性水平 |
 | [567–572](567-572/) | Three tests and the last three ranks at upper levels / 高水平时的三项与最后三档 |
