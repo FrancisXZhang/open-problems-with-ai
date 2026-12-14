@@ -7,6 +7,7 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [653–670](653-670/) | Joint second variation and an inequality for changes of weights / 联合二阶变化和重配权重的必要条件 |
 | [650–652](650-652/) | Exact insertion formula and second derivative at an atom / 新增一项的精确公式与原子处的二阶导数 |
 | [636–649](636-649/) | Analytic scores, isolated unit atoms and a split density / 解析分数、单位原子的隔离和密度分解 |
 | [630–635](630-635/) | Sampling error, first variation and a support condition / 抽样误差、一阶变化和支撑条件 |

@@ -4,6 +4,11 @@
 
 ## 2026-12-14
 
+**001 · [Second variation / 二阶变化](statistics/gaussian-simes/notebook/653-670/)**
+
+The draft derives a one-sided second derivative for every Gaussian trial direction and a weighted inequality for redistributing mass at a selected minimum. A single group illustrates why taking the correlation limit before differentiation can change the result. The general conjecture remains unresolved here. Independent review is pending.\
+草稿给出任意高斯试探方向的单侧二阶导数，及最小模型重配权重时的加权不等式。单组例子说明先取相关系数极限再求导可能改变结果。一般猜想仍未解决，推导待独立复核。
+
 **001 · [Adding one test / 增加一个检验](statistics/gaussian-simes/notebook/650-652/)**
 
 An exact formula identifies a positive contribution from small random masses. For an existing atom, two calculations of the second derivative agree. This local argument awaits independent review.\

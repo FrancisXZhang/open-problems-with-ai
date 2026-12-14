@@ -1,0 +1,3 @@
+Exact jump-interval comparisons 60750 included 5695 earlier contacts excluded 1041
+Exact last-prefix decisions 65536 multiple failures 45494 last failure before end 13544
+One-jump quadratic form vs square differences, floating-point checks 24 absolute tolerance 1e-7
