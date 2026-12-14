@@ -1,0 +1,12 @@
+Exponents for the two grids and four choices of the moment parameter passed
+65534 sign vectors checked using relative signs, dimensions 2 through 16
+alpha = 1/2 limiting probability in (1195159457247559, 1195159457247560) / 10^16
+alpha = 1/10 limiting probability in (159378446534014, 159378446534015) / 10^16
+alpha = 1/20 limiting probability in (71876312123218, 71876312123219) / 10^16
+alpha = 1/100 limiting probability in (12032597294113, 12032597294114) / 10^16
+d = 64 E[H^2] in (30704327135, 30704327136) / 10^10 E[(H-W)^2] in (545828310266, 545828310267) / 10^10
+d = 256 E[H^2] in (39958520767, 39958520768) / 10^10 E[(H-W)^2] in (72739171706, 72739171707) / 10^10
+d = 1024 E[H^2] in (49907936305, 49907936306) / 10^10 E[(H-W)^2] in (18584485680, 18584485681) / 10^10
+d = 4096 E[H^2] in (58483859113, 58483859114) / 10^10 E[(H-W)^2] in (5289062680, 5289062681) / 10^10
+d = 16384 E[H^2] in (64683853755, 64683853756) / 10^10 E[(H-W)^2] in (1510035753, 1510035754) / 10^10
+Finite moment checks only. These checks do not certify any limiting result.

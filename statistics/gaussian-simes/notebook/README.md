@@ -7,6 +7,7 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [377–382](377-382/) | Many tests from few Gaussian variables / 少数高斯变量生成大量检验 |
 | [370–376](370-376/) | A correlation bound independent of dimension / 与维数无关的相关上限 |
 | [362–369](362-369/) | A count of correlated pairs / 相关对的数量 |
 | [355–361](355-361/) | A bounded exponential average / 有界指数平均 |

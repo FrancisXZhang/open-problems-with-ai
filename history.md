@@ -2,6 +2,13 @@
 
 [Catalogue / 目录](CONTENTS.md)
 
+## 2026-12-14
+
+**001 · [Many tests from few Gaussian variables / 少数高斯变量生成大量检验](statistics/gaussian-simes/notebook/377-382/)**
+
+A rank condition covers some singular matrices. For all signed sums of independent standard Gaussians, the draft derives a limiting Simes rejection probability.\
+第 380 篇用二次型控制极小的 p 值。第 382 篇推导符号和模型的极限，并核对五个有限维数下的二阶矩。待独立复核。
+
 ## 2026-12-13
 
 **001 · [A correlation bound independent of dimension / 与维数无关的相关上限](statistics/gaussian-simes/notebook/370-376/)**

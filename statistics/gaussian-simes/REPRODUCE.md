@@ -21,6 +21,27 @@ python3 -B replay.py
 The first three rows run by default. With Z3 installed, use `--z3` for the first four. The full run includes the alternative grid.\
 基础复算检查前三项。安装 Z3 后可用 `--z3` 检查前四项。完整复算包含第五项。
 
+## Many tests from few Gaussian variables / 少数高斯变量生成大量检验
+
+[Notes 377–382](notebook/377-382/) use Python 3.10 or later, python-flint 0.9.0 and Z3 for local checks. Run in the project directory. The code checks 65,534 relative sign vectors, second moments at five dimensions, and 24 algebraic implications.\
+在项目目录运行。核对 65,534 个相对符号向量、五个维数下一个固定门槛的二阶矩，以及 24 个局部代数蕴含。程序未计算有限维全程过线概率，也未认证极限证明。
+
+~~~sh
+python3 -B replay.py --quadratic
+~~~
+
+| Check / 检查 | Output / 记录 |
+| --- | --- |
+| [Relative signs and interval integration / 相对符号与区间积分](notebook/checks/check_quadratic_tail.py) | [Enclosures / 区间](notebook/results/quadratic-tail-checks.txt) |
+| [Local algebra / 局部代数](notebook/quadratic-tail.smt2) | [24 × unsat](notebook/results/quadratic-tail-algebra.txt) |
+
+Optional [direct integration](notebook/checks/check_cube_direct.py) uses SciPy and compares the same five dimension choices with the interval midpoints to an absolute tolerance of $10^{-8}$. This floating-point check runs separately.\
+另一路积分使用 SciPy，单独运行。仅以浮点数比较五组二阶矩，不提供严格的误差保证。
+
+~~~sh
+python3 -B notebook/checks/check_cube_direct.py
+~~~
+
 ## A correlation bound independent of dimension / 与维数无关的相关上限
 
 [Notes 370–376](notebook/370-376/) use Python 3.9 or later and Z3 for local checks. These cover 19,525 Poisson count profiles, a finite-rank identity, eight finite-field examples and 24 algebraic implications.\
@@ -328,5 +349,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 91 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 91 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 93 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 93 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
