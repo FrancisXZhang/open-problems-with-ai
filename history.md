@@ -4,6 +4,11 @@
 
 ## 2026-12-14
 
+**001 · [Relative error / 相对误差](statistics/gaussian-simes/notebook/390-397/)**
+
+A gradient integral leads to a relative error bound uniform in the number of tests and the level. A strict bound requires additional assumptions.\
+第 397 篇给出的相对误差只依赖最大非对角绝对相关。第 395–396 篇讨论何时能去掉正误差。待独立复核。
+
 **001 · [Groups on different scales / 不同尺度的检验组](statistics/gaussian-simes/notebook/383-389/)**
 
 A sufficient condition lets groups of tests end their comparisons at different thresholds. A separate limit formula accounts for overlaps between Gaussian subspaces.\

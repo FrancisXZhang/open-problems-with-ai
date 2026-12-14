@@ -21,6 +21,28 @@ python3 -B replay.py
 The first three rows run by default. With Z3 installed, use `--z3` for the first four. The full run includes the alternative grid.\
 基础复算检查前三项。安装 Z3 后可用 `--z3` 检查前四项。完整复算包含第五项。
 
+## Relative error / 相对误差
+
+[Notes 390–397](notebook/390-397/) use Python 3.10 or later, python-flint 0.9.0 and Z3 for the two archived checks. They cover 36 polynomial tests of Gaussian integration by parts, finite comparisons, a singular example and 24 local algebraic implications.\
+在项目目录运行以下命令。检查覆盖部分积分、有限输入和代数步骤。完整的高斯积分与渐近论证仍待独立复核。
+
+~~~sh
+python3 -B replay.py --energy
+~~~
+
+| Check / 检查 | Output / 记录 |
+| --- | --- |
+| [Moments, averaging and pairs / 积分、平均与相关对](notebook/checks/check_count_energy.py) | [Results / 输出](notebook/results/count-energy-checks.txt) |
+| [Local algebra / 局部代数](notebook/count-energy.smt2) | [24 × unsat](notebook/results/count-energy-algebra.txt) |
+
+Two additional scripts run separately. The [power comparison](notebook/checks/check_power_max.py) uses integers and fractions. The [quadrature check](notebook/checks/check_energy_direct.py) uses NumPy and SciPy with a tolerance of $2\times10^{-7}$.\
+以下两项单独运行。第一项检查 512 个最大值和 4,096 组单侧导数，第二项以浮点积分和差分比较 60 组导数。浮点检查不提供严格误差保证。
+
+~~~sh
+python3 -B notebook/checks/check_power_max.py
+python3 -B notebook/checks/check_energy_direct.py
+~~~
+
 ## Groups on different scales / 不同尺度的检验组
 
 [Notes 383–389](notebook/383-389/) use Python 3.10 or later, python-flint 0.9.0 and Z3 for local checks. From the project directory, run the command below to check 73,728 paths, 18,423 product identities, finite moments, interval enclosures and 24 algebraic implications.\
@@ -363,5 +385,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 95 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 95 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 97 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 97 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

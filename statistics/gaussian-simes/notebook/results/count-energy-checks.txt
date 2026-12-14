@@ -1,0 +1,10 @@
+36 one-sided Gaussian integration by parts checks, normalized residual < 1e-28
+22264 exact backward averaging and lower bound checks
+279616 within-block ordered pairs for the two-basis construction
+N=3*2^10: 1000 log(M) log(S)/S in (1062, 1063)
+N=3*2^20: 1000 log(M) log(S)/S in (861, 862)
+N=3*2^50: 1000 log(M) log(S)/S in (782, 783)
+N=3*2^100: 1000 log(M) log(S)/S in (722, 723)
+N=3*2^200: 1000 log(M) log(S)/S in (699, 700)
+N=3*2^500: 1000 log(M) log(S)/S in (682, 683)
+Checks cover finite inputs only. No asymptotic claim certified.
