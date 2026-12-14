@@ -7,6 +7,7 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [592–594](592-594/) | Simultaneous zeros, a rank-three draft and an unverified outline / 同时固定多项、秩三草稿及待核对提纲 |
 | [583–591](583-591/) | When standardizing a projection changes the decision / 投影标准化何时改变决定 |
 | [577–582](577-582/) | Four tests near level one and a conditional reduction / 四项检验的高水平区间与条件性降维 |
 | [573–576](573-576/) | Three equally weighted tests at every level / 三项等权检验的全部显著性水平 |

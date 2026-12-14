@@ -4,6 +4,11 @@
 
 ## 2026-12-14
 
+**001 · [Simultaneous zeros / 同时固定多项为零](statistics/gaussian-simes/notebook/592-594/)**
+
+Two drafts cover simultaneous conditioning and a projection comparison for components of rank at most three. A six-line configuration is recorded as an unverified outline. The general inequality remains open here.\
+两份草稿讨论同时固定多项为零及秩至多三的分量上的投影比较。六条直线的构型只作待核对提纲存档。一般猜想尚未解决。
+
 **001 · [Projection and correlation graphs / 中心投影与相关图](statistics/gaussian-simes/notebook/583-591/)**
 
 The draft proves strict gain in a projection comparison for distinct, equally weighted directions with a nonempty triangle-free graph or a nonempty graph of maximum degree three. Its implication for Simes near level one depends on lower-dimensional inequalities. The general conjecture remains open here.\
