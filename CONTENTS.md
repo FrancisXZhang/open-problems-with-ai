@@ -21,6 +21,8 @@ The [drafts](statistics/gaussian-simes/) await independent review. The drafts co
 | [Unequal groups / 不等组重](statistics/gaussian-simes/notebook/277-282/) | $m\le\alpha^{-L}$, fixed / 固定 $L\ge1$ | Row and eigenvalue bounds after merging / 合并后须满足行与谱条件 |
 | [Local weight / 邻域总权重](statistics/gaussian-simes/notebook/262-267/267-two-pass.md) | Any finite $m$ / 任意有限项数 | $\min_i\sum_{j:\sqrt{1-\rho_{ij}^2}\le10^{-4}} 1\ge m\alpha^{19/20}$ |
 
+[One dependent block / 一个相关分块](statistics/gaussian-simes/notebook/607-614/) · Any fixed finite Gaussian block satisfies the inequality at every level after sufficiently many independent tests are added. 对任意给定的有限高斯分块，加入足够多的独立检验后，全部水平的不等式均成立。草稿待独立复核。
+
 [Sparse matrices / 稀疏矩阵](statistics/gaussian-simes/notebook/603-606/) · An equivalent asymptotic question for positive definite matrices. 一般猜想可归约为一列稀疏正定矩阵上的渐近问题，所需下界仍待证明。
 
 [Projections and limits / 投影与极限](statistics/gaussian-simes/notebook/595-602/) · Six necessary lines when all gains vanish in a component with an edge, and a positive bound at fixed rank. 含边分量的全部增益为零时必需的六条直线，以及固定秩下的正下界。

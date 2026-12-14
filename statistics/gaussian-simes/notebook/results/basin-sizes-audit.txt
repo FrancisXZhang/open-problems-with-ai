@@ -1,0 +1,3 @@
+Direct tables: 108. Directed maps: 427904. Pair cells: 728.
+Additional formula tables: 45. Pair cells: 53334.
+Exact marginals, joint masses, conditional laws and path means matched.

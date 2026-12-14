@@ -82,6 +82,7 @@ QUERIES = [
 ]
 FOREST = [
     ('audit_random_forest.py', 'random-forest-audit.txt'),
+    ('audit_basin_sizes.py', 'basin-sizes-audit.txt'),
 ]
 PROJECTION_GRAPH = [
     ('check_projection_graph.py', 'projection-graph-checks.txt'),

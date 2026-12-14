@@ -4,6 +4,11 @@
 
 ## 2026-12-14
 
+**001 · [One dependent block at every level / 一个相关分块的全水平结论](statistics/gaussian-simes/notebook/607-614/)**
+
+The draft gives a strict all-level bound for a block of at most $\kappa\sqrt m$ tests when a fixed fraction of its pair correlations stay away from zero and absolute value one. The remaining tests must be independent of the block and of each other. The constant depends on the correlation condition. Independent review is pending.\
+若分块中有固定正比例的相关对远离独立和完全重合，且其余项相互独立并独立于此分块，草稿在分块大小至多 $\kappa\sqrt m$ 时给出全部水平的严格不等式。常数依赖相关条件，尚待独立复核。
+
 **001 · [A sparse sequence / 稀疏矩阵族](statistics/gaussian-simes/notebook/603-606/)**
 
 The draft uses random rooted forests to transfer any strict violation to higher levels. At one explicit sequence of levels, a sparse family of positive definite matrices recovers the global infimum of normalized acceptance in the limit. Whether this infimum equals one remains open here.\

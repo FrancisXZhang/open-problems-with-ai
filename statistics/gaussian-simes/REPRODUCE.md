@@ -33,6 +33,9 @@ python3 -B replay.py --forest
 The [recorded output](notebook/results/random-forest-audit.txt) covers 181 weight tables and 4,049,676 grid cells. These finite checks test identities and bounds in [Notes 603–604](notebook/603-606/). The analytic reduction and its limiting argument still require independent review.\
 [复算记录](notebook/results/random-forest-audit.txt)覆盖 181 张权重表和 4,049,676 个网格单元。这些有限检查核对[第 603–604 篇](notebook/603-606/)中的恒等式与界。解析归约及极限论证仍待独立复核。
 
+The same command also runs the [basin-size audit](notebook/checks/audit_basin_sizes.py). It enumerates 427,904 directed maps and compares the resulting counts with the formulas in [Note 609](notebook/607-614/609-basin-sizes.md). Another 45 tables check the formulas alone. The [output](notebook/results/basin-sizes-audit.txt) covers finite identities. The Gaussian inequalities need separate review.\
+同一命令还运行[标签数核验](notebook/checks/audit_basin_sizes.py)。程序直接枚举 427,904 张映射，与[第 609 篇](notebook/607-614/609-basin-sizes.md)的公式核对，另用 45 张表只做公式间的比对。[记录](notebook/results/basin-sizes-audit.txt)只覆盖有限恒等式，高斯不等式仍需另行审查。
+
 ## Projection and correlation graphs / 中心投影与相关图
 
 Use Python 3.10 or later and python-flint 0.9.0. Run from this directory with assertions enabled.\
@@ -781,5 +784,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 151 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 151 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 152 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 152 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
