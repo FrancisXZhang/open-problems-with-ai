@@ -7,6 +7,7 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [615–629](615-629/) | A Brownian bridge at the critical scale and a finite witness bound / 临界规模的布朗桥及有限反例的项数界 |
 | [607–614](607-614/) | One dependent block with independent tests at every level / 一个相关分块加入独立检验后的全水平结论 |
 | [603–606](603-606/) | Random forests and an equivalent problem for sparse matrices / 随机森林及稀疏矩阵上的等价问题 |
 | [595–602](595-602/) | Six lines and limits at fixed rank / 六条直线及固定秩下的极限 |

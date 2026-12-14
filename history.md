@@ -4,6 +4,11 @@
 
 ## 2026-12-14
 
+**001 · [Critical scale / 临界规模](statistics/gaussian-simes/notebook/615-629/)**
+
+For a block of order $\sqrt m$, the draft relates normalized acceptance to a Brownian bridge. If its minimum at fixed scale is below one, the minimizing endpoint parameter must be positive. A specified shortfall gives a finite test count that may be enormous. The grid at that count has not been searched. Independent review is pending.\
+相关分块与 $\sqrt m$ 同阶时，草稿用布朗桥表示归一化接受概率的极限问题。若固定规模的最小值低于 1，最小元的端点参数必须为正。给定超额可以推算一个很大的充分项数。该规模的网格尚未搜索，推导待独立复核。
+
 **001 · [One dependent block at every level / 一个相关分块的全水平结论](statistics/gaussian-simes/notebook/607-614/)**
 
 The draft gives a strict all-level bound for a block of at most $\kappa\sqrt m$ tests when a fixed fraction of its pair correlations stay away from zero and absolute value one. The remaining tests must be independent of the block and of each other. The constant depends on the correlation condition. Independent review is pending.\

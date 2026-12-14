@@ -1,0 +1,4 @@
+Rejecting inputs: 4880. Ordered samples: 339726. Successful sets: 11470.
+Rational direction checks: 495.
+Parameter checks: 760.
+Example A=1, d=1/10: gamma=1/420, n=796594176000000. Bound only, no such table tested.

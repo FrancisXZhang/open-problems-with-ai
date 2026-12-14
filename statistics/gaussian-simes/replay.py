@@ -83,6 +83,8 @@ QUERIES = [
 FOREST = [
     ('audit_random_forest.py', 'random-forest-audit.txt'),
     ('audit_basin_sizes.py', 'basin-sizes-audit.txt'),
+    ('audit_critical_groups.py', 'critical-groups-audit.txt'),
+    ('audit_critical_witness.py', 'critical-witness-audit.txt'),
 ]
 PROJECTION_GRAPH = [
     ('check_projection_graph.py', 'projection-graph-checks.txt'),
@@ -321,7 +323,7 @@ def main():
     parser.add_argument('--all',action='store_true',help='include Z3 and historical checks')
     group=parser.add_mutually_exclusive_group()
     group.add_argument('--forest', action='store_true',
-                       help='check the exact random mapping and rooted forest identities')
+                       help='check random mappings, rooted forests, resampling and rounding')
     group.add_argument('--projection-graph', action='store_true',
                        help='check finite inequalities in the projection argument for correlation graphs')
     group.add_argument('--four-high', action='store_true',
