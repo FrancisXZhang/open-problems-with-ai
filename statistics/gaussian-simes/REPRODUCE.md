@@ -21,6 +21,23 @@ python3 -B replay.py
 The first three rows run by default. With Z3 installed, use `--z3` for the first four. The full run includes the alternative grid.\
 基础复算检查前三项。安装 Z3 后可用 `--z3` 检查前四项。完整复算包含第五项。
 
+## Mean squared correlation / 平均平方相关
+
+For [Notes 478–488](notebook/478-488/), use Python 3.10 or later with python-flint and Z3. The script checks 64 Gram matrices and pairs of Jacobians, 5,000 positive records, 59,049 tables with possible omissions, 128 exponent choices and 38 finite instances of the formulas in Note 488.\
+第 478 至 488 篇的复算包括 64 组矩阵与换元因子、5,000 组正长度记录、59,049 张允许跳过记录的表、128 组指数和 38 个有限规模的公式检查。
+
+~~~sh
+python3 -B replay.py --late-crossings
+~~~
+
+| Check / 检查 | Result / 记录 |
+| --- | --- |
+| [Rational and interval arithmetic / 有理数与区间](notebook/checks/check_late_crossings.py) | [Results / 输出](notebook/results/late-crossings-checks.txt) |
+| [Local algebra / 局部代数](notebook/late-crossings.smt2) | [16 × unsat](notebook/results/late-crossings-algebra.txt) |
+
+The checks cover selected identities and inequalities. Selection at a random crossing, the Gaussian integral comparisons, and uniformity of the limits still need mathematical review.\
+检查覆盖局部恒等式和不等式。随机越界时刻的选取、高斯积分比较和极限的一致性仍需数学复核。
+
 ## Shared Gaussian inputs / 共用高斯变量
 
 For [Notes 466–477](notebook/466-477/), use Python 3.10 or later with python-flint and Z3. The script checks 564 pairs of Gaussian integrals, 960 slope inequalities, 3,400 projections, 19,683 record configurations, 128 exponent choices and 280 covariance derivative identities. It also checks the constants in the 5% example and 625 cases of independent repetitions.\
@@ -505,5 +522,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 114 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 114 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 116 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 116 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

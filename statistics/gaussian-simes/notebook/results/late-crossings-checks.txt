@@ -1,0 +1,5 @@
+Rational Gram matrices and paired Gaussian Jacobians: 64
+Three positive records / cases requiring a decline allowance: 5000 4728
+Height tables including skipped records: 59049
+Exact exponent comparisons along the ladder: 128
+Half-system overlap and second-moment formulas: 38

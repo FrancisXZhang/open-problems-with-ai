@@ -25,6 +25,8 @@ $$
 
 [5% example / 一页算例](../../preprints/001-gaussian-simes/five-percent.pdf) · [Derivation / 推导](notebook/268-276/276-five-percent.md) · One model with 1,001 tests and three directions. 仅限一个有三个不同方向的具体模型。
 
+[Mean squared correlation / 平均平方相关](notebook/478-488/) · A bound uniform in the testing level as the mean squared correlation tends to zero. 第 478 篇给出渐近界，第 488 篇在一个模型中给出 5% 水平下的严格余量。
+
 [Shared Gaussian inputs / 共用高斯变量](notebook/466-477/) · An asymptotic union bound for many low-level Simes tests. 第 477 篇允许统计量跨组重复使用。
 
 [Crossing at different times / 不同时间的越界](notebook/459-465/) · An asymptotic bound for many small groups with independent noise components. 第 462 篇给出任意相关阵的分段归约。

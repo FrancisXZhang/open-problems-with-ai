@@ -80,6 +80,10 @@ QUERIES = [
     ('audit_query_derivatives.py', 'query-derivatives-checks.txt'),
     ('audit_query_geometry.py', 'query-geometry-checks.txt'),
 ]
+LATE_CROSSINGS = [
+    ('check_late_crossings.py', 'late-crossings-checks.txt'),
+    ('late-crossings.smt2', 'late-crossings-algebra.txt'),
+]
 RARE_UNION = [
     ('check_rare_union.py', 'rare-union-checks.txt'),
     ('rare-union.smt2', 'rare-union-algebra.txt'),
@@ -250,6 +254,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--all',action='store_true',help='include Z3 and historical checks')
     group=parser.add_mutually_exclusive_group()
+    group.add_argument('--late-crossings',action='store_true',help='run the two local checks for Notes 478–488')
     group.add_argument('--rare-union',action='store_true',help='run the two local checks for Notes 466–477')
     group.add_argument('--cutoffs',action='store_true',help='run the two local checks for Notes 459–465')
     group.add_argument('--variable',action='store_true',help='run the two local checks for Notes 448–458')
@@ -284,10 +289,12 @@ def main():
     group.add_argument('--supplement',action='store_true',help='run only the five checks for Notes 236–238')
     parser.add_argument('--z3',action='store_true',help='include the 14 real-algebra checks for Note 250')
     args=parser.parse_args()
-    if (args.supplement or args.separated or args.anchor or args.neighborhood or args.two_pass or args.windows or args.example or args.queries or args.singular or args.growth or args.rows or args.dense or args.factors or args.shift or args.close or args.horizon or args.slices or args.flat or args.transfer or args.residual or args.poisson or args.quadratic or args.groups or args.energy or args.retained or args.transition or args.partners or args.clocks or args.neighbours or args.variable or args.cutoffs or args.rare_union) and (args.z3 or args.all):
-        parser.error('Use --rare-union, --cutoffs, --variable, --neighbours, --clocks, --partners, --transition, --retained, --energy, --groups, --quadratic, --poisson, --residual, --transfer, --flat, --slices, --horizon, --close, --shift, --factors, --dense, --rows, --growth, --singular, --queries, --windows, --example, --two-pass, --neighborhood, --anchor, --supplement or --separated alone, or --all for the full archive.')
+    if (args.supplement or args.separated or args.anchor or args.neighborhood or args.two_pass or args.windows or args.example or args.queries or args.singular or args.growth or args.rows or args.dense or args.factors or args.shift or args.close or args.horizon or args.slices or args.flat or args.transfer or args.residual or args.poisson or args.quadratic or args.groups or args.energy or args.retained or args.transition or args.partners or args.clocks or args.neighbours or args.variable or args.cutoffs or args.rare_union or args.late_crossings) and (args.z3 or args.all):
+        parser.error('Use --late-crossings, --rare-union, --cutoffs, --variable, --neighbours, --clocks, --partners, --transition, --retained, --energy, --groups, --quadratic, --poisson, --residual, --transfer, --flat, --slices, --horizon, --close, --shift, --factors, --dense, --rows, --growth, --singular, --queries, --windows, --example, --two-pass, --neighborhood, --anchor, --supplement or --separated alone, or --all for the full archive.')
     selected = CORE
-    if args.rare_union:
+    if args.late_crossings:
+        selected = LATE_CROSSINGS
+    elif args.rare_union:
         selected = RARE_UNION
     elif args.cutoffs:
         selected = CUTOFFS
@@ -355,7 +362,7 @@ def main():
     if args.z3 or args.all:
         tasks.append(FORMAL[0])
     if args.all:
-        tasks.extend(FORMAL[1:] + REVISION3 + SUPPLEMENT + SEPARATED + ANCHOR + NEIGHBORHOOD + TWO_PASS + WINDOWS + QUERIES + SINGULAR + GROWTH + ROWS + DENSE + FACTORS + SHIFT + CLOSE + HORIZON + SLICES + FLAT + TRANSFER + RESIDUAL + POISSON + QUADRATIC + GROUPS + ENERGY + RETAINED + TRANSITION + PARTNERS + CLOCKS + NEIGHBOURS + VARIABLE + CUTOFFS + RARE_UNION + EXTRA)
+        tasks.extend(FORMAL[1:] + REVISION3 + SUPPLEMENT + SEPARATED + ANCHOR + NEIGHBORHOOD + TWO_PASS + WINDOWS + QUERIES + SINGULAR + GROWTH + ROWS + DENSE + FACTORS + SHIFT + CLOSE + HORIZON + SLICES + FLAT + TRANSFER + RESIDUAL + POISSON + QUADRATIC + GROUPS + ENERGY + RETAINED + TRANSITION + PARTNERS + CLOCKS + NEIGHBOURS + VARIABLE + CUTOFFS + RARE_UNION + LATE_CROSSINGS + EXTRA)
     with tempfile.TemporaryDirectory(prefix='simes-') as tmp:
         for item in tasks:
             replay(*item, tmp)

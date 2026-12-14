@@ -7,6 +7,7 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [478–488](478-488/) | Mean squared correlation and a fixed-level bound / 平均平方相关和固定水平的上界 |
 | [466–477](466-477/) | Rare crossings with shared Gaussian inputs / 共用高斯变量的稀有越界 |
 | [459–465](459-465/) | Crossing at different times / 不同时间的越界 |
 | [448–458](448-458/) | Several correlation scales / 多种相关强度 |

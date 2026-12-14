@@ -4,6 +4,11 @@
 
 ## 2026-12-14
 
+**001 · [Mean squared correlation / 平均平方相关](statistics/gaussian-simes/notebook/478-488/)**
+
+Note 478 gives a proposed asymptotic bound at all testing levels if the mean squared correlation tends to zero. Note 488 gives a strict margin for a family in which only half the tests need a specified correlation pattern. Independent review is pending.\
+第 478 篇把渐近上界扩展到平均平方相关趋零的系统，覆盖固定的 5% 水平。第 488 篇给出一类有严格余量的例子。一般有限问题仍未解决，证明待独立复核。
+
 **001 · [Shared Gaussian inputs / 共用高斯变量](statistics/gaussian-simes/notebook/466-477/)**
 
 Note 477 bounds the union of many low-level Simes tests with unrestricted overlap. A conditional estimate gives a strict margin for a family whose layers all span the same Gaussian space.\
