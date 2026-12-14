@@ -1,0 +1,4 @@
+512: 9 strict interval comparisons passed (192 bits)
+520: 11 strict interval comparisons passed (192 bits)
+517: 3375 subset scores and 16875 strict box comparisons passed
+513/517: 32 disagreement identities and 256 data-dependent box comparisons passed

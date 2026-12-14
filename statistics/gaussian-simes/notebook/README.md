@@ -7,6 +7,7 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [512–520](512-520/) | When representatives disagree / 代表的决定不一致时 |
 | [498–511](498-511/) | Nearly repeated tests and random representatives / 近乎重复的检验与随机代表 |
 | [489–497](489-497/) | Early and late crossings, and a fixed-noise reduction / 两段误报概率的合并与固定噪声归约 |
 | [478–488](478-488/) | Mean squared correlation and a fixed-level bound / 平均平方相关和固定水平的上界 |

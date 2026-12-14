@@ -21,6 +21,23 @@ python3 -B replay.py
 The first three rows run by default. With Z3 installed, use `--z3` for the first four. The full run includes the alternative grid.\
 基础复算检查前三项。安装 Z3 后可用 `--z3` 检查前四项。完整复算包含第五项。
 
+## When representatives disagree / 代表的决定不一致时
+
+For [Notes 512–520](notebook/512-520/) use Python 3.10 or later with python-flint and Z3. The finite checks cover 20 interval comparisons, 3,375 scores, 17,131 box comparisons, 32 disagreement identities and 13 algebraic implications.\
+第 512 至 520 篇的有限核验包括 20 个区间比较、3,375 个余量、17,131 个箱形区域比较、32 个分歧概率恒等式算例和 13 条代数推论。
+
+~~~sh
+python3 -B replay.py --pick-gap
+~~~
+
+| Check / 检查 | Result / 记录 |
+| --- | --- |
+| [Intervals and finite tables / 区间与有限表](notebook/checks/check_pick_gap.py) | [Results / 输出](notebook/results/pick-gap-checks.txt) |
+| [Real algebra / 实代数](notebook/pick-gap.smt2) | [13 × unsat](notebook/results/pick-gap-algebra.txt) |
+
+The scripts do not verify the probability estimates, integrations or limits. Note 519 is analytic.\
+程序没有验证概率估计、积分和极限论证。第 519 篇为纯解析推导。
+
 ## Nearly repeated tests / 近乎重复的检验
 
 For [Notes 498–511](notebook/498-511/), use Python 3.10 or later with python-flint and Z3. The checks concern specific steps in Notes 498–508. They cover eight one-dimensional loss intervals, 540 dilations, 78 singular Gram matrices and 2,541 finite selection comparisons.\
@@ -556,5 +573,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 120 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 120 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 122 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 122 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

@@ -4,6 +4,11 @@
 
 ## 2026-12-14
 
+**001 · [When representatives disagree / 代表的决定不一致时](statistics/gaussian-simes/notebook/512-520/)**
+
+Notes 513 and 520 compare the original rejection probability with the average for representatives of tight groups, using the probability that two choices disagree on the same data. The sharp comparison needs conditional independence. Note 519 allows arbitrary correlations with an additive error. Independent review is pending.\
+第 513 和 520 篇以两次选代表时的决定分歧衡量误报率之差，最优极限系数在条件独立假设下得到。第 519 篇允许任意相关，但保留误差项。待独立复核。
+
 **001 · [Nearly repeated tests / 近乎重复的检验](statistics/gaussian-simes/notebook/498-511/)**
 
 Notes 507 and 510 compare groups of nearly repeated tests with one representative per group. The number of groups is fixed and each has weight bounded below. The draft covers all levels for two groups. Independent review is pending.\
