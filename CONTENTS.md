@@ -19,6 +19,8 @@ The [drafts](statistics/gaussian-simes/) await independent review. The first row
 | [Unequal groups / 不等组重](statistics/gaussian-simes/notebook/277-282/) | $m\le\alpha^{-L}$, fixed / 固定 $L\ge1$ | Row and eigenvalue bounds after merging / 合并后须满足行与谱条件 |
 | [Local weight / 邻域总权重](statistics/gaussian-simes/notebook/262-267/267-two-pass.md) | Any finite $m$ / 任意有限项数 | $\min_i\sum_{j:\sqrt{1-\rho_{ij}^2}\le10^{-4}} 1\ge m\alpha^{19/20}$ |
 
+[Three tests up to 5% / 三项与全部不超过 5% 的水平](statistics/gaussian-simes/notebook/559-566/) · $m=3$, $0<\alpha\le0.05$, any correlation matrix. 三项等权，允许任意相关和奇异矩阵。
+
 [Two factors at 5% / 双因素与明确门槛](statistics/gaussian-simes/notebook/310-312/) · 13 explicit conditions. 13 组条件均有明确门槛。
 
 [5% example / 一页算例](preprints/001-gaussian-simes/five-percent.pdf) · [Derivation / 推导](statistics/gaussian-simes/notebook/268-276/276-five-percent.md) · One model with 1,001 tests and three directions. 仅限一个有三个不同方向的具体模型。

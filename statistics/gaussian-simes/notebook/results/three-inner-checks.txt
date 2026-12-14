@@ -1,0 +1,3 @@
+222 level intervals. Unresolved, projection, merger, first table, second table: 0 4391 1758 1080 45
+Ordered triples across level intervals: 8509564140
+All endpoint comparisons for the outside third correlation passed.

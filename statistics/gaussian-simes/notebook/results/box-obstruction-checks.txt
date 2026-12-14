@@ -1,0 +1,11 @@
+weights [1, 1, 1] alpha 1/20 b 1/30 excess 361/64800000
+weights [1, 1, 1, 1] alpha 1/20 b 1/40 excess 57779/491520000000
+weights [1, 1, 1, 1, 1] alpha 1/20 b 1/25 excess 130321/18750000000000
+weights [1, 1, 1, 1, 1, 1] alpha 1/20 b 1/30 excess 2253437107/6046617600000000000
+weights [1, 1, 1, 1, 1, 1, 1] alpha 1/20 b 3/70 excess 11432149083/1054135040000000000000
+weights [1, 1, 1, 1, 1, 1, 1, 1] alpha 1/20 b 3/80 excess 134970999548474763/140737488355328000000000000000
+weights [1, 2, 3] alpha 7/8 b 35/48 excess 8575/21233664
+weights [1, 1, 2, 4] alpha 7/8 b 21/32 excess 3479049/34359738368
+weights [1, 2, 2, 2, 2] alpha 7/8 b 7/9 excess 16807/5804752896
+weights [1, 1, 1, 1, 1, 2] alpha 7/8 b 5/8 excess 40625/4294967296
+27 even-moment coefficients match.

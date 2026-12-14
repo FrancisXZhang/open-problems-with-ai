@@ -1,0 +1,4 @@
+Quantiles, tails, weak correlations and angular merger constants passed.
+All 64 cells and the pair-probability coefficients passed.
+90 conditional-normal integrals enclosed by angular bounds.
+The two outer pair bounds also passed at six of these parameter points.

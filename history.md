@@ -4,6 +4,11 @@
 
 ## 2026-12-14
 
+**001 · [Three tests up to 5% / 三项与全部不超过 5% 的水平](statistics/gaussian-simes/notebook/559-566/)**
+
+A computer-assisted proof draft covers three equally weighted tests at every level $0<\alpha\le0.05$ for arbitrary Gaussian correlations, including singular matrices. The proof and equality cases await independent review.\
+计算机辅助证明草稿覆盖三项等权检验、任意高斯相关和所有 $0<\alpha\le0.05$，包括奇异矩阵。推导与等号情形待独立复核。
+
 **001 · [Initial selections and deletions / 初选与剔除](statistics/gaussian-simes/notebook/553-558/)**
 
 A draft bounds the union of the final two Simes crossings for arbitrary Gaussian correlations and isolates the loss from early retention. It also gives six families at high levels. Independent review is pending.\

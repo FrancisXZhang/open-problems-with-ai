@@ -1,0 +1,3 @@
+Strong correlations in the outer region: 5000 boxes, D>2.15 and W-D<2.10 in normalized units.
+Smaller correlations: 5550 boxes, W-D<2.10 after comparison to rho=3/4.
+Middle region. Unresolved, projection, conditional bound, excluded by determinant: 0 699346 79847 2087

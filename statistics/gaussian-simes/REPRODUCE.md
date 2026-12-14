@@ -21,6 +21,25 @@ python3 -B replay.py
 The first three rows run by default. With Z3 installed, use `--z3` for the first four. The full run includes the alternative grid.\
 基础复算检查前三项。安装 Z3 后可用 `--z3` 检查前四项。完整复算包含第五项。
 
+## Three tests up to 5% / 三项与全部不超过 5% 的水平
+
+Use Python 3.10 or later with python-flint 0.9.0 and assertions enabled. From this directory run the [Notes 559–566](notebook/559-566/) checks with\
+第 559 至 566 篇用 Python 3.10 或更高版本和 python-flint 0.9.0，保留断言。在项目目录运行
+
+~~~sh
+python3 -B replay.py --three-low
+~~~
+
+| Check / 检查 | Result / 记录 |
+| --- | --- |
+| [Angular bounds / 角度积分](notebook/checks/check_three_inner.py) | [Ordered cover / 有序覆盖](notebook/results/three-inner-checks.txt) |
+| [Density and regression / 密度和回归](notebook/checks/check_three_outer.py) | [Interval cover / 区间覆盖](notebook/results/three-outer-checks.txt) |
+| [Coefficients, constants and cross-checks / 系数、常数与抽查](notebook/checks/check_three_audit.py) | [Local results / 局部检查](notebook/results/three-audit-checks.txt) |
+| [Separate non-Gaussian examples / 另附非高斯例子](notebook/checks/check_box_obstruction.py) | [Exact arithmetic / 精确计算](notebook/results/box-obstruction-checks.txt) |
+
+The first three programs accompany the [proof](notebook/559-566/proof.md). The fourth is separate. The complete argument still requires independent review.\
+前三个脚本用于[三项证明](notebook/559-566/561-three-low.md)，第四个另作他用。完整论证仍需独立复核。
+
 ## Initial selections and deletions / 初选与剔除
 
 Run the [Notes 553–558](notebook/553-558/) checks from this directory with Python 3.10 or later, python-flint and Z3.\
@@ -680,5 +699,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 139 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 139 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 143 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 143 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
