@@ -10,20 +10,19 @@ $$
 \Pr\left(\exists\, k\in\{1,\ldots,m\}:\ p_{(k)}\le k\alpha/m\right)\le\alpha .
 $$
 
-**Open here / 尚未解决**　The first row requires sufficiently large $m$. The others require sufficiently small $\alpha$. The cutoffs are unknown. Independent review is pending.\
-首行要求 $m$ 充分大，其余各行要求 $\alpha$ 充分小。起点未知，证明待独立复核。一般问题尚未解决。
+**Open here / 尚未解决**　The three-test draft covers all levels. The row-sum result requires sufficiently large $m$. The remaining rows require sufficiently small $\alpha$. Independent review is pending.\
+三项等权覆盖全部水平。逐行平方和的结果要求 $m$ 充分大，表内其余结果要求 $\alpha$ 充分小。草稿待独立复核，一般问题尚未解决。
 
 | Draft / 稿件 | Range / 适用范围 | Assumption / 相关条件 |
 | --- | --- | --- |
+| [Three tests / 三项等权](notebook/573-576/) | $m=3$, $0<\alpha<1$ | Any correlation matrix / 任意相关矩阵 |
 | [Growing row sums / 逐行平方和](notebook/297-300/) | $\alpha\le 1-m^{-1/1500}$ | $\max_i\sum_{j\ne i}\rho_{ij}^2\le m^{1/1500}$ |
 | [Two passes / 两轮计数](notebook/262-267/) | $m\le\alpha^{-19/20}$ | Any correlation matrix / 任意相关矩阵 |
 | [Local shares / 局部份额](notebook/243-separated.md) | $m\le\alpha^{-21/20}$ | $\sqrt{1-\rho_{ij}^2}\ge\alpha^{1/500}$ for $i\ne j$ |
 | [Unequal groups / 不等组重](notebook/277-282/) | $m\le\alpha^{-L}$, fixed / 固定 $L\ge1$ | Row and eigenvalue bounds after merging / 合并后须满足行与谱条件 |
 | [Local weight / 邻域总权重](notebook/262-267/267-two-pass.md) | Any finite $m$ / 任意有限项数 | $\min_i\sum_{j:\sqrt{1-\rho_{ij}^2}\le10^{-4}} 1\ge m\alpha^{19/20}$ |
 
-[Three tests and the last three ranks / 三项检验与最后三档](notebook/567-572/) · All three tests at $\alpha\ge0.9$. For $m\ge4$, only the last three ranks at $1-\alpha\le1/(4096m^4)$. 三项覆盖高水平，更多项只控制很靠近 1 时的最后三档。
-
-[Three tests up to 5% / 三项与全部不超过 5% 的水平](notebook/559-566/) · $m=3$, $0<\alpha\le0.05$, any correlation matrix. 三项等权，允许任意相关和奇异矩阵。
+[Last three ranks / 最后三档](notebook/567-572/) · $m\ge4$, $1-\alpha\le1/(4096m^4)$. Only the last three ranks are covered. 四项及以上只控制靠近 1 时的最后三档。
 
 [Two factors at 5% / 双因素与明确门槛](notebook/310-312/) · 13 explicit conditions. 13 组条件均有明确门槛。
 

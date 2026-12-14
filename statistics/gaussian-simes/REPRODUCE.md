@@ -21,6 +21,26 @@ python3 -B replay.py
 The first three rows run by default. With Z3 installed, use `--z3` for the first four. The full run includes the alternative grid.\
 基础复算检查前三项。安装 Z3 后可用 `--z3` 检查前四项。完整复算包含第五项。
 
+## Three tests at every level / 三项检验的全部水平
+
+From this directory, use Python 3.10 or later, python-flint 0.9.0 and a C++17 compiler supporting the pthread flag. Keep assertions enabled.\
+在本目录执行。需要 Python 3.10 或更高版本、python-flint 0.9.0 和支持 pthread 编译选项的 C++17 编译器，保留断言。
+
+~~~sh
+python3 -B replay.py --three-all
+~~~
+
+The command compares six outputs, three from [the lower range](notebook/559-566/), the two below from [the middle range](notebook/573-576/) and one from [the upper range](notebook/567-572/). The angular check builds a temporary executable and tables and runs six threads.\
+命令比较六份记录。低水平三份，中段两份，高水平一份。角度检查会生成临时可执行文件和函数表，用六个线程计算。
+
+| Middle range / 中段 | Output / 记录 |
+| --- | --- |
+| [Merging / 近对合并](notebook/checks/check_three_merge.py) | [Rectangles / 矩形](notebook/results/three-merge-checks.txt) |
+| [Tables and checks / 制表与复核](notebook/checks/check_three_angles.py) · [Angular integrals / 角度积分](notebook/checks/audit_three_angles.cpp) | [Angle bands / 角度带](notebook/results/three-angle-checks.txt) |
+
+See the [argument](notebook/573-576/proof.md) and [arithmetic details](notebook/573-576/576-angle-audit.md). The computations rely on the mathematical reductions. Independent review is pending.\
+详见[证明](notebook/573-576/573-three-levels.md)与[算术说明](notebook/573-576/576-angle-audit.md)。计算依赖数学推导，仍需独立复核。
+
 ## Three tests and the last three ranks / 三项检验与最后三档
 
 Use Python 3.10 or later with python-flint 0.9.0 and assertions enabled. From this directory run\
@@ -716,5 +736,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 145 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 145 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 147 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 147 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

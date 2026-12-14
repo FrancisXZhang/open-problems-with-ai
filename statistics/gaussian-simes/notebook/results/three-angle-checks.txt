@@ -1,0 +1,6 @@
+acceptance table, mixed differences and independent anchor verified
+direct gradient comparisons 88
+A [1024,4096] levels 145 base 259840 diagonal 4810880 C 16961617 trials 276132 leaves 209995 residual >= 109260/274877906944
+A [4096,5632] levels 265 base 474880 diagonal 3650360 C 38875175 trials 244435 leaves 160521 residual >= 17907/274877906944
+A [5632,6656] levels 836 base 1498112 diagonal 5591744 C 25928265 trials 317472 leaves 227795 residual >= 11303/274877906944
+complete level partitions and sorted angle coverage verified

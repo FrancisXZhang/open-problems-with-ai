@@ -4,6 +4,11 @@
 
 ## 2026-12-14
 
+**001 · [Three tests at every level / 三项检验的全部水平](statistics/gaussian-simes/notebook/573-576/)**
+
+The new angular calculation covers $0.05\le\alpha\le0.90$. Together the three drafts cover three equally weighted two-sided Gaussian tests for all levels and all correlation matrices. Independent review is pending. The general conjecture remains open here.\
+新的角度积分补上 $0.05\le\alpha\le0.90$。三份草稿合起来覆盖三个等权双侧高斯检验的全部水平和所有相关矩阵。待独立复核，任意项数的一般猜想仍未解决。
+
 **001 · [Three tests and the last three ranks / 三项检验与最后三档](statistics/gaussian-simes/notebook/567-572/)**
 
 The new draft covers three equally weighted tests when $0.9\le\alpha<1$. For $m\ge4$ it covers the final three crossings together only when $0<1-\alpha\le1/(4096m^4)$. Independent review is pending.\
