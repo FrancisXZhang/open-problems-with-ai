@@ -4,6 +4,11 @@
 
 ## 2026-12-14
 
+**001 · [Gaps from 54° to 66° / 间隔在 54° 至 66° 之间](statistics/gaussian-simes/notebook/548-552/)**
+
+A draft extends the three-line result to an interval of angles with no lower bound on positive weights. It also gives a family where the sum of second derivatives changes sign near level one. Independent review is pending.\
+三条直线的结果扩展到一段角度范围，允许正权重任意小。另给出接近水平 1 时二阶导数和变号的一族例子。待独立复核。
+
 **001 · [Three equiangular lines / 三条等角直线](statistics/gaussian-simes/notebook/545-547/)**
 
 A proof draft gives an explicit deficit for three equiangular lines with arbitrary weights at every level. A separate bound covers three equal groups near those lines at 5% in arbitrary dimension. Independent review is pending.\

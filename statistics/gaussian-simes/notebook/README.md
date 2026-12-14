@@ -7,6 +7,7 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [548–552](548-552/) | Three lines with gaps from 54° to 66° / 直线间隔在 54° 至 66° 之间 |
 | [545–547](545-547/) | Three equiangular lines / 三条等角直线 |
 | [536–544](536-544/) | Joint changes of mass and direction / 同时改变质量与方向 |
 | [529–535](529-535/) | A finite worst case at fixed rank / 固定秩下最坏情形可由有限项达到 |

@@ -25,7 +25,7 @@ $$
 
 [5% example / 一页算例](../../preprints/001-gaussian-simes/five-percent.pdf) · [Derivation / 推导](notebook/268-276/276-five-percent.md) · One model with 1,001 tests and three directions. 仅限一个有三个不同方向的具体模型。
 
-[Three equiangular lines / 三条等角直线](notebook/545-547/) · All weights and levels for this geometry, plus an explicit neighbourhood at 5%. 该几何结构下的任意权重和全部水平，另有 5% 下的显式邻域。
+Three planar lines / 三条平面直线 · [54°–66°](notebook/548-552/) · [60° and a 5% extension / 等角和 5% 推广](notebook/545-547/) · All weights and levels in the stated range of gaps. 间隔在指定范围内时覆盖任意权重和水平。
 
 [Joint changes of mass and direction / 同时改变质量与方向](notebook/536-544/) · A necessary second-order condition for a counterexample and two interval checks. 严格反例须满足的二阶条件及两个区间算例。
 

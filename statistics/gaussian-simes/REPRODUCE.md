@@ -21,6 +21,24 @@ python3 -B replay.py
 The first three rows run by default. With Z3 installed, use `--z3` for the first four. The full run includes the alternative grid.\
 基础复算检查前三项。安装 Z3 后可用 `--z3` 检查前四项。完整复算包含第五项。
 
+## Three lines with gaps from 54° to 66° / 直线间隔在 54° 至 66° 之间
+
+Run the [Notes 548–552](notebook/548-552/) checks in the project directory using Python 3.10 or later, python-flint and Z3.\
+第 548 至 552 篇的复算使用 Python 3.10 或更高版本、python-flint 和 Z3。在项目目录运行
+
+~~~sh
+python3 -B replay.py --angle-window
+~~~
+
+| Check / 检查 | Result / 记录 |
+| --- | --- |
+| [Uniform constants / 一致常数](notebook/checks/check_angle_window.py) | [Arb bounds / 区间界](notebook/results/angle-window-checks.txt) |
+| [Integrals and second derivatives / 积分与二阶导数](notebook/checks/check_angle_integrals.py) | [Eight examples / 八组算例](notebook/results/angle-integral-checks.txt) |
+| [Local polynomial identities and inequalities / 局部代数](notebook/angle-window.smt2) | [13 × unsat](notebook/results/angle-window-algebra.txt) |
+
+The constants enter the proof. The central differences are diagnostics. The programs leave the probability arguments, derivatives, limits and maximum principle for independent review.\
+常数界参与证明，中心差分仅用于交叉核验。程序没有形式化验证概率论证、求导、极限和最大值原理。
+
 ## Three equiangular lines / 三条等角直线
 
 Run the [Notes 545–547](notebook/545-547/) checks in the project directory with Python 3.10 or later, python-flint and Z3.\
@@ -643,5 +661,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 132 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 132 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 135 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 135 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
