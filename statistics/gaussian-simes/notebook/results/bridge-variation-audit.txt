@@ -1,0 +1,3 @@
+Envelope comparisons: 263424. Multiple maxima: 32928. Different slopes: 21215.
+Perturbed tables: 317952. Changed decisions: 35320.
+Integer directions: 213. Ordered triples with a common neighbor: 12645.

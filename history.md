@@ -4,6 +4,11 @@
 
 ## 2026-12-14
 
+**001 · [Support of a minimizer / 最小元的支撑](statistics/gaussian-simes/notebook/630-635/)**
+
+A first variation of the bridge barrier gives a conditional restriction. If a strict finite counterexample exists, one can choose a minimizing model in which a common finite-dimensional subspace captures a positive fraction of every supported direction. Orthogonal residuals remain. The proof awaits independent review.\
+通过布朗桥障碍线的一阶变化，草稿得到一条必要条件。若存在有限严格反例，可选一个最小元，使同一有限维子空间对所有支撑方向都保留一定比例的长度。仍须处理正交余项，推导待独立复核。
+
 **001 · [Critical scale / 临界规模](statistics/gaussian-simes/notebook/615-629/)**
 
 For a block of order $\sqrt m$, the draft relates normalized acceptance to a Brownian bridge. If its minimum at fixed scale is below one, the minimizing endpoint parameter must be positive. A specified shortfall gives a finite test count that may be enormous. The grid at that count has not been searched. Independent review is pending.\

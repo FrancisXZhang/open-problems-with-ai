@@ -7,6 +7,7 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [630–635](630-635/) | Sampling error, first variation and a support condition / 抽样误差、一阶变化和支撑条件 |
 | [615–629](615-629/) | A Brownian bridge at the critical scale and a finite witness bound / 临界规模的布朗桥及有限反例的项数界 |
 | [607–614](607-614/) | One dependent block with independent tests at every level / 一个相关分块加入独立检验后的全水平结论 |
 | [603–606](603-606/) | Random forests and an equivalent problem for sparse matrices / 随机森林及稀疏矩阵上的等价问题 |

@@ -85,6 +85,7 @@ FOREST = [
     ('audit_basin_sizes.py', 'basin-sizes-audit.txt'),
     ('audit_critical_groups.py', 'critical-groups-audit.txt'),
     ('audit_critical_witness.py', 'critical-witness-audit.txt'),
+    ('audit_bridge_variation.py', 'bridge-variation-audit.txt'),
 ]
 PROJECTION_GRAPH = [
     ('check_projection_graph.py', 'projection-graph-checks.txt'),

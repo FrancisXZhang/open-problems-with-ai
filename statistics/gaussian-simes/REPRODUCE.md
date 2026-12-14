@@ -47,6 +47,9 @@ Two more standard-library checks accompany the [critical scale drafts](notebook/
 The last script checks small cases. It does not enumerate the full grid in [Note 629](notebook/615-629/629-finite-grid.md) or certify the limiting arguments.\
 最后一项程序只检查小例子。[第 629 篇](notebook/615-629/629-finite-grid.md)的大规模网格未执行，极限论证有待独立复核。
 
+The [barrier variation check](notebook/checks/audit_bridge_variation.py) also runs with this command. Its [output](notebook/results/bridge-variation-audit.txt) covers 263,424 comparisons of maxima, 317,952 perturbed tables and 12,645 ordered triples. These are discrete tests for [630–635](notebook/630-635/). They leave the Brownian and limiting arguments to analytic review.\
+同一命令还运行[障碍变化核验](notebook/checks/audit_bridge_variation.py)。[记录](notebook/results/bridge-variation-audit.txt)覆盖 263,424 组最大值比较、317,952 张扰动表和 12,645 个有序三元组。[第 630 至 635 篇](notebook/630-635/)中的布朗运动与极限论证仍需单独审查。
+
 ## Projection and correlation graphs / 中心投影与相关图
 
 Use Python 3.10 or later and python-flint 0.9.0. Run from this directory with assertions enabled.\
@@ -795,5 +798,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 154 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 154 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 155 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 155 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
