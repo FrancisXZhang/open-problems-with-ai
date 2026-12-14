@@ -1,0 +1,9 @@
+Hyperplane count: 1600 integer recurrence and upper bound checks
+Circle: 9454 consecutive subsets and 7408 marked cycles
+At 5% the diagonal derivative of F for added mass lies in (328190054,328190055) / 10^9
+Old axis and diagonal: 8 levels, both branches of Note 534
+At 5%, kappa=50/100: both forms strictly between 2259 and 2260
+At 5%, kappa=49/100: both forms strictly between 2824 and 2825
+At 5%, kappa=45/100: both forms strictly between 7603 and 7604
+At 5%, kappa=40/100: both forms strictly between 34624 and 34625
+At 5%, kappa=25/100: both forms strictly between 126646917 and 126646918

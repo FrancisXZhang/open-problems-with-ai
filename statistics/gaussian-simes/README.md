@@ -25,6 +25,8 @@ $$
 
 [5% example / 一页算例](../../preprints/001-gaussian-simes/five-percent.pdf) · [Derivation / 推导](notebook/268-276/276-five-percent.md) · One model with 1,001 tests and three directions. 仅限一个有三个不同方向的具体模型。
 
+[A finite worst case at fixed rank / 固定秩下最坏情形可由有限项达到](notebook/529-535/) · A finite real-weight maximizer and a test for adding any direction. 有限实权重极值表及新增任意方向的必要条件。
+
 [Random representatives under arbitrary correlations / 任意相关下的随机代表](notebook/521-528/) · A local comparison and a counterexample to its stronger form at 5%. 组内足够集中时去掉条件独立假设，另给出 5% 水平下加强式的反例。
 
 [When representatives disagree / 代表的决定不一致时](notebook/512-520/) · A sharp comparison under conditional independence and an error bound for arbitrary correlations. 条件独立下的比较与最优极限系数，另有任意相关下的误差界。

@@ -7,6 +7,7 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [529–535](529-535/) | A finite worst case at fixed rank / 固定秩下最坏情形可由有限项达到 |
 | [521–528](521-528/) | Random representatives under arbitrary correlations / 任意相关下的随机代表 |
 | [512–520](512-520/) | When representatives disagree / 代表的决定不一致时 |
 | [498–511](498-511/) | Nearly repeated tests and random representatives / 近乎重复的检验与随机代表 |

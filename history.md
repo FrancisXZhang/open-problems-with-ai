@@ -4,6 +4,11 @@
 
 ## 2026-12-14
 
+**001 · [A finite worst case at fixed rank / 固定秩下最坏情形可由有限项达到](statistics/gaussian-simes/notebook/529-535/)**
+
+Notes 529–532 give an attainment argument for real weights. Notes 533–535 study adding a direction and bound the size of a planar maximizer under an eigenvalue condition. Independent review is pending.\
+第 529 至 532 篇给出实权重表达到上确界的证明草稿。第 533 至 535 篇研究新增方向，并在特征值条件下给出平面极值表的项数上限。尚待独立复核。
+
 **001 · [Random representatives under arbitrary correlations / 任意相关下的随机代表](statistics/gaussian-simes/notebook/521-528/)**
 
 Note 521 removes the conditional independence assumption for tight groups on interior level intervals. Note 527 gives examples at 5% and 50% where coefficient 1 fails. The lower-bound event in Note 520 was corrected because its old rectangle could already trigger rejection. Independent review is pending.\

@@ -21,6 +21,23 @@ python3 -B replay.py
 The first three rows run by default. With Z3 installed, use `--z3` for the first four. The full run includes the alternative grid.\
 基础复算检查前三项。安装 Z3 后可用 `--z3` 检查前四项。完整复算包含第五项。
 
+## A finite worst case at fixed rank / 固定秩下最坏情形可由有限项达到
+
+For [Notes 529–535](notebook/529-535/) run the following in the project directory with Python 3.10 or later, python-flint and Z3.\
+第 529 至 535 篇的局部核验需要 Python 3.10 或更新版本、python-flint 和 Z3。在项目目录运行
+
+~~~sh
+python3 -B replay.py --finite-extremizer
+~~~
+
+| Check / 检查 | Result / 记录 |
+| --- | --- |
+| [Counts, derivatives and bounds / 计数、导数与上界](notebook/checks/check_finite_extremizer.py) | [Integer and interval checks / 整数与区间](notebook/results/finite-extremizer-checks.txt) |
+| [Real algebra / 实代数](notebook/finite-extremizer.smt2) | [10 × unsat](notebook/results/finite-extremizer-algebra.txt) |
+
+The checks compare two formulas for the diagonal derivative at eight levels and verify the five conditional integer bounds at 5%. They do not certify the arguments about integration, extrema or limits.\
+在八个水平比较两种对角线导数公式，核查 5% 水平下五组带条件的整数上限。程序没有核验积分、极值存在性或极限论证。
+
 ## Random representatives under arbitrary correlations / 任意相关下的随机代表
 
 For [Notes 521–528](notebook/521-528/) use Python 3.10 or later with python-flint and Z3. The checks include 46,656 finite tables, all 4,095 nonempty subsets of one grid, rational projection identities, 17 algebraic implications and 33 interval comparisons.\
@@ -591,5 +608,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 125 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 125 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 127 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 127 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
