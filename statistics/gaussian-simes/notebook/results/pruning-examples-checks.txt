@@ -1,0 +1,49 @@
+angles [0, 74, 104, 150] weights [8, 7, 4, 4] start 90 /100, radius 2 /10000
+  root 1 preorder 2344344, exclusions 6
+  root 2 preorder 1344344, exclusions 6
+  root 3 preorder 1244244, exclusions 6
+  root 4 preorder 1233233, exclusions 6
+  exclusions 24, (alpha-F)/(1-alpha) > 11115/1000000
+  strict sample in reference plane: omit 1, then drop 4
+angles [0, 74, 104, 150] weights [8, 7, 4, 4] start 95 /100, radius 20 /10000
+  root 1 preorder 2344344, exclusions 6
+  root 2 preorder 1344344, exclusions 6
+  root 3 preorder 1244244, exclusions 6
+  root 4 preorder 1233233, exclusions 6
+  exclusions 24, (alpha-F)/(1-alpha) > 12802/1000000
+  strict sample in reference plane: omit 1, then drop 4
+angles [0, 32, 56, 124, 148] weights [3, 2, 2, 2, 3] start 97 /100, radius 5 /10000
+  root 1 preorder 324554552455455, exclusions 24
+  root 2 preorder 351441441455455, exclusions 24
+  root 3 preorder 251441441455455, exclusions 24
+  root 4 preorder 132552552355355, exclusions 24
+  root 5 preorder 132442442344344, exclusions 24
+  exclusions 120, (alpha-F)/(1-alpha) > 28471/1000000
+  strict sample in reference plane: omit 3, then drop 2
+angles [0, 32, 56, 124, 148] weights [3, 2, 2, 2, 3] start 98 /100, radius 13 /10000
+  root 1 preorder 324554552455455, exclusions 24
+  root 2 preorder 351441441455455, exclusions 24
+  root 3 preorder 251441441455455, exclusions 24
+  root 4 preorder 132552552355355, exclusions 24
+  root 5 preorder 132442442344344, exclusions 24
+  exclusions 120, (alpha-F)/(1-alpha) > 28950/1000000
+  strict sample in reference plane: omit 3, then drop 2
+angles [0, 28, 60, 86, 126, 148] weights [9, 4, 5, 5, 7, 5] start 97 /100, radius 1 /10000
+  root 1 preorder 3245665664566566245665664566566, exclusions 80
+  root 2 preorder 1345665664566566345665664566566, exclusions 80
+  root 3 preorder 1245665664566566245665664566566, exclusions 80
+  root 4 preorder 1235665663566566235665663566566, exclusions 80
+  root 5 preorder 1324664662466466234664663466466, exclusions 80
+  root 6 preorder 1324554552455455234554553455455, exclusions 80
+  exclusions 480, (alpha-F)/(1-alpha) > 16966/1000000
+  strict sample in reference plane: omit 5, then drop 6
+angles [0, 28, 60, 86, 126, 148] weights [9, 4, 5, 5, 7, 5] start 98 /100, radius 10 /10000
+  root 1 preorder 3245665664566566245665664566566, exclusions 80
+  root 2 preorder 1345665664566566345665664566566, exclusions 80
+  root 3 preorder 1245665664566566245665664566566, exclusions 80
+  root 4 preorder 1235665663566566235665663566566, exclusions 80
+  root 5 preorder 1324664662466466234664663466466, exclusions 80
+  root 6 preorder 1324554552455455234554553455455, exclusions 80
+  exclusions 480, (alpha-F)/(1-alpha) > 17188/1000000
+  strict sample in reference plane: omit 5, then drop 6
+Minimum certified coefficient in millionths: 11115

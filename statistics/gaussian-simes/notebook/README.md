@@ -7,6 +7,7 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [553–558](553-558/) | A joint tail bound and an identity for successive checks / 联合尾界和逐项检查恒等式 |
 | [548–552](548-552/) | Three lines with gaps from 54° to 66° / 直线间隔在 54° 至 66° 之间 |
 | [545–547](545-547/) | Three equiangular lines / 三条等角直线 |
 | [536–544](536-544/) | Joint changes of mass and direction / 同时改变质量与方向 |

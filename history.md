@@ -4,6 +4,11 @@
 
 ## 2026-12-14
 
+**001 · [Initial selections and deletions / 初选与剔除](statistics/gaussian-simes/notebook/553-558/)**
+
+A draft bounds the union of the final two Simes crossings for arbitrary Gaussian correlations and isolates the loss from early retention. It also gives six families at high levels. Independent review is pending.\
+任意相关下控制 Simes 最后两档的联合事件，分离出过早保留某项引起的损失，另给出六组高水平下的例子。待独立复核。
+
 **001 · [Gaps from 54° to 66° / 间隔在 54° 至 66° 之间](statistics/gaussian-simes/notebook/548-552/)**
 
 A draft extends the three-line result to an interval of angles with no lower bound on positive weights. It also gives a family where the sum of second derivatives changes sign near level one. Independent review is pending.\

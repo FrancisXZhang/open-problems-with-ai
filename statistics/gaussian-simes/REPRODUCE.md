@@ -21,6 +21,25 @@ python3 -B replay.py
 The first three rows run by default. With Z3 installed, use `--z3` for the first four. The full run includes the alternative grid.\
 基础复算检查前三项。安装 Z3 后可用 `--z3` 检查前四项。完整复算包含第五项。
 
+## Initial selections and deletions / 初选与剔除
+
+Run the [Notes 553–558](notebook/553-558/) checks from this directory with Python 3.10 or later, python-flint and Z3.\
+复算第 553 至 558 篇使用 Python 3.10 或更高版本、python-flint 和 Z3。在项目目录运行
+
+~~~sh
+python3 -B replay.py --pruning
+~~~
+
+| Check / 检查 | Result / 记录 |
+| --- | --- |
+| [Finite trees / 有限树](notebook/checks/check_pruning_tree.py) | [Exact counts / 精确计数](notebook/results/pruning-tree-checks.txt) |
+| [Three-test bounds / 三项常数](notebook/checks/check_pruning_bounds.py) | [Arb intervals / 区间界](notebook/results/pruning-bounds-checks.txt) |
+| [Perturbed examples / 扰动算例](notebook/checks/check_pruning_examples.py) | [Trees for six parameter groups / 六组检查次序](notebook/results/pruning-examples-checks.txt) |
+| [Local identities and bounds / 局部恒等式和界](notebook/pruning.smt2) | [9 × unsat](notebook/results/pruning-algebra.txt) |
+
+The finite checks verify the listed identities and constants. They leave the Gaussian comparison and its application to arbitrary trees for independent review.\
+有限检查覆盖列出的恒等式与常数。高斯比较和对任意树的论证仍需独立复核。
+
 ## Three lines with gaps from 54° to 66° / 直线间隔在 54° 至 66° 之间
 
 Run the [Notes 548–552](notebook/548-552/) checks in the project directory using Python 3.10 or later, python-flint and Z3.\
@@ -661,5 +680,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 135 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 135 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 139 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 139 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

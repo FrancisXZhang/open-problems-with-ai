@@ -1,0 +1,4 @@
+Three tests, 13 weak orders: cells, rooted paths, lost paths 1414 8484 108
+Masses (1, 2, 3, 4) cells, rooted paths, lost paths 5184 124416 2199
+Masses (1, 1, 1, 1, 1) cells, rooted paths, lost paths 7776 933120 50760
+Subset maximization, sorted prefixes, tree telescopes and three-test rectangles agree.

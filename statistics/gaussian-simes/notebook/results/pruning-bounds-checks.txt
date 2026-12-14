@@ -1,0 +1,9 @@
+0.01614 < 40-degree margin at 0.9 < 0.01615
+0.79 < lower bound on planar derivative < 0.80
+0.07633 < residual margin at 0.9 < 0.07634
+0.660 < lower bound on residual derivative < 0.661
+0.000135 < upper bound on loss divided by 1-alpha < 0.000136
+0.435 < H < 0.436
+0.001126 < lower bound on gain divided by 1-alpha < 0.001127
+All three margins sum to more than 0.0029 times 1-alpha.
+The equicorrelation example is positive definite and meets the residual bound.
