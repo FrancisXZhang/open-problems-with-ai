@@ -1,0 +1,9 @@
+Gaussian tilted integral pairs: 564
+Ray slope inequalities and falling inputs: 960 12
+Exact two-direction projections: 3400
+Exact record configurations, including those needing a loss: 19683 4347
+Exact successive exponent comparisons: 128
+Exact Gaussian covariance derivative comparisons: 280
+Five percent proof margin before rounding: [3.51596729004789e-11 +/- 2.30e-26]
+Exact group normalizations and independent repetitions: 625
+PASS: finite checks only

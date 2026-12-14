@@ -23,6 +23,8 @@ The [drafts](statistics/gaussian-simes/) await independent review. The first row
 
 [5% example / 一页算例](preprints/001-gaussian-simes/five-percent.pdf) · [Derivation / 推导](statistics/gaussian-simes/notebook/268-276/276-five-percent.md) · One model with 1,001 tests and three directions. 仅限一个有三个不同方向的具体模型。
 
+[Shared Gaussian inputs / 共用高斯变量](statistics/gaussian-simes/notebook/466-477/) · An asymptotic union bound for many low-level Simes tests. 第 477 篇允许统计量跨组重复使用。
+
 [Crossing at different times / 不同时间的越界](statistics/gaussian-simes/notebook/459-465/) · An asymptotic bound for many small groups with independent noise components. 第 462 篇给出任意相关阵的分段归约。
 
 [Several correlation scales / 多种相关强度](statistics/gaussian-simes/notebook/448-458/) · A bound with variable cutoffs and a sampling argument. 第 458 篇在一个具体模型中允许大组数任意变化。

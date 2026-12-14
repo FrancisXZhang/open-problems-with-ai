@@ -4,6 +4,11 @@
 
 ## 2026-12-14
 
+**001 · [Shared Gaussian inputs / 共用高斯变量](statistics/gaussian-simes/notebook/466-477/)**
+
+Note 477 bounds the union of many low-level Simes tests with unrestricted overlap. A conditional estimate gives a strict margin for a family whose layers all span the same Gaussian space.\
+第 477 篇讨论任意重叠的多组低水平 Simes 检验。第 472 篇去掉独立噪声条件。第 475 篇的各层张成相同的高斯空间，在充分大时有严格余量。待独立复核。
+
 **001 · [Crossing at different times / 不同时间的越界](statistics/gaussian-simes/notebook/459-465/)**
 
 The draft assigns a time window to each retained test. An additional noise condition controls the union of rare events across many small groups. Note 465 gives an example beyond the criterion of Note 448.\
