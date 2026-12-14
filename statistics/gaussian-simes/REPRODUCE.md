@@ -21,6 +21,18 @@ python3 -B replay.py
 The first three rows run by default. With Z3 installed, use `--z3` for the first four. The full run includes the alternative grid.\
 基础复算检查前三项。安装 Z3 后可用 `--z3` 检查前四项。完整复算包含第五项。
 
+## Four tests near level one / 四项检验在接近 1 的水平
+
+Use Python 3.10 or later, python-flint 0.9.0 and a C++17 compiler with pthread support. Run from this directory with assertions enabled.\
+需要 Python 3.10 或更高版本、python-flint 0.9.0 和支持 pthread 编译选项的 C++17 编译器。在本目录运行，保留断言。
+
+~~~sh
+python3 -B replay.py --four-high
+~~~
+
+The command replays both three-test middle-range checks below, then runs [the new check](notebook/checks/check_four_high.py) against [the recorded output](notebook/results/four-high-checks.txt). The final check uses 120-bit Arb arithmetic for the pair integrals and constants and enumerates threshold labels. See [the proof](notebook/577-582/proof.md) for the use of all three outputs and the dependence on the three-test theorem at level $3/4$.\
+命令先运行下列三项中段的两份核验，再将[四项程序](notebook/checks/check_four_high.py)与[记录](notebook/results/four-high-checks.txt)比较。新程序用 120 位二进制精度的 Arb 核验二元积分与常数，另枚举门槛标签。[四项证明](notebook/577-582/580-four-high.md)依赖三项在 $3/4$ 处的结论。草稿待独立复核。
+
 ## Three tests at every level / 三项检验的全部水平
 
 From this directory, use Python 3.10 or later, python-flint 0.9.0 and a C++17 compiler supporting the pthread flag. Keep assertions enabled.\
@@ -736,5 +748,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 147 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 147 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 148 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 148 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

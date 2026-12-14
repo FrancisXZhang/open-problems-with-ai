@@ -4,6 +4,11 @@
 
 ## 2026-12-14
 
+**001 · [Four tests near level one / 四项检验在接近 1 的水平](statistics/gaussian-simes/notebook/577-582/)**
+
+The four-test draft covers all four ranks for $0.9999\le\alpha<1$ under any Gaussian correlation matrix. It uses the three-test result at $3/4$. The reduction to lower-dimensional tests at fixed levels is conditional for larger test counts. Independent review is pending.\
+四项等权草稿在 $0.9999\le\alpha<1$ 覆盖全部四个排名，允许任意高斯相关矩阵。论证用到三项在 $3/4$ 的结果。更多项时，降维仍需特定水平的低维结论。待独立复核。
+
 **001 · [Three tests at every level / 三项检验的全部水平](statistics/gaussian-simes/notebook/573-576/)**
 
 The new angular calculation covers $0.05\le\alpha\le0.90$. Together the three drafts cover three equally weighted two-sided Gaussian tests for all levels and all correlation matrices. Independent review is pending. The general conjecture remains open here.\

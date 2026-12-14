@@ -1,0 +1,6 @@
+Angular merger, weak correlations and four-test quantiles passed.
+Pair deficits D,T > 1/400 on [0.20,sqrt(0.9999)] (13700 angular steps).
+Three-test level 3/4 lies at least 0.00187 above each left endpoint.
+Singleton, double and weak triple witnesses and overlap costs passed.
+Near-pair witnesses > 1/800 passed.
+Checked 162 label transitions including deleted copies.

@@ -8,19 +8,20 @@
 
 **双侧高斯 Simes 不等式**　[Outline / 英文提纲](preprints/001-gaussian-simes/two-passes.pdf) · [Source & build / 源码与编译](preprints/001-gaussian-simes/) · [中文证明](statistics/gaussian-simes/notebook/262-267/267-two-pass.md)
 
-The [drafts](statistics/gaussian-simes/) await independent review. The three-test draft covers all levels. The row-sum result requires sufficiently large $m$. The remaining rows require sufficiently small $\alpha$.\
-三项等权覆盖全部水平。逐行平方和的结果要求 $m$ 充分大，表内其余结果要求 $\alpha$ 充分小。草稿待独立复核，一般问题尚未解决。
+The [drafts](statistics/gaussian-simes/) await independent review. The drafts cover all levels for three tests and a narrow interval near 1 for four. The row-sum result requires sufficiently large $m$. Subsequent rows require sufficiently small $\alpha$.\
+三项等权覆盖全部水平，四项等权覆盖靠近 1 的一小段。逐行平方和要求 $m$ 充分大，后续各行要求 $\alpha$ 充分小。草稿待独立复核，一般问题尚未解决。
 
 | Draft / 稿件 | Range / 适用范围 | Extra assumption / 附加条件 |
 | --- | --- | --- |
 | [Three tests / 三项等权](statistics/gaussian-simes/notebook/573-576/) | $m=3$, $0<\alpha<1$ | Any correlation matrix / 任意相关矩阵 |
+| [Four tests / 四项等权](statistics/gaussian-simes/notebook/577-582/) | $m=4$, $0.9999\le\alpha<1$ | Any correlation matrix / 任意相关矩阵 |
 | [Growing row sums / 逐行平方和](statistics/gaussian-simes/notebook/297-300/) | $\alpha\le 1-m^{-1/1500}$ | $\max_i\sum_{j\ne i}\rho_{ij}^2\le m^{1/1500}$ |
 | [Two passes / 两轮计数](statistics/gaussian-simes/notebook/262-267/) | $m\le\alpha^{-19/20}$ | None / 无 |
 | [Local shares / 局部份额](statistics/gaussian-simes/notebook/243-separated.md) | $m\le\alpha^{-21/20}$ | $\sqrt{1-\rho_{ij}^2}\ge\alpha^{1/500}$ for $i\ne j$ |
 | [Unequal groups / 不等组重](statistics/gaussian-simes/notebook/277-282/) | $m\le\alpha^{-L}$, fixed / 固定 $L\ge1$ | Row and eigenvalue bounds after merging / 合并后须满足行与谱条件 |
 | [Local weight / 邻域总权重](statistics/gaussian-simes/notebook/262-267/267-two-pass.md) | Any finite $m$ / 任意有限项数 | $\min_i\sum_{j:\sqrt{1-\rho_{ij}^2}\le10^{-4}} 1\ge m\alpha^{19/20}$ |
 
-[Last three ranks / 最后三档](statistics/gaussian-simes/notebook/567-572/) · $m\ge4$, $1-\alpha\le1/(4096m^4)$. Only the last three ranks are covered. 四项及以上只控制靠近 1 时的最后三档。
+[Last three ranks / 最后三档](statistics/gaussian-simes/notebook/567-572/) · $m\ge4$, $1-\alpha\le1/(4096m^4)$. This separate result covers the final three ranks. 这条单独的结论控制最后三档。
 
 [Two factors at 5% / 双因素与明确门槛](statistics/gaussian-simes/notebook/310-312/) · 13 explicit conditions. 13 组条件均有明确门槛。
 
