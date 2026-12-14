@@ -4,6 +4,11 @@
 
 ## 2026-12-14
 
+**001 · [Overlapping neighbourhoods / 重叠的相关邻域](statistics/gaussian-simes/notebook/439-447/)**
+
+A conditional median sets the time for each test. The bound restricts intermediate correlations and allows large, overlapping neighbourhoods. An extra condition yields a strict gap.\
+第 439–447 篇用条件概率选择各项的检查时间。允许大量重叠的强邻项，对中等相关仍有限制。附加判据给出严格余量。待独立复核。
+
 **001 · [Unequal weights / 权重相差很大的检验](statistics/gaussian-simes/notebook/428-438/)**
 
 The draft bounds the relative excess across multiple weight scales. A second condition yields a strict gap, including in a family of positive definite examples.\

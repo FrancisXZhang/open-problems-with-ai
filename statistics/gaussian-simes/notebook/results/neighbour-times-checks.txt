@@ -1,0 +1,17 @@
+h=20, r=50/100, median n=5
+  before: scaled by 1000000 in [273435,273436)
+  at: scaled by 1000000 in [1000000,1000001)
+h=20, r=75/100, median n=4
+  before: scaled by 1000000 in [0,1)
+  at: scaled by 1000000 in [587646,587647)
+h=20, r=95/100, median n=4
+  before: scaled by 1000000 in [0,1)
+  at: scaled by 1000000 in [1000000,1000001)
+h=20, r=99/100, median n=4
+  before: scaled by 1000000 in [0,1)
+  at: scaled by 1000000 in [1000000,1000001)
+Conditional probability comparisons: 6185
+Fixed-centre kernel identity, interval spot checks: 720
+Strong-neighbour projection bounds: 122880
+Exact edge-pair classifications: 387828
+PASS: local checks only

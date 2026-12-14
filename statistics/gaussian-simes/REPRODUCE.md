@@ -21,6 +21,20 @@ python3 -B replay.py
 The first three rows run by default. With Z3 installed, use `--z3` for the first four. The full run includes the alternative grid.\
 基础复算检查前三项。安装 Z3 后可用 `--z3` 检查前四项。完整复算包含第五项。
 
+## Overlapping neighbourhoods / 重叠的相关邻域
+
+For [Notes 439–447](notebook/439-447/), use Python 3.10 or later with python-flint and Z3. The checks cover 6,185 conditional probabilities for three tests, 720 evaluations of the Gaussian kernel identity, 122,880 projection bounds, 387,828 edge classifications and 21 local algebraic implications.\
+复算覆盖三项算例的条件概率、正态核恒等式的有限点、投影界、边的分类和局部代数。高斯概率不等式及极限推导仍需独立复核。
+
+~~~sh
+python3 -B replay.py --neighbours
+~~~
+
+| Check / 检查 | Output / 记录 |
+| --- | --- |
+| [Intervals and exact counts / 区间及精确计数](notebook/checks/check_neighbour_times.py) | [Results / 输出](notebook/results/neighbour-times-checks.txt) |
+| [Local algebra / 局部代数](notebook/neighbour-times.smt2) | [21 × unsat](notebook/results/neighbour-times-algebra.txt) |
+
 ## Unequal weights / 权重相差很大的检验
 
 For [Notes 428–438](notebook/428-438/), use Python 3.10 or later and Z3. The scripts check selected steps in 428–436, including 51,230 schedules, 219,258 pair bounds, 59,049 record arrays, 26,334 fractional stops, 9,330 backward replacements and 23 local algebraic implications.\
@@ -449,5 +463,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 106 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 106 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 108 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 108 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
