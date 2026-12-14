@@ -21,6 +21,23 @@ python3 -B replay.py
 The first three rows run by default. With Z3 installed, use `--z3` for the first four. The full run includes the alternative grid.\
 基础复算检查前三项。安装 Z3 后可用 `--z3` 检查前四项。完整复算包含第五项。
 
+## Early and late crossings / 两段误报概率的合并
+
+For [Notes 489–497](notebook/489-497/), use Python 3.10 or later with python-flint and Z3. The script checks 1,080 Gaussian section comparisons, 72 Gram matrices, 432 noise margins, 19,900 exact probability calculations, 65,536 paired score comparisons and 192 radial tail comparisons.\
+第 489 至 497 篇的程序核验 1,080 组高斯截面比较、72 个格拉姆矩阵、432 组噪声余量、19,900 组有理数概率合并公式、65,536 对得分比较和 192 组径向尾概率比较。
+
+~~~sh
+python3 -B replay.py --spectral-limit
+~~~
+
+| Check / 检查 | Result / 记录 |
+| --- | --- |
+| [Intervals and rational arithmetic / 区间与有理数](notebook/checks/check_spectral_limit.py) | [Results / 输出](notebook/results/spectral-limit-checks.txt) |
+| [Real algebra / 实代数](notebook/spectral-limit.smt2) | [17 × unsat](notebook/results/spectral-limit-algebra.txt) |
+
+The convergence of the Gaussian processes at fixed thresholds, the replacement of late crossings and the strict inequalities require separate mathematical review.\
+固定门槛的收敛、晚期检验的替换和严格不等式仍需独立数学复核。
+
 ## Mean squared correlation / 平均平方相关
 
 For [Notes 478–488](notebook/478-488/), use Python 3.10 or later with python-flint and Z3. The script checks 64 Gram matrices and pairs of Jacobians, 5,000 positive records, 59,049 tables with possible omissions, 128 exponent choices and 38 finite instances of the formulas in Note 488.\
@@ -522,5 +539,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 116 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 116 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 118 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 118 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

@@ -1,0 +1,6 @@
+Two-line Gaussian section comparisons: 1080
+Three explicit Gram matrix families: 72
+Log-tail shifts and fixed noise margins: 432
+Exact budget and level comparisons: 19900
+Exact paired score comparisons: 65536
+Radial Gaussian tail comparisons: 192

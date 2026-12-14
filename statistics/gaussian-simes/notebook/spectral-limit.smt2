@@ -1,0 +1,181 @@
+; Local algebra only. Reset between the independent real-algebra queries.
+
+; 490. Tail eigenvalue sum for three nonnegative entries bounded by u.
+(reset)
+(set-logic QF_NRA)
+(declare-const u Real)
+(declare-const x Real)
+(declare-const y Real)
+(declare-const z Real)
+(assert (and (>= x 0) (>= y 0) (>= z 0) (<= x u) (<= y u) (<= z u) (<= (+ x y z) 1)))
+(assert (not (<= (+ (* x x) (* y y) (* z z)) u)))
+(check-sat)
+
+; 490. Norm bounds and proximity force a larger inner product.
+(reset)
+(set-logic QF_NRA)
+(declare-const a Real)
+(declare-const b Real)
+(declare-const c Real)
+(declare-const e Real)
+(declare-const t Real)
+(assert (and (> e 0) (> a (+ t e)) (> b (+ t e)) (< (- (+ a b) (* 2 c)) e)))
+(assert (not (> c (+ t (/ e 2)))))
+(check-sat)
+
+; 491. Sum of squared correlations forces mass of large correlations.
+(reset)
+(set-logic QF_NRA)
+(declare-const c Real)
+(declare-const p Real)
+(assert (and (> c 0) (<= c 1) (>= p 0) (<= p 1) (>= (+ p (* (- 1 p) (/ c 2))) c)))
+(assert (not (>= p (/ c 2))))
+(check-sat)
+
+; 491. Height loss for a prefix with spacing epsilon/2.
+(reset)
+(set-logic QF_NRA)
+(declare-const e Real)
+(assert (and (> e 0) (< e (/ 1 100))))
+(assert (not (>= (* (- 1 (* e e e)) (- 1 (* 2 e)) (- 1 (/ e 2))) (- 1 (* 3 e)))))
+(check-sat)
+
+; 492. Effective height is at least the original one.
+(reset)
+(set-logic QF_NRA)
+(declare-const b Real)
+(declare-const h Real)
+(declare-const r Real)
+(assert (and (> h 1) (>= b 0) (< b 1) (= (* r (- 1 b)) (- h b))))
+(assert (not (>= r h)))
+(check-sat)
+
+; 492. Exact accounting with b equal to the limiting mass at zero.
+(reset)
+(set-logic QF_NRA)
+(declare-const b Real)
+(declare-const h Real)
+(declare-const p Real)
+(declare-const r Real)
+(assert (and (> h 1) (>= b 0) (< b 1) (= (* r (- 1 b)) (- h b)) (= (* h p) b)))
+(assert (not (= (* h (+ (* r p) (- 1 p))) r)))
+(check-sat)
+
+; 492. A gap on sufficiently large continuation sets gives a strict gain.
+(reset)
+(set-logic QF_NRA)
+(declare-const t Real)
+(declare-const u Real)
+(assert (and (>= u 0) (<= u 1) (> t 0) (<= t 1) (>= (+ u (* (- 1 u) (/ t 2))) t)))
+(assert (not (>= u (/ t 2))))
+(check-sat)
+
+; 492. Early convex cover and late conditional error.
+(reset)
+(set-logic QF_NRA)
+(declare-const a Real)
+(declare-const c Real)
+(declare-const d Real)
+(declare-const e Real)
+(declare-const p Real)
+(declare-const x Real)
+(declare-const y Real)
+(assert (and (>= x 0) (<= x 1) (>= p 0) (<= p 1) (<= x (+ (- a c) d)) (>= d 0) (<= y (+ (* p (- 1 x)) e))))
+(assert (not (<= (+ x y d) (+ p (* (- 1 p) (- a c)) (* 2 d) e))))
+(check-sat)
+
+; 493. Two disjoint residual terms combine with the intersection.
+(reset)
+(set-logic QF_NRA)
+(declare-const a Real)
+(declare-const b Real)
+(declare-const w Real)
+(declare-const x Real)
+(declare-const y Real)
+(declare-const z Real)
+(assert (and (>= w 0) (<= w 1) (<= a (* w (- x z))) (<= b (* (- 1 w) (- y z)))))
+(assert (not (<= (+ z a b) (+ (* w x) (* (- 1 w) y)))))
+(check-sat)
+
+; 493. Uniform survival when height is bounded below.
+(reset)
+(set-logic QF_NRA)
+(declare-const r Real)
+(declare-const s Real)
+(assert (and (> r 1) (>= s (/ (+ 1 r) 2))))
+(assert (not (>= (* (- s 1) (+ r 1)) (* (- r 1) s))))
+(check-sat)
+
+; 494. Change of a squared Gram error after compression.
+(reset)
+(set-logic QF_NRA)
+(declare-const x Real)
+(declare-const y Real)
+(declare-const z Real)
+(assert (and (>= x (- 1)) (<= x 1) (>= y (- 1)) (<= y 1) (>= z (- 1)) (<= z 1) (>= x y)))
+(assert (not (and (<= (- (* (- x z) (- x z)) (* (- y z) (- y z))) (* 4 (- x y))) (<= (- (* (- y z) (- y z)) (* (- x z) (- x z))) (* 4 (- x y))))))
+(check-sat)
+
+; 495. Preserve a fixed positive gain during finite approximation.
+(reset)
+(set-logic QF_NRA)
+(declare-const p Real)
+(declare-const q Real)
+(declare-const r Real)
+(declare-const t Real)
+(declare-const x Real)
+(assert (and (> r 1) (> p 0) (> t 0) (>= q (/ p 2)) (<= (+ (* r x) (* t q)) 1)))
+(assert (not (<= (* r x) (- 1 (/ (* t p) 2)))))
+(check-sat)
+
+; 496. Effective threshold for the first row.
+(reset)
+(set-logic QF_NRA)
+(declare-const b Real)
+(declare-const h Real)
+(declare-const r Real)
+(assert (and (>= b 0) (< b 1) (= (* r (- 1 b)) (- h b))))
+(assert (not (= (>= r 4) (>= h (- 4 (* 3 b))))))
+(check-sat)
+
+; 496. Effective threshold for the second row.
+(reset)
+(set-logic QF_NRA)
+(declare-const b Real)
+(declare-const h Real)
+(declare-const r Real)
+(assert (and (>= b 0) (< b 1) (= (* r (- 1 b)) (- h b))))
+(assert (not (= (>= r 20) (>= h (- 20 (* 19 b))))))
+(check-sat)
+
+; 497. Moving the threshold dominates the loss due to rescaling.
+(reset)
+(set-logic QF_NRA)
+(declare-const q Real)
+(declare-const r Real)
+(declare-const s Real)
+(declare-const t Real)
+(declare-const z Real)
+(assert (and (> q 0) (> t 0) (> r 0) (>= z 0) (<= z r) (<= q (* 8 t)) (= (* 16 s r r t) (* q q))))
+(assert (not (<= (* 2 s r z) q)))
+(check-sat)
+
+; 497. Two-sided bound for the loss in height.
+(reset)
+(set-logic QF_NRA)
+(declare-const q Real)
+(assert (and (> q 0) (< q (/ 1 8))))
+(assert (not (and (>= (* (- 1 q) (- 1 (* q q))) (* (- 1 q) (- 1 q))) (< 2 (* 3 (- 1 q))))))
+(check-sat)
+
+; 497. Uniform positive excess after replication.
+(reset)
+(set-logic QF_NRA)
+(declare-const a Real)
+(declare-const d Real)
+(declare-const f Real)
+(declare-const q Real)
+(declare-const u Real)
+(assert (and (> a 0) (> d 0) (> q 0) (< q (/ 1 8)) (= u (- 1 q)) (> (* u u u (+ 1 d)) 1) (> f (* (+ 1 d) a))))
+(assert (not (> (* u u u f) a)))
+(check-sat)

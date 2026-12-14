@@ -4,6 +4,11 @@
 
 ## 2026-12-14
 
+**001 · [Early and late crossings / 两段误报概率的合并](statistics/gaussian-simes/notebook/489-497/)**
+
+Notes 494–495 give sufficient conditions based on a Gram matrix fit or two correlation averages. Note 497 preserves the worst-case error probability at each fixed level by taking limits of replicated tests with independent noise. Independent review is pending.\
+第 494 至 495 篇用矩阵拟合或两个相关平均数给出充分条件。第 497 篇将原问题归约到带独立噪声的重复检验族。每个固定显著性水平的最坏误报率保持不变。证明待独立复核。
+
 **001 · [Mean squared correlation / 平均平方相关](statistics/gaussian-simes/notebook/478-488/)**
 
 Note 478 gives a proposed asymptotic bound at all testing levels if the mean squared correlation tends to zero. Note 488 gives a strict margin for a family in which only half the tests need a specified correlation pattern. Independent review is pending.\
