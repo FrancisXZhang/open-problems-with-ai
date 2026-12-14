@@ -4,6 +4,11 @@
 
 ## 2026-12-14
 
+**001 · [Adding one test / 增加一个检验](statistics/gaussian-simes/notebook/650-652/)**
+
+An exact formula identifies a positive contribution from small random masses. For an existing atom, two calculations of the second derivative agree. This local argument awaits independent review.\
+新增一项的精确公式给出小随机质量的一项正贡献。对已有原子，两种二阶导数计算结果相符。局部推导待独立复核。
+
 **001 · [Identical tests / 完全重合的检验](statistics/gaussian-simes/notebook/636-649/)**
 
 The draft rules out other supported directions arbitrarily close to a positive-mass unit direction in the selected minimizer, up to sign. It also derives a density for the first variation and gives an example where the leading square-root term vanishes. The general inequality remains open in this project. Independent review is pending.\

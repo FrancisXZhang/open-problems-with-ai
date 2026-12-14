@@ -7,6 +7,7 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [650–652](650-652/) | Exact insertion formula and second derivative at an atom / 新增一项的精确公式与原子处的二阶导数 |
 | [636–649](636-649/) | Analytic scores, isolated unit atoms and a split density / 解析分数、单位原子的隔离和密度分解 |
 | [630–635](630-635/) | Sampling error, first variation and a support condition / 抽样误差、一阶变化和支撑条件 |
 | [615–629](615-629/) | A Brownian bridge at the critical scale and a finite witness bound / 临界规模的布朗桥及有限反例的项数界 |

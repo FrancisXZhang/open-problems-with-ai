@@ -87,6 +87,7 @@ FOREST = [
     ('audit_critical_witness.py', 'critical-witness-audit.txt'),
     ('audit_bridge_variation.py', 'bridge-variation-audit.txt'),
     ('audit_direction_score.py', 'score-audit.txt'),
+    ('audit_atom_increment.py', 'atom-increment-audit.txt'),
 ]
 PROJECTION_GRAPH = [
     ('check_projection_graph.py', 'projection-graph-checks.txt'),

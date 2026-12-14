@@ -53,6 +53,9 @@ The [barrier variation check](notebook/checks/audit_bridge_variation.py) also ru
 The [score check](notebook/checks/audit_direction_score.py) for [636–649](notebook/636-649/) runs in the same group. Its [output](notebook/results/score-audit.txt) includes exact Hermite products, 26,355 interval checks and 216,000 insertion comparisons. A separate floating-point check compares formulas for one group. The probability bounds and limits need analytic review.\
 同一命令还运行[第 636 至 649 篇](notebook/636-649/)的[分数核验](notebook/checks/audit_direction_score.py)。[记录](notebook/results/score-audit.txt)覆盖 Hermite 整系数乘积、26,355 个区间和 216,000 次新增项比较，另有单组模型的浮点计算。概率界与极限论证须单独审查。
 
+The [atom check](notebook/checks/audit_atom_increment.py) for [650–652](notebook/650-652/) also runs here. Its [output](notebook/results/atom-increment-audit.txt) covers 3,900 rational comparisons and 67,680 discrete decisions.\
+同一命令也运行[第 650 至 652 篇](notebook/650-652/)的[原子核验](notebook/checks/audit_atom_increment.py)。[记录](notebook/results/atom-increment-audit.txt)覆盖 3,900 次有理数比较和 67,680 次离散判定。
+
 ## Projection and correlation graphs / 中心投影与相关图
 
 Use Python 3.10 or later and python-flint 0.9.0. Run from this directory with assertions enabled.\
@@ -801,5 +804,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 156 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 156 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 157 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 157 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
