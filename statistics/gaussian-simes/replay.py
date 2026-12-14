@@ -80,6 +80,10 @@ QUERIES = [
     ('audit_query_derivatives.py', 'query-derivatives-checks.txt'),
     ('audit_query_geometry.py', 'query-geometry-checks.txt'),
 ]
+CLOCKS = [
+    ('check_weight_clocks.py', 'weight-clocks-checks.txt'),
+    ('weight-clocks.smt2', 'weight-clocks-algebra.txt'),
+]
 PARTNERS = [
     ('check_pair_limit.py', 'pair-limit-checks.txt'),
     ('check_near_partners.py', 'near-partners-checks.txt'),
@@ -230,6 +234,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--all',action='store_true',help='include Z3 and historical checks')
     group=parser.add_mutually_exclusive_group()
+    group.add_argument('--clocks',action='store_true',help='run the two local checks for Notes 428–436')
     group.add_argument('--partners',action='store_true',help='run the three local checks for Notes 417–427')
     group.add_argument('--transition',action='store_true',help='run the two local checks for Notes 406–415')
     group.add_argument('--retained',action='store_true',help='run the two local checks for Notes 398–405')
@@ -259,10 +264,12 @@ def main():
     group.add_argument('--supplement',action='store_true',help='run only the five checks for Notes 236–238')
     parser.add_argument('--z3',action='store_true',help='include the 14 real-algebra checks for Note 250')
     args=parser.parse_args()
-    if (args.supplement or args.separated or args.anchor or args.neighborhood or args.two_pass or args.windows or args.example or args.queries or args.singular or args.growth or args.rows or args.dense or args.factors or args.shift or args.close or args.horizon or args.slices or args.flat or args.transfer or args.residual or args.poisson or args.quadratic or args.groups or args.energy or args.retained or args.transition or args.partners) and (args.z3 or args.all):
-        parser.error('Use --partners, --transition, --retained, --energy, --groups, --quadratic, --poisson, --residual, --transfer, --flat, --slices, --horizon, --close, --shift, --factors, --dense, --rows, --growth, --singular, --queries, --windows, --example, --two-pass, --neighborhood, --anchor, --supplement or --separated alone, or --all for the full archive.')
+    if (args.supplement or args.separated or args.anchor or args.neighborhood or args.two_pass or args.windows or args.example or args.queries or args.singular or args.growth or args.rows or args.dense or args.factors or args.shift or args.close or args.horizon or args.slices or args.flat or args.transfer or args.residual or args.poisson or args.quadratic or args.groups or args.energy or args.retained or args.transition or args.partners or args.clocks) and (args.z3 or args.all):
+        parser.error('Use --clocks, --partners, --transition, --retained, --energy, --groups, --quadratic, --poisson, --residual, --transfer, --flat, --slices, --horizon, --close, --shift, --factors, --dense, --rows, --growth, --singular, --queries, --windows, --example, --two-pass, --neighborhood, --anchor, --supplement or --separated alone, or --all for the full archive.')
     selected = CORE
-    if args.partners:
+    if args.clocks:
+        selected = CLOCKS
+    elif args.partners:
         selected = PARTNERS
     elif args.transition:
         selected = TRANSITION
@@ -320,7 +327,7 @@ def main():
     if args.z3 or args.all:
         tasks.append(FORMAL[0])
     if args.all:
-        tasks.extend(FORMAL[1:] + REVISION3 + SUPPLEMENT + SEPARATED + ANCHOR + NEIGHBORHOOD + TWO_PASS + WINDOWS + QUERIES + SINGULAR + GROWTH + ROWS + DENSE + FACTORS + SHIFT + CLOSE + HORIZON + SLICES + FLAT + TRANSFER + RESIDUAL + POISSON + QUADRATIC + GROUPS + ENERGY + RETAINED + TRANSITION + PARTNERS + EXTRA)
+        tasks.extend(FORMAL[1:] + REVISION3 + SUPPLEMENT + SEPARATED + ANCHOR + NEIGHBORHOOD + TWO_PASS + WINDOWS + QUERIES + SINGULAR + GROWTH + ROWS + DENSE + FACTORS + SHIFT + CLOSE + HORIZON + SLICES + FLAT + TRANSFER + RESIDUAL + POISSON + QUADRATIC + GROUPS + ENERGY + RETAINED + TRANSITION + PARTNERS + CLOCKS + EXTRA)
     with tempfile.TemporaryDirectory(prefix='simes-') as tmp:
         for item in tasks:
             replay(*item, tmp)

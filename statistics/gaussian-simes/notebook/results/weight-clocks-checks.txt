@@ -1,0 +1,5 @@
+51230 offset schedules, 219258 ordered pair budget checks
+59049 record arrays with direct height counts
+26334 fractional stops, 9330 backward replacements
+256 repeated-test counts (integer arithmetic)
+Finite identities only. No Gaussian integral or limit is certified here.

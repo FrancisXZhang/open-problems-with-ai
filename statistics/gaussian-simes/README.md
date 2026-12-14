@@ -25,6 +25,8 @@ $$
 
 [5% example / 一页算例](../../preprints/001-gaussian-simes/five-percent.pdf) · [Derivation / 推导](notebook/268-276/276-five-percent.md) · One model with 1,001 tests and three directions. 仅限一个有三个不同方向的具体模型。
 
+[Unequal weights / 权重相差很大的检验](notebook/428-438/) · A bound independent of the smallest weight. 第 438 篇给出一个无重复项的多尺度严格例子。
+
 [Nearly identical tests / 高度相似的检验](notebook/417-427/) · A strict gap under a correlation bound. 第 427 篇的成对模型在 5% 水平下，极限误报率约为 4.0552%。
 
 [Gaussian groups / 多组高斯检验](notebook/406-416/) · A limit formula for a class of large groups. 在一个模型中，增大组间正相关会使极限误报率先升后降。

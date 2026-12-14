@@ -4,6 +4,11 @@
 
 ## 2026-12-14
 
+**001 · [Unequal weights / 权重相差很大的检验](statistics/gaussian-simes/notebook/428-438/)**
+
+The draft bounds the relative excess across multiple weight scales. A second condition yields a strict gap, including in a family of positive definite examples.\
+第 428 篇给出不依赖最小权重的相对误差界。第 437–438 篇把方法推广到近似重复的检验，并在附加条件下得到严格余量。待独立复核。
+
 **001 · [Nearly identical tests / 高度相似的检验](statistics/gaussian-simes/notebook/417-427/)**
 
 Under a bound on an average of pairwise correlations, a positive fraction of tests with partners at a specified distance gives a strict gap for large systems. The draft allows overlapping neighbourhoods. Note 427 gives an independent calculation for a paired example.\
