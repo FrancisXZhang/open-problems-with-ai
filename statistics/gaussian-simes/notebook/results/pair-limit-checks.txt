@@ -1,0 +1,5 @@
+admissible count vectors: 208012
+first 12 ranks: (0.04055211246279, 0.04055211246280)
+tail bound: (0.00000008710768, 0.00000008710769)
+sum: (0.04055219957047, 0.04055219957048)
+Finite coefficient and tail calculations only. The limit theorem needs independent review.

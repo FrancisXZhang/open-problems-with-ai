@@ -7,6 +7,7 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [417–427](417-427/) | Nearly identical tests / 高度相似的检验 |
 | [406–416](406-416/) | Gaussian groups / 多组高斯检验 |
 | [398–405](398-405/) | First crossings / 首次越界 |
 | [390–397](390-397/) | Relative error / 相对误差 |

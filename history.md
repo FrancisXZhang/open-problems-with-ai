@@ -4,6 +4,11 @@
 
 ## 2026-12-14
 
+**001 · [Nearly identical tests / 高度相似的检验](statistics/gaussian-simes/notebook/417-427/)**
+
+Under a bound on an average of pairwise correlations, a positive fraction of tests with partners at a specified distance gives a strict gap for large systems. The draft allows overlapping neighbourhoods. Note 427 gives an independent calculation for a paired example.\
+第 417 篇用近邻占比给出一个充分条件，第 426 篇讨论什么时候能逼近等号。两者都要求相关系数的一个指数平均有界。第 427 篇单独计算一个成对模型的极限。待独立复核。
+
 **001 · [Gaussian groups / 多组高斯检验](statistics/gaussian-simes/notebook/406-416/)**
 
 The draft derives a limit formula for a class of large groups. In one example, stronger positive correlations first raise and then lower the limiting rejection probability.\

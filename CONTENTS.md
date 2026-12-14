@@ -23,6 +23,8 @@ The [drafts](statistics/gaussian-simes/) await independent review. The first row
 
 [5% example / 一页算例](preprints/001-gaussian-simes/five-percent.pdf) · [Derivation / 推导](statistics/gaussian-simes/notebook/268-276/276-five-percent.md) · One model with 1,001 tests and three directions. 仅限一个有三个不同方向的具体模型。
 
+[Nearly identical tests / 高度相似的检验](statistics/gaussian-simes/notebook/417-427/) · A strict gap under a correlation bound. 第 427 篇的成对模型在 5% 水平下，极限误报率约为 4.0552%。
+
 [Gaussian groups / 多组高斯检验](statistics/gaussian-simes/notebook/406-416/) · A limit formula for a class of large groups. 在一个模型中，增大组间正相关会使极限误报率先升后降。
 
 [First crossings / 首次越界](statistics/gaussian-simes/notebook/398-405/) · A necessary condition for approaching equality under a correlation bound. 在相关分布条件下可用部分检验排除一类反例序列。

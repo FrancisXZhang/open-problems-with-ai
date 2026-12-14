@@ -1,0 +1,4 @@
+254253 graphs with point states, 128133 clique cases, 50104 cases with a centre assigned others but not itself
+95650 exact insertion integrals, 2476 flat batches, 93174 strict inequalities
+30409 interval comparisons of chain distances
+Finite checks only. The conditional limit argument requires independent review.
