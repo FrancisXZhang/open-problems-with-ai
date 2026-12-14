@@ -1,0 +1,6 @@
+Certified boundary: 11 edges, 11 corners, no triple hits on this boundary
+Other-set exclusions: 66 subsegments
+Acceptance lower sum: 45056 intervals, F < 0.99095 < 0.991
+weights: first entry < -1/10, determinant > 1/1000
+angles: first entry < -1/20000, determinant > 1/100000000
+Joint variation: 0.90 < F'' < 0.92

@@ -1,0 +1,6 @@
+Boxes: 448 rejecting cells out of 512 absolute-value cells
+Interfaces in absolute values: 12 from pair 12, 18 from pair 13
+12: strictly between 33130444 and 33130445 in units of 10^-10
+13: strictly between -90961400 and -90961399 in units of 10^-10
+sum: strictly between -57830956 and -57830955 in units of 10^-10
+The two enclosures overlap and the difference is below 10^-42 in absolute value.

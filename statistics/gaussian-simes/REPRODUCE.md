@@ -21,6 +21,24 @@ python3 -B replay.py
 The first three rows run by default. With Z3 installed, use `--z3` for the first four. The full run includes the alternative grid.\
 基础复算检查前三项。安装 Z3 后可用 `--z3` 检查前四项。完整复算包含第五项。
 
+## Joint changes of mass and direction / 同时改变质量与方向
+
+Run the [Notes 536–544](notebook/536-544/) checks in the project directory with Python 3.10 or later, python-flint and Z3.\
+第 536 至 544 篇的局部核验需要 Python 3.10 或更新版本、python-flint 和 Z3。在项目目录运行
+
+~~~sh
+python3 -B replay.py --mixed-curvature
+~~~
+
+| Check / 检查 | Result / 记录 |
+| --- | --- |
+| [Three lines / 三条直线](notebook/checks/check_planar_curvature.py) | [Boundary and derivatives / 边界与导数](notebook/results/planar-curvature-checks.txt) |
+| [Three dimensions / 三维](notebook/checks/check_ridge_variation.py) | [Density and boundary / 密度与边界](notebook/results/ridge-variation-checks.txt) |
+| [Identities and signs / 恒等式和符号](notebook/mixed-curvature.smt2) | [12 × unsat](notebook/results/mixed-curvature-algebra.txt) |
+
+The programs check two specific configurations and local algebra. They do not certify the regularity and extremum arguments or the full moving-boundary calculation.\
+程序仅核验两张具体的表及局部代数。正则性、极值论证及一般移动边界推导仍需独立复核。
+
 ## A finite worst case at fixed rank / 固定秩下最坏情形可由有限项达到
 
 For [Notes 529–535](notebook/529-535/) run the following in the project directory with Python 3.10 or later, python-flint and Z3.\
@@ -608,5 +626,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 127 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 127 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 130 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 130 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

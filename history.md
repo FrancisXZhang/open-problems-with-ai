@@ -4,6 +4,11 @@
 
 ## 2026-12-14
 
+**001 · [Joint changes of mass and direction / 同时改变质量与方向](statistics/gaussian-simes/notebook/536-544/)**
+
+The draft reduces strict violations to regular configurations with a negative definite Hessian in selected coordinates. In a planar example the two separate blocks are negative definite while a mixed variation has positive curvature. Independent review is pending.\
+草稿将严格反例归约到一组指定参数下二阶矩阵严格负定的普通配置。一个平面算例的两个子矩阵分别严格负定，联合变化却有正二阶导数。待独立复核。
+
 **001 · [A finite worst case at fixed rank / 固定秩下最坏情形可由有限项达到](statistics/gaussian-simes/notebook/529-535/)**
 
 Notes 529–532 give an attainment argument for real weights. Notes 533–535 study adding a direction and bound the size of a planar maximizer under an eigenvalue condition. Independent review is pending.\

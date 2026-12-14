@@ -25,6 +25,8 @@ $$
 
 [5% example / 一页算例](../../preprints/001-gaussian-simes/five-percent.pdf) · [Derivation / 推导](notebook/268-276/276-five-percent.md) · One model with 1,001 tests and three directions. 仅限一个有三个不同方向的具体模型。
 
+[Joint changes of mass and direction / 同时改变质量与方向](notebook/536-544/) · A necessary second-order condition for a counterexample and two interval checks. 严格反例须满足的二阶条件及两个区间算例。
+
 [A finite worst case at fixed rank / 固定秩下最坏情形可由有限项达到](notebook/529-535/) · A finite real-weight maximizer and a test for adding any direction. 有限实权重极值表及新增任意方向的必要条件。
 
 [Random representatives under arbitrary correlations / 任意相关下的随机代表](notebook/521-528/) · A local comparison and a counterexample to its stronger form at 5%. 组内足够集中时去掉条件独立假设，另给出 5% 水平下加强式的反例。
