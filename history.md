@@ -4,6 +4,11 @@
 
 ## 2026-12-14
 
+**001 · [First crossings / 首次越界](statistics/gaussian-simes/notebook/398-405/)**
+
+Under a bound on the distribution of correlations, the draft derives a subset criterion and a limit law for the first crossing as the rejection probability approaches the level.\
+在相关分布条件下，第 402 篇用部分检验限制总体误报率，第 404 篇推导逼近等号时首次越界的分布，第 405 篇给出一个例子。待独立复核。
+
 **001 · [Relative error / 相对误差](statistics/gaussian-simes/notebook/390-397/)**
 
 A gradient integral leads to a relative error bound uniform in the number of tests and the level. A strict bound requires additional assumptions.\

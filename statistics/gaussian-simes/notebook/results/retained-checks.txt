@@ -1,0 +1,11 @@
+20832 rational row comparisons on a three-atom space
+27328 nonzero polynomials enumerated directly
+p=37 D=2 J=6: pair totals and interval bounds passed, U_I > 1/1024
+p=251 D=3 J=12: pair totals and interval bounds passed, U_I > 1/1024
+p=1031 D=4 J=15: pair totals and interval bounds passed, U_I > 1/1024
+p=4099 D=5 J=18: pair totals and interval bounds passed, U_I > 1/1024
+p=32771 D=8 J=27: pair totals and interval bounds passed, U_I > 1/1024
+p=65537 D=9 J=27: pair totals and interval bounds passed, U_I > 1/1024
+p=1048583 D=16 J=42: pair totals and interval bounds passed, U_I > 1/1024
+98304 exact prefix comparisons for finite mass sequences
+The convexity arguments and limiting implications still require independent review.

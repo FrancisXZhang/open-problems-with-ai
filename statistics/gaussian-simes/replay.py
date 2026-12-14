@@ -80,6 +80,10 @@ QUERIES = [
     ('audit_query_derivatives.py', 'query-derivatives-checks.txt'),
     ('audit_query_geometry.py', 'query-geometry-checks.txt'),
 ]
+RETAINED = [
+    ('check_retained.py', 'retained-checks.txt'),
+    ('retained.smt2', 'retained-algebra.txt'),
+]
 ENERGY = [
     ('check_count_energy.py', 'count-energy-checks.txt'),
     ('count-energy.smt2', 'count-energy-algebra.txt'),
@@ -217,6 +221,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--all',action='store_true',help='include Z3 and historical checks')
     group=parser.add_mutually_exclusive_group()
+    group.add_argument('--retained',action='store_true',help='run the two local checks for Notes 398–405')
     group.add_argument('--energy',action='store_true',help='run the two local checks for Notes 390–397')
     group.add_argument('--groups',action='store_true',help='run the two local checks for Notes 383–389')
     group.add_argument('--quadratic',action='store_true',help='run the two local checks for Notes 377–382')
@@ -243,10 +248,12 @@ def main():
     group.add_argument('--supplement',action='store_true',help='run only the five checks for Notes 236–238')
     parser.add_argument('--z3',action='store_true',help='include the 14 real-algebra checks for Note 250')
     args=parser.parse_args()
-    if (args.supplement or args.separated or args.anchor or args.neighborhood or args.two_pass or args.windows or args.example or args.queries or args.singular or args.growth or args.rows or args.dense or args.factors or args.shift or args.close or args.horizon or args.slices or args.flat or args.transfer or args.residual or args.poisson or args.quadratic or args.groups or args.energy) and (args.z3 or args.all):
-        parser.error('Use --energy, --groups, --quadratic, --poisson, --residual, --transfer, --flat, --slices, --horizon, --close, --shift, --factors, --dense, --rows, --growth, --singular, --queries, --windows, --example, --two-pass, --neighborhood, --anchor, --supplement or --separated alone, or --all for the full archive.')
+    if (args.supplement or args.separated or args.anchor or args.neighborhood or args.two_pass or args.windows or args.example or args.queries or args.singular or args.growth or args.rows or args.dense or args.factors or args.shift or args.close or args.horizon or args.slices or args.flat or args.transfer or args.residual or args.poisson or args.quadratic or args.groups or args.energy or args.retained) and (args.z3 or args.all):
+        parser.error('Use --retained, --energy, --groups, --quadratic, --poisson, --residual, --transfer, --flat, --slices, --horizon, --close, --shift, --factors, --dense, --rows, --growth, --singular, --queries, --windows, --example, --two-pass, --neighborhood, --anchor, --supplement or --separated alone, or --all for the full archive.')
     selected = CORE
-    if args.energy:
+    if args.retained:
+        selected = RETAINED
+    elif args.energy:
         selected = ENERGY
     elif args.groups:
         selected = GROUPS
@@ -298,7 +305,7 @@ def main():
     if args.z3 or args.all:
         tasks.append(FORMAL[0])
     if args.all:
-        tasks.extend(FORMAL[1:] + REVISION3 + SUPPLEMENT + SEPARATED + ANCHOR + NEIGHBORHOOD + TWO_PASS + WINDOWS + QUERIES + SINGULAR + GROWTH + ROWS + DENSE + FACTORS + SHIFT + CLOSE + HORIZON + SLICES + FLAT + TRANSFER + RESIDUAL + POISSON + QUADRATIC + GROUPS + ENERGY + EXTRA)
+        tasks.extend(FORMAL[1:] + REVISION3 + SUPPLEMENT + SEPARATED + ANCHOR + NEIGHBORHOOD + TWO_PASS + WINDOWS + QUERIES + SINGULAR + GROWTH + ROWS + DENSE + FACTORS + SHIFT + CLOSE + HORIZON + SLICES + FLAT + TRANSFER + RESIDUAL + POISSON + QUADRATIC + GROUPS + ENERGY + RETAINED + EXTRA)
     with tempfile.TemporaryDirectory(prefix='simes-') as tmp:
         for item in tasks:
             replay(*item, tmp)

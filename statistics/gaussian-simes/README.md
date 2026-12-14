@@ -25,6 +25,8 @@ $$
 
 [5% example / 一页算例](../../preprints/001-gaussian-simes/five-percent.pdf) · [Derivation / 推导](notebook/268-276/276-five-percent.md) · One model with 1,001 tests and three directions. 仅限一个有三个不同方向的具体模型。
 
+[First crossings / 首次越界](notebook/398-405/) · A necessary condition for approaching equality under a correlation bound. 在相关分布条件下可用部分检验排除一类反例序列。
+
 [Relative error / 相对误差](notebook/390-397/) · All levels, with an error of order $\max_{i\ne j}|R_{ij}|^{1/9}$. 严格上界仍有附加条件。
 
 [Groups on different scales / 不同尺度的检验组](notebook/383-389/) · A sufficient condition within groups, with arbitrary cross-correlations. 组间只要求联合矩阵半正定。
