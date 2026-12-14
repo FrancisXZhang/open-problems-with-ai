@@ -1,0 +1,3 @@
+Weight tables: 181. Directed maps: 13681.
+Fixed inputs: 13498. Full grid cells: 4049676.
+Exact identities, conditional probabilities, covariance and bounds passed.

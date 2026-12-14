@@ -21,6 +21,10 @@ The [drafts](statistics/gaussian-simes/) await independent review. The drafts co
 | [Unequal groups / 不等组重](statistics/gaussian-simes/notebook/277-282/) | $m\le\alpha^{-L}$, fixed / 固定 $L\ge1$ | Row and eigenvalue bounds after merging / 合并后须满足行与谱条件 |
 | [Local weight / 邻域总权重](statistics/gaussian-simes/notebook/262-267/267-two-pass.md) | Any finite $m$ / 任意有限项数 | $\min_i\sum_{j:\sqrt{1-\rho_{ij}^2}\le10^{-4}} 1\ge m\alpha^{19/20}$ |
 
+[Sparse matrices / 稀疏矩阵](statistics/gaussian-simes/notebook/603-606/) · An equivalent asymptotic question for positive definite matrices. 一般猜想可归约为一列稀疏正定矩阵上的渐近问题，所需下界仍待证明。
+
+[Projections and limits / 投影与极限](statistics/gaussian-simes/notebook/595-602/) · Six necessary lines when all gains vanish in a component with an edge, and a positive bound at fixed rank. 含边分量的全部增益为零时必需的六条直线，以及固定秩下的正下界。
+
 [Central projection / 中心投影](statistics/gaussian-simes/notebook/583-591/) · Strict gain for triangle-free graphs, with a conditional reduction near level one. 无三角形图上的严格投影增益，及接近 1 时的条件性降维。
 
 [Last three ranks / 最后三档](statistics/gaussian-simes/notebook/567-572/) · $m\ge4$, $1-\alpha\le1/(4096m^4)$. This separate result covers the final three ranks. 这条单独的结论控制最后三档。

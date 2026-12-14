@@ -21,6 +21,18 @@ python3 -B replay.py
 The first three rows run by default. With Z3 installed, use `--z3` for the first four. The full run includes the alternative grid.\
 基础复算检查前三项。安装 Z3 后可用 `--z3` 检查前四项。完整复算包含第五项。
 
+## Random mappings and rooted forests / 随机映射与有根森林
+
+From this directory, use Python 3.10 or later with assertions enabled. The [audit](notebook/checks/audit_random_forest.py) uses the standard library.\
+在本目录使用 Python 3.10 或更高版本，保留断言。[核验程序](notebook/checks/audit_random_forest.py)仅依赖标准库。
+
+~~~sh
+python3 -B replay.py --forest
+~~~
+
+The [recorded output](notebook/results/random-forest-audit.txt) covers 181 weight tables and 4,049,676 grid cells. These finite checks test identities and bounds in [Notes 603–604](notebook/603-606/). The analytic reduction and its limiting argument still require independent review.\
+[复算记录](notebook/results/random-forest-audit.txt)覆盖 181 张权重表和 4,049,676 个网格单元。这些有限检查核对[第 603–604 篇](notebook/603-606/)中的恒等式与界。解析归约及极限论证仍待独立复核。
+
 ## Projection and correlation graphs / 中心投影与相关图
 
 Use Python 3.10 or later and python-flint 0.9.0. Run from this directory with assertions enabled.\
@@ -769,5 +781,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 150 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 150 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 151 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 151 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

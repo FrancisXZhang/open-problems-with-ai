@@ -4,6 +4,16 @@
 
 ## 2026-12-14
 
+**001 · [A sparse sequence / 稀疏矩阵族](statistics/gaussian-simes/notebook/603-606/)**
+
+The draft uses random rooted forests to transfer any strict violation to higher levels. At one explicit sequence of levels, a sparse family of positive definite matrices recovers the global infimum of normalized acceptance in the limit. Whether this infimum equals one remains open here.\
+草稿用随机有根森林把任意严格反例转移到更高的显著性水平。沿一列指定水平，稀疏正定矩阵族的最小归一化接受概率趋于全局下确界。这个下确界是否为 1，仍未解决。
+
+**001 · [Projections and limits / 投影与极限](statistics/gaussian-simes/notebook/595-602/)**
+
+The draft develops the six-line argument from Note 594 and gives a positive lower bound for normalized acceptance at each fixed rank. Both arguments await independent review.\
+草稿补全第 594 篇的六条直线论证，并给出每个固定秩下归一化接受概率的正下界。两项论证均待独立复核。
+
 **001 · [Simultaneous zeros / 同时固定多项为零](statistics/gaussian-simes/notebook/592-594/)**
 
 Two drafts cover simultaneous conditioning and a projection comparison for components of rank at most three. A six-line configuration is recorded as an unverified outline. The general inequality remains open here.\
