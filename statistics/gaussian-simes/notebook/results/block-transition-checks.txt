@@ -1,0 +1,11 @@
+87380 cyclic count vectors, including repeated entries and tied paths
+2080 Poisson coefficients via labelled allocations up to 64 bins
+11260 pairs of matchings, contraction sum equals direct tensor norm
+393732 centred polynomial graph pairs and 4 negative triangles
+90 finite conditional gate enclosures within 0.02 of Phi(-c)
+kappa=0: 1/40
+kappa=1: (0.02519899, 0.02519900)
+kappa=2: (0.02446868, 0.02446869)
+peak kappa: (1.22960866, 1.22960867)
+peak rejection: (0.02524998, 0.02525000)
+Finite checks only. The Gaussian and asymptotic proofs require independent review.

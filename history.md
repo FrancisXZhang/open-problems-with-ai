@@ -4,6 +4,11 @@
 
 ## 2026-12-14
 
+**001 · [Gaussian groups / 多组高斯检验](statistics/gaussian-simes/notebook/406-416/)**
+
+The draft derives a limit formula for a class of large groups. In one example, stronger positive correlations first raise and then lower the limiting rejection probability.\
+第 414 篇用主成分计算多组检验的渐近误报率。第 415 篇的例子反驳一条单调性命题，仍符合 Simes 猜想。待独立复核。
+
 **001 · [First crossings / 首次越界](statistics/gaussian-simes/notebook/398-405/)**
 
 Under a bound on the distribution of correlations, the draft derives a subset criterion and a limit law for the first crossing as the rejection probability approaches the level.\

@@ -21,6 +21,27 @@ python3 -B replay.py
 The first three rows run by default. With Z3 installed, use `--z3` for the first four. The full run includes the alternative grid.\
 基础复算检查前三项。安装 Z3 后可用 `--z3` 检查前四项。完整复算包含第五项。
 
+## Gaussian groups / 多组高斯检验
+
+For [Notes 406–416](notebook/406-416/), run the following command from the project directory with Python 3.10 or later, python-flint 0.9.0 and Z3. The two scripts cover selected steps in 406–415. They check 87,380 cyclic count vectors, 2,080 Poisson coefficients, 11,260 pairs of matchings, 393,732 pairs of polynomial graphs, 90 conditional probability bounds, intervals for a limiting curve and 24 algebraic implications.\
+两项程序覆盖第 406–415 篇的部分计数、张量计算、条件概率与区间估计。峰值区间对应第 415 篇的极限函数。高斯积分推导、极限交换和第 416 篇的余量证明仍需独立审查。
+
+~~~sh
+python3 -B replay.py --transition
+~~~
+
+| Check / 检查 | Output / 记录 |
+| --- | --- |
+| [Counting and intervals / 计数与区间](notebook/checks/check_block_transition.py) | [Results / 输出](notebook/results/block-transition-checks.txt) |
+| [Local algebra / 局部代数](notebook/block-transition.smt2) | [24 × unsat](notebook/results/block-transition-algebra.txt) |
+
+The [plot](notebook/406-416/block-transition.svg) uses ordinary floating-point arithmetic for display. The intervals in Note 415 come from the separate Arb check. To regenerate the graphic, run the [plotting script](notebook/checks/plot_block_transition.py).\
+图形由标准库浮点计算生成。第 415 篇报告的数值区间另用 Arb 核验。在项目目录运行以下命令重新生成图形。
+
+~~~sh
+python3 -B notebook/checks/plot_block_transition.py > notebook/406-416/block-transition.svg
+~~~
+
 ## First crossings / 首次越界
 
 [Notes 398–405](notebook/398-405/) use Python 3.10 or later, python-flint 0.9.0 and Z3. Run the command below from the project directory. Checks cover 20,832 rational comparisons, 27,328 polynomials, seven interval calculations, 98,304 finite prefix comparisons and 24 local algebraic implications.\
@@ -399,5 +420,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 99 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 99 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 101 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 101 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
