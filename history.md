@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Two groups with weak cross-correlations / 两组之间允许弱相关](statistics/gaussian-simes/notebook/1088-1092/1092-bridge-guide.md)**
+
+The draft allows small nonzero cross-correlations of either sign between two groups under explicit conditions on their weights and internal correlations. A six-test example has canonical correlation one. The argument still needs independent review.\
+在明确的组权重与组内相关条件下，草稿允许两组之间存在很小的正负相关。一个六项例子的最大典型相关为 1。论证仍待独立复核。
+
 **001 · [Any number and size of independent groups / 独立组数和组内项数均不限](statistics/gaussian-simes/notebook/1082-1087/1087-reference-guide.md)**
 
 At levels up to 5%, the proof draft covers arbitrarily many independent groups of any finite size and rank when their total weights agree and within-group absolute correlations are at least 0.87. Other conditions allow unequal group weights. Independent review is pending.\

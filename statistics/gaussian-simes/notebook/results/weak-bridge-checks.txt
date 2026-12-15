@@ -1,0 +1,6 @@
+Normal constants and tails verified.
+1088: positive margin verified.
+1089: core and tail measures verified.
+1090: translation and density constants verified.
+1091: final coefficient 0.00194 verified.
+Example: within-group and cross-group covariance bounds verified.

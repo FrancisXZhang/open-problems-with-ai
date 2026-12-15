@@ -212,6 +212,18 @@ For [Notes 1035–1039](notebook/1035-1039/1039-joint-guide.md), the [twenty-fou
 For [Notes 1040–1045](notebook/1040-1045/1045-transition-guide.md), the [twenty-fifth script](notebook/checks/check_critical_kernel.py) uses a direct integral and an independent series with 192-bit Arb to enclose the crossover on the critical line. See the [output](notebook/results/critical-kernel-checks.txt).\
 对[第 1040 至 1045 篇](notebook/1040-1045/1045-transition-guide.md)，[第二十五个脚本](notebook/checks/check_critical_kernel.py)以 192 位 Arb 用直接积分和独立级数分别包围临界线上的分界点。见[输出](notebook/results/critical-kernel-checks.txt)。
 
+## Two groups with weak cross-correlations / 两组之间允许弱相关
+
+For [Notes 1088–1092](notebook/1088-1092/1092-bridge-guide.md), run the following from statistics/gaussian-simes with Python 3.10 or later. Only standard-library rational arithmetic is needed.\
+在 statistics/gaussian-simes 目录用 Python 3.10 或以上核验[第 1088 至 1092 篇](notebook/1088-1092/1092-bridge-guide.md)。仅需标准库的有理数运算。
+
+~~~sh
+python3 -B replay.py --weak-bridge
+~~~
+
+This checks scalar bounds and the six-test example. The comparison of Gaussian probabilities remains an analytic proof draft.\
+核验对象包括标量界和六项例子。高斯概率的比较仍为解析证明草稿。
+
 ## Moving reference coordinates / 移动参考坐标
 
 [Notes 1082–1087](notebook/1082-1087/1087-reference-guide.md) allow arbitrarily many groups of unbounded size under correlation and weight conditions. Use Python 3.10+ and python-flint 0.9.0 from statistics/gaussian-simes.\
@@ -1011,5 +1023,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 225 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 225 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 226 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 226 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

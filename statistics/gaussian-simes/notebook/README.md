@@ -7,6 +7,7 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [1088–1092](1088-1092/1092-bridge-guide.md) | Two groups with weak cross-correlations, including a singular example with canonical correlation one / 两组之间允许弱相关，含典型相关等于 1 的奇异例子 |
 | [1082–1087](1082-1087/1087-reference-guide.md) | Moving one coordinate per independent group. No group count or size cap under the stated weight and correlation conditions / 每组移动一个坐标，在权重与相关条件下同时放开组数和组内项数 |
 | [1074–1081](1074-1081/1081-independent-guide.md) | Independent groups with rank and size bounds, including growing groups / 独立组的秩与项数界，含增长的组 |
 | [1063–1073](1063-1073/1073-first-guide.md) | Row bounds for any number of tests, with a standard-library check of the 5% case / 任意项数的逐行界，含 5% 一行的标准库复算 |
