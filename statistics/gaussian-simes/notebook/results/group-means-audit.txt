@@ -1,0 +1,14 @@
+1/1000000000 1/1000000 cost per thousand below 1
+1/1000000 1/10000 cost per thousand below 159
+1/10000 1/1000 cost per thousand below 502
+1/1000 1/100 cost per thousand below 495
+1/100 1/20 cost per thousand below 442
+1/20 1/10 cost per thousand below 697
+1/10 1/5 cost per thousand below 661
+1/5 1/2 cost per thousand below 643
+1/2 4/5 cost per thousand below 566
+4/5 9/10 cost per thousand below 652
+9/10 19/20 cost per thousand below 620
+19/20 99/100 cost per thousand below 513
+99/100 999/1000 cost per thousand below 486
+52 cases verified by rational bounds from the displayed table.

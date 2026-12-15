@@ -212,6 +212,19 @@ For [Notes 1035–1039](notebook/1035-1039/1039-joint-guide.md), the [twenty-fou
 For [Notes 1040–1045](notebook/1040-1045/1045-transition-guide.md), the [twenty-fifth script](notebook/checks/check_critical_kernel.py) uses a direct integral and an independent series with 192-bit Arb to enclose the crossover on the critical line. See the [output](notebook/results/critical-kernel-checks.txt).\
 对[第 1040 至 1045 篇](notebook/1040-1045/1045-transition-guide.md)，[第二十五个脚本](notebook/checks/check_critical_kernel.py)以 192 位 Arb 用直接积分和独立级数分别包围临界线上的分界点。见[输出](notebook/results/critical-kernel-checks.txt)。
 
+## Two groups with arbitrary cross-correlations / 两组之间的相关可以任意
+
+[Notes 1093–1097](notebook/1093-1097/1097-means-guide.md) use two checks of the same 52 parameter choices. In statistics/gaussian-simes, use Python 3.10 or later and python-flint 0.9.0 for the first command. The second command runs the rational audit alone using the standard library.\
+[第 1093 至 1097 篇](notebook/1093-1097/1097-means-guide.md)用两套程序核验 52 组参数。在 statistics/gaussian-simes 目录，第一条命令使用 Python 3.10 或以上及 python-flint 0.9.0。第二条单独运行标准库的有理数核验程序。
+
+~~~sh
+python3 -B replay.py --group-means
+python3 -I -B notebook/checks/audit_group_means.py
+~~~
+
+The checks cover entire level intervals. The analytic arguments in these notes still need independent review.\
+程序核验完整水平区间的参数界。解析证明仍待独立复核。
+
 ## Two groups with weak cross-correlations / 两组之间允许弱相关
 
 For [Notes 1088–1092](notebook/1088-1092/1092-bridge-guide.md), run the following from statistics/gaussian-simes with Python 3.10 or later. Only standard-library rational arithmetic is needed.\
@@ -1023,5 +1036,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 226 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 226 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 228 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 228 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

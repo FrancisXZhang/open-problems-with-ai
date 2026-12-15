@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Unscaled group means / 保留组均值的原始方差](statistics/gaussian-simes/notebook/1093-1097/1097-means-guide.md)**
+
+The two-group draft permits arbitrary cross-correlations under strong within-group conditions. Two programs check all 52 parameter choices. A separate extension to more groups uses a finite-dimensional result with its equality cases. The arguments await independent review.\
+两组草稿在组内高度相关时允许跨组相关任意。两套程序核验 52 组参数。推广到更多组的论证另依赖有限维结论及其等号分类。证明待独立复核。
+
 **001 · [Two groups with weak cross-correlations / 两组之间允许弱相关](statistics/gaussian-simes/notebook/1088-1092/1092-bridge-guide.md)**
 
 The draft allows small nonzero cross-correlations of either sign between two groups under explicit conditions on their weights and internal correlations. A six-test example has canonical correlation one. The argument still needs independent review.\
