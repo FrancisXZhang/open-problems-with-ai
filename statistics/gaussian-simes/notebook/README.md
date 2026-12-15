@@ -7,6 +7,7 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [936–941](936-941/941-cube-guide.md) | Independent triples with correlations from −0.5 to −0.2 / 三条相关分别从 −0.5 到 −0.2 的独立三元组 |
 | [930–935](930-935/935-unequal-guide.md) | Unequal negative correlations at levels up to 5% / 5% 以内的不等负相关 |
 | [924–929](924-929/929-increments-guide.md) | Deleting whole groups, with singular triples allowed / 整组删除，允许奇异三元组 |
 | [918–923](918-923/923-extended-guide.md) | A bound beyond the conditional limit for independent triples / 独立三元组超过条件份额界限的情形 |

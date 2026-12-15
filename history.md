@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Three unequal correlations from −0.5 to −0.2 / 三条相关分别从 −0.5 到 −0.2](statistics/gaussian-simes/notebook/936-941/941-cube-guide.md)**
+
+For independent triples at levels up to 5%, the draft compares the gain and loss at the same threshold ratio. This covers three unequal correlations in the stated range with arbitrary positive weights.\
+对水平不超过 5% 的独立三元组，草稿在同一个门槛比上比较增益与损失，覆盖上述范围中三条相关不相等的情形，允许任意正权重。
+
 **001 · [Unequal negative correlations / 不等负相关](statistics/gaussian-simes/notebook/930-935/935-unequal-guide.md)**
 
 At levels up to 5%, the draft covers independent Gaussian triples whose three correlations can all be made at most −1/3 by sign changes. This includes singular triples with three distinct correlations.\

@@ -1,0 +1,9 @@
+r range in hundredths: 20 25 coefficients in 1/10000: [1294, 1226, 1137, 1044, 963, 885, 811, 748, 685, 621, 574, 518, 477]
+Gain: 0.33 near zero, 0.106 q^(-9/50) in 351 intervals.
+r range in hundredths: 25 50 coefficients in 1/10000: [2038, 1930, 1789, 1639, 1509, 1382, 1261, 1158, 1055, 950]
+Gain: 0.33 near zero, 0.106 q^(-9/50) in 351 intervals.
+Panels: 2048 exact cell masses: False
+2 L(0) < 0.273, gain minus 2 L > 0.044 on 219 closed intervals.
+Panels: 3001 exact cell masses: True
+2 L(0) < 0.273, gain minus 2 L > 0.044 on 219 closed intervals.
+Constants passed. Outside multiplier 80/69, final coefficient 11/23000.

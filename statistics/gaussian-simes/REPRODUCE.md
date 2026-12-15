@@ -155,6 +155,9 @@ For [Notes 924–929](notebook/924-929/929-increments-guide.md), the [fifth scri
 For [Notes 930–935](notebook/930-935/935-unequal-guide.md), the [sixth script](notebook/checks/check_unequal_window.py) bounds the window and the Gaussian tail factors. It enumerates 239,721 finite inputs to the threshold rule. See [arithmetic details](notebook/930-935/934-larger-neighbors.md) and the [output](notebook/results/unequal-window-checks.txt).\
 对[第 930 至 935 篇](notebook/930-935/935-unequal-guide.md)，[第六个脚本](notebook/checks/check_unequal_window.py)检验门槛区间与高斯尾部系数。门槛规则核验枚举了 239,721 个输入。见[算术说明](notebook/930-935/934-larger-neighbors.md)和[记录](notebook/results/unequal-window-checks.txt)。
 
+For [Notes 936–941](notebook/936-941/941-cube-guide.md), the [seventh script](notebook/checks/check_negative_cube.py) verifies two tables of lower bounds and compares the gain and loss on 219 intervals. Two subdivisions bound the same loss integral. See the [derivation](notebook/936-941/939-cube-checks.md) and [log](notebook/results/negative-cube-checks.txt).\
+对[第 936 至 941 篇](notebook/936-941/941-cube-guide.md)，[第七个脚本](notebook/checks/check_negative_cube.py)核对两张增益下界表，在 219 个区间上比较增益与损失。损失积分使用两种划分。见[推导](notebook/936-941/939-cube-checks.md)与[记录](notebook/results/negative-cube-checks.txt)。
+
 ## Projection and correlation graphs / 中心投影与相关图
 
 Use Python 3.10 or later and python-flint 0.9.0. Run from this directory with assertions enabled.\
@@ -903,5 +906,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 190 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 190 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 191 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 191 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
