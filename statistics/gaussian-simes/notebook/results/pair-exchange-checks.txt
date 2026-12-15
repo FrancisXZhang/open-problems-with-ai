@@ -1,0 +1,8 @@
+grid 5, cumulative mass configurations 11
+grid 7, cumulative mass configurations 62
+grid 9, cumulative mass configurations 223
+grid 10, cumulative mass configurations 483
+Configurations, sorted cells, assignments and independent rectangle checks
+485 21641815 5335 41314
+Both identities and the collision bound passed in exact arithmetic.
+The asymptotic estimates require analytic proofs.

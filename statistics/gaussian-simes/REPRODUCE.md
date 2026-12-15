@@ -203,6 +203,9 @@ For [Notes 1016–1022](notebook/1016-1022/1022-sharp-guide.md), the [twenty-fir
 For [Notes 1023–1028](notebook/1023-1028/1028-row-guide.md), the [twenty-second script](notebook/checks/check_row_power.py) uses exact rational comparisons for the fourth and fifth powers and 448-bit Arb enclosures of ten finite examples. See the [output](notebook/results/row-power-checks.txt).\
 对[第 1023 至 1028 篇](notebook/1023-1028/1028-row-guide.md)，[第二十二个脚本](notebook/checks/check_row_power.py)用有理数核查四次和五次幂约束，用 448 位 Arb 包围十个有限维例子的余量。见[输出](notebook/results/row-power-checks.txt)。
 
+For [Notes 1029–1034](notebook/1029-1034/1034-growing-guide.md), the [twenty-third script](notebook/checks/check_pair_exchange.py) checks the finite two-test identity across 485 mass configurations by exact counting. See the [output](notebook/results/pair-exchange-checks.txt).\
+对[第 1029 至 1034 篇](notebook/1029-1034/1034-growing-guide.md)，[第二十三个脚本](notebook/checks/check_pair_exchange.py)在 485 种质量配置上用精确计数检查双项交换恒等式。见[输出](notebook/results/pair-exchange-checks.txt)。
+
 ## Projection and correlation graphs / 中心投影与相关图
 
 Use Python 3.10 or later and python-flint 0.9.0. Run from this directory with assertions enabled.\
@@ -951,5 +954,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 206 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 206 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 207 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 207 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

@@ -56,6 +56,8 @@ $$
 
 [Approximate equality / 近似等号](notebook/737-743/743-coupling-guide.md) · At fixed rank, a single pair statistic controls the distance from equality across all levels and all finite table sizes. 固定秩时，一个成对平均量能控制所有显著性水平和任意有限表长下的等号误差。
 
+[Growing row bounds / 行上限增长](notebook/1029-1034/1034-growing-guide.md) · A finite exchange identity yields sharp margins for slowly growing row bounds. 用有限交换恒等式求出行上限缓慢增长时的最佳渐近余量。
+
 [Dense correlation matrices / 稠密相关矩阵](notebook/1023-1028/1028-row-guide.md) · A sharp limit under a fixed row bound, with a transition at the fourth power. 逐行相关幂和有固定上限时的最佳渐近系数与四次幂分界。
 
 [Sharp asymptotic margins / 最佳渐近余量](notebook/1016-1022/1022-sharp-guide.md) · The limiting smallest normalized gap for a fixed maximum degree and level. 固定最大度和显著性水平时，归一化余量下确界的极限。

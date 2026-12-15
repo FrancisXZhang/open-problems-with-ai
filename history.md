@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Growing row bounds / 行上限增长](statistics/gaussian-simes/notebook/1029-1034/1034-growing-guide.md)**
+
+An exact identity pairs the two possible orders of adding two tests. The draft uses it to determine the best asymptotic coefficient for slowly growing row bounds. The finite identity was checked on 485 mass configurations.\
+交换两项加入的先后顺序，得到一条精确恒等式。草稿用它确定行上限缓慢增长时的最佳渐近系数。有限恒等式已对 485 种质量配置核查。
+
 **001 · [Dense correlation matrices / 稠密相关矩阵](statistics/gaussian-simes/notebook/1023-1028/1028-row-guide.md)**
 
 The new draft permits every correlation to be nonzero under a fixed bound on the sum of powers of absolute correlations in each row. At integer bounds the sharp limiting coefficient drops when the power increases past four.\
