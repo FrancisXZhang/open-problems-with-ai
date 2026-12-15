@@ -1,0 +1,5 @@
+Larger groups: coefficient 1/540, counting identity for n = 1,...,10.
+Loss per edge < 0.06 per unit, gain factor > 0.19 on the window.
+Outside multiplier 40/31, share margin coefficient 221/27900.
+Examples: the first determinant is zero, the second is 47/100.
+Finite inputs, inputs on a boundary, outside cases below d/10: 239721 51135 88

@@ -152,6 +152,9 @@ For [Notes 918–923](notebook/918-923/923-extended-guide.md), the [fourth scrip
 For [Notes 924–929](notebook/924-929/929-increments-guide.md), the [fifth script](notebook/checks/check_forced_increments.py) checks constants using both 128-bit Arb and rational arithmetic. It enumerates 59,729 inputs for the deletion argument. See the [elementary bounds](notebook/924-929/928-increment-checks.md) and [output](notebook/results/forced-increments-checks.txt).\
 对[第 924 至 929 篇](notebook/924-929/929-increments-guide.md)，[第五个脚本](notebook/checks/check_forced_increments.py)用 128 位 Arb 和有理数分别核对常数。整组删除的核验枚举 59,729 个输入。见[初等界](notebook/924-929/928-increment-checks.md)和[记录](notebook/results/forced-increments-checks.txt)。
 
+For [Notes 930–935](notebook/930-935/935-unequal-guide.md), the [sixth script](notebook/checks/check_unequal_window.py) bounds the window and the Gaussian tail factors. It enumerates 239,721 finite inputs to the threshold rule. See [arithmetic details](notebook/930-935/934-larger-neighbors.md) and the [output](notebook/results/unequal-window-checks.txt).\
+对[第 930 至 935 篇](notebook/930-935/935-unequal-guide.md)，[第六个脚本](notebook/checks/check_unequal_window.py)检验门槛区间与高斯尾部系数。门槛规则核验枚举了 239,721 个输入。见[算术说明](notebook/930-935/934-larger-neighbors.md)和[记录](notebook/results/unequal-window-checks.txt)。
+
 ## Projection and correlation graphs / 中心投影与相关图
 
 Use Python 3.10 or later and python-flint 0.9.0. Run from this directory with assertions enabled.\
@@ -900,5 +903,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 189 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 189 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 190 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 190 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

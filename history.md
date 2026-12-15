@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Unequal negative correlations / 不等负相关](statistics/gaussian-simes/notebook/930-935/935-unequal-guide.md)**
+
+At levels up to 5%, the draft covers independent Gaussian triples whose three correlations can all be made at most −1/3 by sign changes. This includes singular triples with three distinct correlations.\
+显著性水平不超过 5% 时，草稿处理各组经调号后三条相关都不大于 −1/3 的独立高斯三元组，包含三条相关不同的奇异情形。
+
 **001 · [Independent triples including the singular endpoint / 含奇异端点的独立三元组](statistics/gaussian-simes/notebook/924-929/929-increments-guide.md)**
 
 At levels up to 10%, the draft covers independent triples with arbitrary positive weights and equal correlations from −0.5 to 0 within each group. Deleting whole groups avoids inverting a singular correlation matrix.\
