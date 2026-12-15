@@ -185,6 +185,9 @@ For [Notes 983–990](notebook/983-990/990-bounded-guide.md), the [fifteenth scr
 For [Notes 991–995](notebook/991-995/995-large-guide.md), the [sixteenth script](notebook/checks/check_limit_shares.py) checks 88,641 cells for the moment recursion and 63,680 integrals on 13,600 rays. See the [output](notebook/results/limit-shares-checks.txt).\
 对[第 991 至 995 篇](notebook/991-995/995-large-guide.md)，[第十六个脚本](notebook/checks/check_limit_shares.py)核验二阶矩递推的 88641 个配置和 13600 条射线上的 63680 个积分。见[输出](notebook/results/limit-shares-checks.txt)。
 
+For [Notes 996–1003](notebook/996-1003/1003-degree-guide.md), the [seventeenth script](notebook/checks/check_graph_expansion.py) checks the connected-set expansion on all 1,024 labeled graphs on five vertices, the support conditions and weighted replacements. See the [output](notebook/results/graph-expansion-checks.txt).\
+对[第 996 至 1003 篇](notebook/996-1003/1003-degree-guide.md)，[第十七个脚本](notebook/checks/check_graph_expansion.py)在五个顶点的全部 1024 张带标号简单图上核对连通集展开，另检查支集条件及带权替换。见[输出](notebook/results/graph-expansion-checks.txt)。
+
 ## Projection and correlation graphs / 中心投影与相关图
 
 Use Python 3.10 or later and python-flint 0.9.0. Run from this directory with assertions enabled.\
@@ -933,5 +936,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 200 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 200 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 201 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 201 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

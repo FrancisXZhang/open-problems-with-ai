@@ -1,0 +1,5 @@
+Graphs, cutoffs, orders, expansions, rooted remainders: 1024 4 2 8192 62320
+Rank cases times graph plans, nonzero terms, nonzero tails: 31104 185644 74116
+Weighted replacements and changes of selected set: 50421 14606
+Centered moments 2 and 60. Cyclic difference example checked for m = 4..32.
+Finite checks passed. The analytic argument still requires independent review.

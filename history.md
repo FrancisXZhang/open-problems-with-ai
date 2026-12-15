@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Graphs of bounded degree / 最大度有界](statistics/gaussian-simes/notebook/996-1003/1003-degree-guide.md)**
+
+A connected-set expansion gives a quantitative bound for graphs of bounded degree and weights with bounded ratio. The sharp small-level coefficient is $4\log 2$. Note 300 already gives a qualitative equal-weight conclusion for a broader class of large systems.\
+连通集展开给出相关图最大度有界且权重比有界时的定量余量。最优小水平渐近系数为 $4\log 2$。第 300 篇已给出更广泛的大样本等权定性结论。
+
 **001 · [Large systems at fixed levels / 固定水平下的大规模检验](statistics/gaussian-simes/notebook/991-995/995-large-guide.md)**
 
 With independent groups of bounded size, the proof draft covers all levels up to any fixed cap below 1 once the number of tests is sufficiently large. It gives no numerical starting size.\
