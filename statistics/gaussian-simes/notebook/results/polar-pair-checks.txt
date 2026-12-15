@@ -1,0 +1,5 @@
+4096 panels, h=0.995. Probability strictly between 0.04615 and 0.04768.
+Ten intervals covered 0.995 to 1. Probability below 0.0495 throughout.
+4861 panels, h=0.995. Probability strictly between 0.04615 and 0.04768.
+Ten intervals covered 0.995 to 1. Probability below 0.0495 throughout.
+All corresponding probability enclosures overlap.

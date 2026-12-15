@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [A direct six-test check / 六项检验的直接核验](statistics/gaussian-simes/notebook/975/975-angular-audit.md)**
+
+For one family of two independent singular triples at level 5%, angular integration gives a rejection probability below 0.0495 as the largest absolute correlation runs from 0.995 to 1.\
+在一族由两个独立奇异三元组构成的六项检验中，最大相关绝对值从 0.995 遍历至 1。显著性水平取 5% 时，角度积分给出拒绝概率小于 0.0495。
+
 **001 · [Triples up to 0.995 / 三元组相关绝对值可至 0.995](statistics/gaussian-simes/notebook/968-974/974-large-guide.md)**
 
 At levels up to 5%, the draft extends the equal-weight result to independent Gaussian triples with absolute correlations up to 0.995. The proof pairs two directions of the most correlated pair. A separate bound permits limited dependence between groups.\

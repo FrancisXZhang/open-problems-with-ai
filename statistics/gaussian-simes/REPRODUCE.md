@@ -173,6 +173,9 @@ For [Notes 961–967](notebook/961-967/967-full-guide.md), the [eleventh script]
 For [Notes 968–974](notebook/968-974/974-large-guide.md), the [twelfth script](notebook/checks/check_large_triples.py) checks the loss bounds and five cases for triples whose largest absolute correlation lies between 0.5 and 0.995. The integrals use two lower sums with 120 and 193 panels. See the [bounds](notebook/968-974/972-large-checks.md) and [output](notebook/results/large-triples-checks.txt).\
 对[第 968 至 974 篇](notebook/968-974/974-large-guide.md)，[第十二个脚本](notebook/checks/check_large_triples.py)核验最大相关绝对值在 0.5 与 0.995 之间的三元组的损失界和五种情形。积分用 120 段和 193 段的两套下和。见[估计](notebook/968-974/972-large-checks.md)与[输出](notebook/results/large-triples-checks.txt)。
 
+[Note 975](notebook/975/975-angular-audit.md) checks six tests directly by angular integration. The [thirteenth script](notebook/checks/audit_polar_pair.py) uses 128-bit Arb and two angular subdivisions. See the [output](notebook/results/polar-pair-checks.txt).\
+[第 975 篇](notebook/975/975-angular-audit.md)直接对六项检验做角度积分。[第十三个脚本](notebook/checks/audit_polar_pair.py)采用 128 位 Arb 和两套角度分割。见[输出](notebook/results/polar-pair-checks.txt)。
+
 ## Projection and correlation graphs / 中心投影与相关图
 
 Use Python 3.10 or later and python-flint 0.9.0. Run from this directory with assertions enabled.\
@@ -921,5 +924,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 196 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 196 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 197 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 197 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
