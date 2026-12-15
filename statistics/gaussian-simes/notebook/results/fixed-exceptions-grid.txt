@@ -1,0 +1,10 @@
+denominator 20 X mass 8 exterior masses (2, 1, 1, 3, 2) class masses (3, 4, 2)
+exterior tuples 248832 representative choices counted with tuples 995328
+cuts original > collapsed 160552 original < collapsed 137229 equal 697547
+within-class range <= 1, comparisons 32448 losses 0
+range 2, losses 895 first (p, rep, original cut, collapsed cut, added) ((2, 4, 7, 9, 10), (4, 9, 10), 20, 17, 1)
+range <= 1, first gain (p, rep, original cut, collapsed cut) ((3, 4, 9, 9, 10), (3, 9, 10), 17, 20)
+pair bounds checked 24356 three active classes 8092
+failures if the triple remainder is omitted 264
+first (p, rep, excess, pair bound) ((1, 1, 1, 1, 1), (1, 1, 1), -2, -3)
+OK

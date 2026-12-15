@@ -212,6 +212,20 @@ For [Notes 1035–1039](notebook/1035-1039/1039-joint-guide.md), the [twenty-fou
 For [Notes 1040–1045](notebook/1040-1045/1045-transition-guide.md), the [twenty-fifth script](notebook/checks/check_critical_kernel.py) uses a direct integral and an independent series with 192-bit Arb to enclose the crossover on the critical line. See the [output](notebook/results/critical-kernel-checks.txt).\
 对[第 1040 至 1045 篇](notebook/1040-1045/1045-transition-guide.md)，[第二十五个脚本](notebook/checks/check_critical_kernel.py)以 192 位 Arb 用直接积分和独立级数分别包围临界线上的分界点。见[输出](notebook/results/critical-kernel-checks.txt)。
 
+## A fixed number of exceptions / 固定个数的例外项
+
+[Notes 1143–1156](notebook/1143-1156/1156-exceptions-guide.md) include [24 real-algebra checks](notebook/fixed-exceptions.smt2) and [exact finite tests](notebook/checks/check_fixed_exceptions.py). Use Python 3.10 or later and Z3 on the executable path in statistics/gaussian-simes.\
+[第 1143 至 1156 篇](notebook/1143-1156/1156-exceptions-guide.md)附有 [24 条实代数核验](notebook/fixed-exceptions.smt2)和[有限样例的精确检查](notebook/checks/check_fixed_exceptions.py)。在 statistics/gaussian-simes 目录用 Python 3.10 或以上，确保能直接运行 Z3。
+
+~~~sh
+python3 -B replay.py --fixed-exceptions
+~~~
+
+[Z3 output / Z3 输出](notebook/results/fixed-exceptions-checks.txt) · [Grid output / 网格输出](notebook/results/fixed-exceptions-grid.txt)
+
+The checks cover selected steps. The probability arguments and limiting estimates still need independent review.\
+核验覆盖部分步骤。概率推导及渐近估计仍待独立复核。
+
 ## Two concentrated groups under one condition / 两个集中组的统一条件
 
 [Notes 1133–1142](notebook/1133-1142/1142-shared-guide.md) include [24 real-algebra checks](notebook/shared-strips.smt2) and [exact finite tests](notebook/checks/check_shared_strips.py). Use Python 3.10 or later and Z3 on the executable path in statistics/gaussian-simes.\
@@ -1100,5 +1114,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 237 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 237 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 239 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 239 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

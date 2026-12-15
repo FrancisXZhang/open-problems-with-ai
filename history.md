@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [A fixed number of exceptions / 固定个数的例外项](statistics/gaussian-simes/notebook/1143-1156/1156-exceptions-guide.md)**
+
+For any fixed number of exceptions, the proof draft allows those directions to be arbitrary. The remaining tests must be sufficiently concentrated and, in the equal-weight version, sufficiently numerous. Both thresholds depend on the number of exceptions and remain unquantified.\
+对任意预先固定的例外项数，证明草稿允许这些方向任意。其余检验须充分集中，等权情形还要求项数充分多。两项门槛都依赖例外个数，均未量化。
+
 **001 · [Two concentrated groups at all weights and levels / 两个集中组的任意权重和全部水平](statistics/gaussian-simes/notebook/1133-1142/1142-shared-guide.md)**
 
 The new draft handles the simultaneous limit of one group weight tending to zero and the level tending to one. A single within-group condition now covers all weights and levels. Its numerical threshold is unknown. The analytic proof awaits independent review.\
