@@ -128,6 +128,9 @@ The [signed spectral bound](notebook/882-888/888-signed-guide.md) adds [series](
 For the [uniform radius](notebook/889-896/896-uniform-guide.md), the same command runs the [three-color checks](notebook/checks/audit_three_colors.py) and compares the [output](notebook/results/three-colors-audit.txt). These tests cover threshold partitions, colored maps, cycle probabilities and selected moments.\
 对于[统一半径](notebook/889-896/896-uniform-guide.md)，同一命令运行[三色核验](notebook/checks/audit_three_colors.py)，比对[记录](notebook/results/three-colors-audit.txt)。检查范围包括门槛划分、染色映射、环的概率及若干矩。
 
+The [conditional triple bound](notebook/897-903/903-ratio-guide.md) uses the same command for [finite checks](notebook/checks/audit_triple_ratio.py) of the identities, derivatives and the 5% example. See the [output](notebook/results/triple-ratio-audit.txt).\
+[三元组条件份额界](notebook/897-903/903-ratio-guide.md)使用同一命令[核验](notebook/checks/audit_triple_ratio.py)有限个恒等式、导数系数和 5% 算例，见[记录](notebook/results/triple-ratio-audit.txt)。
+
 ## Projection and correlation graphs / 中心投影与相关图
 
 Use Python 3.10 or later and python-flint 0.9.0. Run from this directory with assertions enabled.\
@@ -876,5 +879,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 183 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 183 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 184 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 184 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

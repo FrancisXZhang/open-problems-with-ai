@@ -1,0 +1,4 @@
+Direct subset decisions: 36504 conditional share identities: 1521
+Derivative coefficients, including both endpoints: 4040
+Forcing thresholds in equal-mass configurations: 1782
+Five-percent example: conditional deficit / mass strictly below -1/1000000

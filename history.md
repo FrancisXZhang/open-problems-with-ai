@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Conditional shares for triples / 三元组条件份额](statistics/gaussian-simes/notebook/897-903/903-ratio-guide.md)**
+
+In a Gaussian triple with common correlation $-r$, the draft gives a sharp cutoff of $r=1/3$ for the conditional share bound. It proves the Simes inequality for independent groups in that range. At $r=1/2$ a 5% example separates conditional failure from unconditional rejection control.\
+在相关均为 $-r$ 的高斯三元组中，草稿得到条件份额界的精确临界值 $r=1/3$，并证明范围内多个独立组的 Simes 不等式。$r=1/2$ 时的 5% 算例说明条件界失效仍能与无条件误报受控并存。
+
 **001 · [One radius for all weights / 全部权重共用半径](statistics/gaussian-simes/notebook/889-896/896-uniform-guide.md)**
 
 A three-color representation of two nested thresholds gives the star margin and the signed error estimate a common scale. The draft obtains an explicit radius of $2^{-615}$ for all dimensions, levels and positive weights. The radius is extremely small and the proof awaits independent review.\
