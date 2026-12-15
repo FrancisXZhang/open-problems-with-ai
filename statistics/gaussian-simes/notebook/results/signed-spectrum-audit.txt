@@ -1,0 +1,4 @@
+Two derivatives, stars, triangles and ordered edge pairs 804 121 111 5004
+Bernoulli inclusion profiles 81
+Outside grid comparisons and retained cases 48000 39302
+Finite checks passed. Analytic estimates require separate review.

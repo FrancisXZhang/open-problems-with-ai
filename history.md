@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Two criteria for unequal weights / 不等权检验的两个判据](statistics/gaussian-simes/notebook/853-861/861-signed-guide.md)**
+
+A weighted spectral bound preserves correlation signs at every level. A separate row sum criterion is uniform in the weights and dimension up to any prescribed level below 1. Both bounds are very small and await independent review.\
+加权谱条件在所有水平下保留相关符号。另一个行和条件对任意预定的小于 1 的水平上限，统一覆盖所有权重与维数。两个范围都很小，待独立复核。
+
 **001 · [Weighted operator norm / 加权算子范数](statistics/gaussian-simes/notebook/847-852/852-operator-guide.md)**
 
 The all-level draft allows unequal weights and a growing sum of squared correlations. It needs a very small operator norm after taking absolute values and applying logarithmic weights. Independent review is pending.\

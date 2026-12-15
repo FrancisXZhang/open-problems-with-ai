@@ -107,6 +107,7 @@ FOREST = [
     ('audit_conditional_obstruction.py', 'conditional-obstruction-audit.txt'),
     ('audit_shared_contrasts.py', 'shared-contrasts-audit.txt'),
     ('audit_weighted_operator.py', 'weighted-operator-audit.txt'),
+    ('audit_signed_spectrum.py', 'signed-spectrum-audit.txt'),
 ]
 PROJECTION_GRAPH = [
     ('check_projection_graph.py', 'projection-graph-checks.txt'),
