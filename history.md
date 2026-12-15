@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Approximate equality / 近似等号](statistics/gaussian-simes/notebook/737-743/743-coupling-guide.md)**
+
+The draft compares both decisions on one Gaussian sample. It bounds the probability of disagreement at any given level in terms of the rank and a weighted pair statistic. This leaves the sign open. Independent review is pending.\
+草稿在同一高斯样本上比较两次检验，用秩和一个加权成对平均量控制任意给定水平上判定不同的概率。误差符号仍未确定。证明待独立复核。
+
 **001 · [Nearly parallel directions / 相近方向](statistics/gaussian-simes/notebook/726-736/736-sphere-guide.md)**
 
 The draft gives a small-height limit and an example where every orthogonal projection retaining at least two but fewer than all dimensions increases the auxiliary ratio. A separate argument improves the error bound for a class of finite correlation matrices. Independent review is pending.\

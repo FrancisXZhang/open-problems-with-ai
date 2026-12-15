@@ -71,6 +71,9 @@ The [projection checks](notebook/checks/audit_projection_cost.py) test prefix co
 The [sphere checks](notebook/checks/audit_sphere.py) compare two Gaussian integral formulas and test counts for the grouping and mass estimates. See the [log](notebook/results/sphere-audit.txt) and [scope](notebook/726-736/736-sphere-guide.md).\
 同一命令运行[球面方向核验](notebook/checks/audit_sphere.py)，比较两个高斯积分公式，核对分组及质量估计中的计数。参见[记录](notebook/results/sphere-audit.txt)和[核验范围](notebook/726-736/736-sphere-guide.md)。
 
+The [coupling checks](notebook/checks/audit_transfer.py) test subset changes, shifts in Gaussian tails and radial thresholds. See the [log](notebook/results/transfer-audit.txt) and [scope](notebook/737-743/743-coupling-guide.md).\
+同一命令运行[耦合核验](notebook/checks/audit_transfer.py)，检查子集变化、正态尾移动和临界半径。参见[记录](notebook/results/transfer-audit.txt)和[核验范围](notebook/737-743/743-coupling-guide.md)。
+
 ## Projection and correlation graphs / 中心投影与相关图
 
 Use Python 3.10 or later and python-flint 0.9.0. Run from this directory with assertions enabled.\
@@ -819,5 +822,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 162 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 162 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 163 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 163 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

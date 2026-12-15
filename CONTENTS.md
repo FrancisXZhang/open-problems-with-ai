@@ -21,6 +21,8 @@ The [drafts](statistics/gaussian-simes/) await independent review. The drafts co
 | [Unequal groups / 不等组重](statistics/gaussian-simes/notebook/277-282/) | $m\le\alpha^{-L}$, fixed / 固定 $L\ge1$ | Row and eigenvalue bounds after merging / 合并后须满足行与谱条件 |
 | [Local weight / 邻域总权重](statistics/gaussian-simes/notebook/262-267/267-two-pass.md) | Any finite $m$ / 任意有限项数 | $\min_i\sum_{j:\sqrt{1-\rho_{ij}^2}\le10^{-4}} 1\ge m\alpha^{19/20}$ |
 
+[Approximate equality / 近似等号](statistics/gaussian-simes/notebook/737-743/743-coupling-guide.md) · At fixed rank, a single pair statistic controls the distance from equality across all levels and all finite table sizes. 固定秩时，一个成对平均量能控制所有显著性水平和任意有限表长下的等号误差。
+
 [Nearly parallel directions / 相近方向](statistics/gaussian-simes/notebook/726-736/736-sphere-guide.md) · A pair integral explains how closely spaced directions affect the auxiliary ratio. A separate estimate restricts possible violations in finite block models. 二元积分给出相近方向对辅助比值的影响。另有直接限制有限分块模型可能反例的估计。
 
 [Adjacent dimensions / 相邻维数](statistics/gaussian-simes/notebook/718-725/725-rank-guide.md) · At fixed positive parameters, the difference between the auxiliary minima in dimensions $r-1$ and $r$ is $o(1/r)$. 固定正参数时，相邻维数的辅助最小值之差为 $o(1/r)$。

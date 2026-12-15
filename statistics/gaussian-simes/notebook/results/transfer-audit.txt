@@ -1,0 +1,6 @@
+Exact dyadic prefixes 6561
+Gaussian interval covariances 15
+Gaussian displacement grid, total and positive shifts at u=1 39284 240
+Exact successful sets, total and low charge 130400 14082
+Exact heavy-set grid, total and the two directions 30375 428 2046
+Radial grid, total, comparison radii, high thresholds 4010 2518 1492

@@ -93,6 +93,7 @@ FOREST = [
     ('audit_finite_directions.py', 'finite-directions-audit.txt'),
     ('audit_projection_cost.py', 'projection-cost-audit.txt'),
     ('audit_sphere.py', 'sphere-audit.txt'),
+    ('audit_transfer.py', 'transfer-audit.txt'),
 ]
 PROJECTION_GRAPH = [
     ('check_projection_graph.py', 'projection-graph-checks.txt'),
