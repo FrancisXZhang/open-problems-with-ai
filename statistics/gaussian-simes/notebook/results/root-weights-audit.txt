@@ -1,0 +1,3 @@
+Exact random maps, weighted root bins, moment recursions 5361 47 28
+Exact exterior samples, conditional prefixes, marginal TV bounds 32365 3336 13
+Exact exponent comparisons 8982

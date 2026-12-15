@@ -80,6 +80,9 @@ The [insertion](notebook/checks/audit_forced.py) and [mixed derivative](notebook
 The [subset check](notebook/checks/audit_star_subsets.py) also compares the two Gaussian integrals in the [extension](notebook/762-769/769-star-extension.md). See the [log](notebook/results/star-subsets-audit.txt).\
 同一命令运行[子集检查](notebook/checks/audit_star_subsets.py)，并比较[扩展证明](notebook/762-769/769-star-extension.md)中两种形式的高斯积分。参见[输出](notebook/results/star-subsets-audit.txt)。
 
+The [mass and coupling check](notebook/checks/audit_root_weights.py) uses the same command. Its [log](notebook/results/root-weights-audit.txt) covers the finite identities in the [unequal weight extension](notebook/770-777/777-star-guide.md).\
+同一命令运行[质量与耦合核验](notebook/checks/audit_root_weights.py)，[记录](notebook/results/root-weights-audit.txt)覆盖[不等权扩展](notebook/770-777/777-star-guide.md)中的有限恒等式。
+
 ## Projection and correlation graphs / 中心投影与相关图
 
 Use Python 3.10 or later and python-flint 0.9.0. Run from this directory with assertions enabled.\
@@ -828,5 +831,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 166 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 166 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 167 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 167 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
