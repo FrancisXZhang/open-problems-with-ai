@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Concentrated groups at small levels / 低水平下的集中组](statistics/gaussian-simes/notebook/1098-1107/1107-low-group-guide.md)**
+
+With group weights bounded below, one within-group condition covers all sufficiently small levels with arbitrary cross-correlations. Under a separation condition the number of groups can grow. These drafts give no numerical level cutoff. Z3 checks 21 polynomial implications. The probability arguments await independent review.\
+固定各组权重的正下限后，同一个组内条件覆盖所有充分小的水平，跨组相关任意。在分离条件下，组数也可以增长。草稿没有算出具体水平起点。Z3 核验了 21 条多项式推论，概率论证仍待独立复核。
+
 **001 · [Unscaled group means / 保留组均值的原始方差](statistics/gaussian-simes/notebook/1093-1097/1097-means-guide.md)**
 
 The two-group draft permits arbitrary cross-correlations under strong within-group conditions. Two programs check all 52 parameter choices. A separate extension to more groups uses a finite-dimensional result with its equality cases. The arguments await independent review.\
