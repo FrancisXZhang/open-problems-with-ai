@@ -1,0 +1,8 @@
+50000 100000 intervals by depth [(5, 149), (6, 322), (7, 40)] lower bound 113688858
+100000 300000 intervals by depth [(2, 29), (3, 190), (4, 122), (5, 44)] lower bound 1056900631
+300000 600000 intervals by depth [(1, 56), (2, 128)] lower bound 8281907026
+600000 900000 intervals by depth [(1, 42), (2, 156)] lower bound 2576010412
+900000 990000 intervals by depth [(2, 57), (3, 26), (4, 8)] lower bound 1623600361
+990000 999900 intervals by depth [(4, 13), (5, 20), (6, 19), (7, 17), (8, 20), (9, 17), (10, 18), (11, 8)] lower bound 132994513
+squared norm at most 81 / 100 degrees 48
+intervals 1501 minimum per squared Frobenius norm 113688858 of 100000000000000

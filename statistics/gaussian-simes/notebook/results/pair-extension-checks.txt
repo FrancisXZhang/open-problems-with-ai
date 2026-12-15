@@ -1,0 +1,11 @@
+50000 100000 q 992000 degree 400 blocks 27 levels by depth [(0, 209)] prefix 1878225340 extension 94140728
+100000 300000 q 992000 degree 400 blocks 72 levels by depth [(0, 715)] prefix 3345253555 extension 170993343
+300000 530000 q 992000 degree 400 blocks 72 levels by depth [(0, 719)] prefix 7933699550 extension 461987518
+530000 620000 q 993000 degree 445 blocks 30 levels by depth [(0, 300)] prefix 10945534641 extension 1160440960
+620000 730000 q 995000 degree 575 blocks 34 levels by depth [(0, 334)] prefix 9230603807 extension 289613815
+730000 840000 q 996000 degree 680 blocks 36 levels by depth [(0, 355)] prefix 8653725685 extension 372083405
+840000 970000 q 996500 degree 810 blocks 39 levels by depth [(0, 366)] prefix 8064393638 extension 729707721
+970000 990000 q 996000 degree 690 blocks 18 levels by depth [(0, 59)] prefix 3336068225 extension 596533984
+990000 999900 q 996000 degree 690 blocks 73 levels by depth [(0, 150)] prefix 33065181 extension 4392514
+intervals 3207 minimum 4392514 of 1099511627776
+strict lower bound above 1e-6 + 1e-4 sqrt(6 alpha (1-alpha)) on each interval

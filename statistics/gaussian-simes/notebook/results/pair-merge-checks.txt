@@ -1,0 +1,2 @@
+double mass terms 13 intervals 116 maximum depth 13
+lower bound after division by squared projection in trillionths 11266796

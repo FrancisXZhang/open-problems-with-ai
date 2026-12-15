@@ -1,0 +1,3 @@
+rank-one pairs, squared norm at most 49/50 degree 284
+levels 50000 999900 of 1000000 intervals 1149 by depth [(8, 75), (9, 158), (10, 196), (11, 237), (12, 270), (13, 205), (14, 4), (15, 4)]
+minimum normalized bound 5784926 of 1099511627776

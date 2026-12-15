@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Two pairs of Gaussian tests / 两对高斯检验](statistics/gaussian-simes/notebook/1196-1205/1205-pairs-guide.md)**
+
+For four tests independent within each pair, the new all-level draft covers a largest cross singular value up to $0.9$ or a product of singular values up to $10^{-4}$. It includes rank-one cross-correlation at the singular boundary. The proofs and interval programs await independent review.\
+四项等权、每对内部独立时，新的全水平草稿给出两条充分条件。组间最大奇异值至多 $0.9$，或两个奇异值的乘积至多 $10^{-4}$。包含秩一组间相关抵达奇异边界的情形。证明及区间程序待独立复核。
+
 **001 · [Three independent tests and an arbitrary fourth / 三个独立检验加任意第四项](statistics/gaussian-simes/notebook/1188-1195/1195-star-guide.md)**
 
 The all-level draft now allows any fourth direction when the first three tests are independent. The proof uses a Bernstein recurrence, a comparison along one correlation and a separate argument near exact copies. A perturbation bound also permits three pairwise absolute correlations up to $10^{-10}$ within a triple. Independent review is pending.\

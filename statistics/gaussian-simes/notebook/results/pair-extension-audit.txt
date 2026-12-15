@@ -1,0 +1,9 @@
+mixed differences 400 diagonal disjointness passed
+reconstructed acceptance indicators 625 125
+nonzero row classes 6 tensor entries 256
+coefficients by edge counts 1495
+rational conditional covariance and mean checks 108
+merge and perturbation constants passed
+ordered recurrences 24 final pairs of counts 5744
+full spectral sums on four intervals, ordered entries 161680
+OK
