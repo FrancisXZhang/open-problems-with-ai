@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Nearly equal singular values / 两个相近的奇异值](statistics/gaussian-simes/notebook/1206-1208/1208-rotations-guide.md)**
+
+A cosine expansion handles all rotations for two pairs with equal cross singular values up to $0.98$. The draft also gives a small explicit allowance for unequal singular values. Independent review is pending.\
+在两对检验中，若每对内部独立且两个组间奇异值相等，余弦展开可处理到 $0.98$，覆盖所有相对旋转。草稿也给出允许两个奇异值略有差距的显式条件。待独立复核。
+
 **001 · [Two pairs of Gaussian tests / 两对高斯检验](statistics/gaussian-simes/notebook/1196-1205/1205-pairs-guide.md)**
 
 For four tests independent within each pair, the new all-level draft covers a largest cross singular value up to $0.9$ or a product of singular values up to $10^{-4}$. It includes rank-one cross-correlation at the singular boundary. The proofs and interval programs await independent review.\

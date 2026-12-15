@@ -212,6 +212,20 @@ For [Notes 1035–1039](notebook/1035-1039/1039-joint-guide.md), the [twenty-fou
 For [Notes 1040–1045](notebook/1040-1045/1045-transition-guide.md), the [twenty-fifth script](notebook/checks/check_critical_kernel.py) uses a direct integral and an independent series with 192-bit Arb to enclose the crossover on the critical line. See the [output](notebook/results/critical-kernel-checks.txt).\
 对[第 1040 至 1045 篇](notebook/1040-1045/1045-transition-guide.md)，[第二十五个脚本](notebook/checks/check_critical_kernel.py)以 192 位 Arb 用直接积分和独立级数分别包围临界线上的分界点。见[输出](notebook/results/critical-kernel-checks.txt)。
 
+## Nearly equal singular values / 两个相近的奇异值
+
+For [Notes 1206–1208](notebook/1206-1208/1208-rotations-guide.md), use the same dependencies as the two-pair check below on a system supporting fork. Run from statistics/gaussian-simes.\
+[第 1206 至 1208 篇](notebook/1206-1208/1208-rotations-guide.md)使用下方两对检验核验所需的依赖，并要求系统支持 fork。在 statistics/gaussian-simes 目录运行。
+
+~~~sh
+python3 -B replay.py --pair-rotations
+~~~
+
+| Check / 核验 | Output / 输出 |
+| --- | --- |
+| [Rotation formula / 旋转公式](notebook/checks/check_pair_rotations.py) · [C++](notebook/checks/pair_rotations.cpp) | [Interval bounds / 区间界](notebook/results/pair-rotation-checks.txt) |
+| [Coefficient comparisons / 系数比较](notebook/checks/audit_pair_rotations.py) | [Finite checks / 有限核对](notebook/results/pair-rotation-audit.txt) |
+
 ## Two pairs of Gaussian tests / 两对高斯检验
 
 [Notes 1196–1205](notebook/1196-1205/1205-pairs-guide.md) use Python 3.10 or later, python-flint 0.9.0 and a GNU C++17 compiler supporting signed 128-bit integers. Run from statistics/gaussian-simes. The integer recurrences build in a temporary directory. Two longer checks use up to six workers by default. Set SIME_WORKERS=1 to run them serially. Allow several minutes or more.\
@@ -1205,5 +1219,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 258 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 258 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 260 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 260 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

@@ -1,0 +1,4 @@
+mode weights and normalization 4514
+angle expansion versus edge counts 920
+finite recurrence checks 4
+OK

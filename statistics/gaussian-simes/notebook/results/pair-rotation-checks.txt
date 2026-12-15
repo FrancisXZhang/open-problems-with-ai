@@ -1,0 +1,10 @@
+degree 192 q 2401/2500
+50000 100000 by depth [(0, 93), (1, 148)] minimum 1429105430
+100000 300000 by depth [(0, 119), (1, 208)] minimum 1822853128
+300000 700000 by depth [(0, 108), (1, 118)] minimum 2736655473
+700000 950000 by depth [(0, 97)] minimum 16855508445
+950000 990000 by depth [(0, 27)] minimum 1425982413
+990000 999000 by depth [(0, 16), (1, 5), (2, 6)] minimum 318043648
+999000 999900 by depth [(0, 3), (1, 7), (2, 8), (3, 7), (4, 8), (5, 4)] minimum 62104774
+intervals 982 minimum 62104774 of 1099511627776
+normalized lower bound exceeds 1e-6 + sqrt(6 alpha (1-alpha))/500
