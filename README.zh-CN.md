@@ -35,6 +35,28 @@ Simes 检验把三个双侧 p 值合成一个。**在全部显著性水平下都
 
 </details>
 
+### 三项检验与已有结果的比较
+
+[Wentao Meng 的预印本第 6 页](https://hexagonmath.org/pdf/2612.00070v1#page=6)按三个零假设中有几个成立，把问题分成四种情况。只有当三个零假设都成立时，才需要三项双侧高斯 Simes 不等式。这正是本稿定理 1 研究的情形。
+
+**若两份论证都成立**，在这个双侧高斯模型下，无论三个零假设中有几个成立，Benjamini–Hochberg（BH）程序的错误发现率都不会超过预先选定的水平 $q$，对每个 $0<q<1$ 都成立。[查看逐项推导和适用范围](statistics/gaussian-simes/REFERENCES.zh-CN.md#与推论-4-的关系)
+
+<details>
+<summary>展开六项工作的对比表</summary>
+
+| 来源 | 依赖条件与显著性水平 |
+| --- | --- |
+| [Simes，1986](https://doi.org/10.1093/biomet/73.3.751) | 独立均匀 p 值，任意项数，全部水平下取等号。 |
+| [Sarkar，1998](https://doi.org/10.1214/aos/1028144846) | 满足多元二阶全正性（MTP₂）等条件时，全部水平成立。 |
+| [Xianyang Zhang，2026 年 11 月](https://arxiv.org/pdf/2611.02513v1#page=7) | 三项任意相关，水平充分小时成立，另覆盖 5% 附近的一个显式区间。 |
+| [Yolanda101，2026 年 12 月 2 日](https://github.com/Yolanda101/gaussian-simes-research/tree/20ef4395efcd83a166a5c06e01b1e5bb8d5c6086) | 若干三项相关结构覆盖全部水平。任意三项相关矩阵共享一个接近 1 的区间。 |
+| [Tan 等，2026 年 12 月 14 日](https://github.com/mrzhsz3210/gaussian-bh-research/blob/v1.4.0/certificates/dawn/twoside/three.md) | 三项任意相关，水平不超过 10%。还允许非零均值。 |
+| [本项目三项证明草稿，2026 年 12 月 14 日](https://github.com/FrancisXZhang/open-problems-with-ai/blob/cb766f5f45a632949e246ac54b680e65661a04c2/statistics/gaussian-simes/notebook/573-576/573-three-levels.md) | 全局零假设下，三项双侧高斯检验、任意相关矩阵、全部水平，含奇异矩阵与等号条件。 |
+
+2026 年 12 月 15 日整理。表中包含预印本和工作稿。完整论证仍待独立复核，列出的日期不用于判定优先权。
+
+</details>
+
 ### 分工与署名
 
 我选择问题并确定这次个人探索的方向。推导、论文撰写、编程和初步核验由 OpenAI Codex 完成。[相关工作](statistics/gaussian-simes/REFERENCES.zh-CN.md)列出了与其他研究重叠的部分。我不主张学术优先权。
