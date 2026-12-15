@@ -7,6 +7,7 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [718–725](718-725/725-rank-guide.md) | Finite support at fixed dimension and the cost of removing one dimension / 固定维数的有限支撑及降一维的代价 |
 | [705–717](705-717/717-finite-guide.md) | Unit lines, finite minimizers after perturbation and correlation derivatives / 单位直线、修正后的有限最小元与相关导数 |
 | [699–704](699-704/) | Gaussian shifts, score gradients and a matrix constraint / 高斯平移、分数梯度和矩阵约束 |
 | [690–698](690-698/) | Dimension of the unit directions and the conditional p-value distribution / 单位方向的维数和条件 p 值分布 |

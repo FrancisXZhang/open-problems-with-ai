@@ -23,6 +23,8 @@ $$
 | [Unequal groups / 不等组重](notebook/277-282/) | $m\le\alpha^{-L}$, fixed / 固定 $L\ge1$ | Row and eigenvalue bounds after merging / 合并后须满足行与谱条件 |
 | [Local weight / 邻域总权重](notebook/262-267/267-two-pass.md) | Any finite $m$ / 任意有限项数 | $\min_i\sum_{j:\sqrt{1-\rho_{ij}^2}\le10^{-4}} 1\ge m\alpha^{19/20}$ |
 
+[Adjacent dimensions / 相邻维数](notebook/718-725/725-rank-guide.md) · At fixed positive parameters, the difference between the auxiliary minima in dimensions $r-1$ and $r$ is $o(1/r)$. 固定正参数时，相邻维数的辅助最小值之差为 $o(1/r)$。
+
 [Finite auxiliary models / 有限辅助模型](notebook/705-717/717-finite-guide.md) · A small change to the auxiliary objective forces finite support. The bound grows as the change vanishes. 对辅助目标作小幅修正后，最小元必有有限支撑。修正量趋零时，方向数上界会增长。
 
 [Interior directions / 内部方向](notebook/699-704/704-projected-kernel.md) · A positive semidefinite matrix constraint for the directions with private noise in the selected auxiliary model. 所选辅助模型中，保留私有噪声的方向必须满足一个矩阵半正定条件。

@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Adjacent dimensions / 相邻维数](statistics/gaussian-simes/notebook/718-725/725-rank-guide.md)**
+
+At fixed dimension, the draft obtains finite support from weight variations alone. It then bounds the change of the auxiliary minimum when the dimension drops by one. The bound leaves room for a positive difference. Independent review is pending.\
+固定维数时，草稿只用权重变化就推出有限支撑。随后估计降一维对辅助最小值的影响。上界仍允许严格正的差，证明待独立复核。
+
 **001 · [Finite auxiliary models / 有限辅助模型](statistics/gaussian-simes/notebook/705-717/717-finite-guide.md)**
 
 Under the counterexample hypothesis, a small reward for atoms gives finite auxiliary minimizers. The draft derives weight and correlation constraints, including a contribution from ties. The bound on the number of directions depends on the perturbation. The general conjecture remains open here, and the proof awaits independent review.\

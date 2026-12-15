@@ -65,6 +65,9 @@ The [interval checks](notebook/checks/audit_cut_moments.py) for [676–689](note
 The [finite model checks](notebook/checks/audit_finite_directions.py) cover the reward, prefix identities, two-test acceptance and a numerical comparison of two ways to compute a correlation derivative. See the [log](notebook/results/finite-directions-audit.txt) and [scope](notebook/705-717/717-finite-guide.md).\
 同一命令运行[有限模型核验](notebook/checks/audit_finite_directions.py)，包括奖励、前缀恒等式、两项接受判定和相关导数的两路数值比较。参见[记录](notebook/results/finite-directions-audit.txt)和[核验范围](notebook/705-717/717-finite-guide.md)。
 
+The [projection checks](notebook/checks/audit_projection_cost.py) test prefix comparisons, boundary integrals and the first derivative of the normalization step. See the [log](notebook/results/projection-cost-audit.txt) and [scope](notebook/718-725/725-rank-guide.md).\
+同一命令运行[降维核验](notebook/checks/audit_projection_cost.py)，检查前缀判定、边界积分和标准化的起点导数。参见[记录](notebook/results/projection-cost-audit.txt)和[核验范围](notebook/718-725/725-rank-guide.md)。
+
 ## Projection and correlation graphs / 中心投影与相关图
 
 Use Python 3.10 or later and python-flint 0.9.0. Run from this directory with assertions enabled.\
@@ -813,5 +816,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 160 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 160 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 161 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 161 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
