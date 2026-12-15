@@ -116,6 +116,9 @@ For the [two criteria for unequal weights](notebook/853-861/861-signed-guide.md)
 The [spectral radius draft](notebook/862-868/868-radius-guide.md) adds [exact checks](notebook/checks/audit_star_threshold.py) for moments of forced thresholds, marked paths and pivotal intervals. The same command compares the [record](notebook/results/star-threshold-audit.txt).\
 [统一谱半径草稿](notebook/862-868/868-radius-guide.md)增加强制门槛矩、路径标记与门槛跨越区间的[精确核验](notebook/checks/audit_star_threshold.py)，同一命令比较这份[记录](notebook/results/star-threshold-audit.txt)。
 
+The [all-level radius](notebook/869-873/873-all-weights-guide.md) uses [exact checks](notebook/checks/audit_normalized_threshold.py) of paths without repeated indices, a complementary threshold recursion and normalized integrals. See the [record](notebook/results/normalized-threshold-audit.txt) from the same command.\
+[全水平谱半径草稿](notebook/869-873/873-all-weights-guide.md)用[精确算法](notebook/checks/audit_normalized_threshold.py)核验无重复路径、互补门槛递推与归一化积分，见同一命令生成的[记录](notebook/results/normalized-threshold-audit.txt)。
+
 ## Projection and correlation graphs / 中心投影与相关图
 
 Use Python 3.10 or later and python-flint 0.9.0. Run from this directory with assertions enabled.\
@@ -864,5 +867,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 178 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 178 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 179 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 179 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

@@ -7,6 +7,7 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [869–873](869-873/873-all-weights-guide.md) | All levels and arbitrary weights / 全部水平与任意权重 |
 | [862–868](862-868/868-radius-guide.md) | One spectral bound for all positive weights / 一个谱界覆盖所有正权重 |
 | [853–861](853-861/861-signed-guide.md) | Two criteria for unequal weights / 不等权检验的两个判据 |
 | [847–852](847-852/852-operator-guide.md) | A weighted operator norm bound / 对数加权的算子范数判据 |

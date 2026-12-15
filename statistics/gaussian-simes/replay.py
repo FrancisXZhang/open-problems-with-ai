@@ -109,6 +109,7 @@ FOREST = [
     ('audit_weighted_operator.py', 'weighted-operator-audit.txt'),
     ('audit_signed_spectrum.py', 'signed-spectrum-audit.txt'),
     ('audit_star_threshold.py', 'star-threshold-audit.txt'),
+    ('audit_normalized_threshold.py', 'normalized-threshold-audit.txt'),
 ]
 PROJECTION_GRAPH = [
     ('check_projection_graph.py', 'projection-graph-checks.txt'),

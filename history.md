@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [All levels and weights / 全部水平与权重](statistics/gaussian-simes/notebook/869-873/873-all-weights-guide.md)**
+
+At fixed dimension, one explicit spectral radius now covers all positive weights and all levels. A separate bound uses the sum of squared weights. The constants are extremely small and independent review is pending.\
+固定项数后，同一个显式谱半径覆盖所有正权重与全部水平，另有使用权重平方和的判据。常数极小，待独立复核。
+
 **001 · [Uniform spectral radius / 统一谱半径](statistics/gaussian-simes/notebook/862-868/868-radius-guide.md)**
 
 For any prescribed upper level below 1, the draft gives a spectral bound independent of the weights and the number of tests. It allows absolute row sums to grow without bound. The radius is very small and the proof awaits independent review.\

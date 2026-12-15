@@ -25,6 +25,7 @@ $$
 | [Dependent pairs / 组间相关的成对检验](notebook/837-846/846-contrasts-guide.md) | $0<\alpha<1$, any weights / 任意正权重 | Nearly coincident pairs with weakly correlated centers and arbitrary dependence among contrasts. Includes singular matrices / 各对近重合，中心弱相关，差方向任意相关，含奇异阵 |
 | [Weighted operator norm / 加权算子范数](notebook/847-852/852-operator-guide.md) | $0<\alpha<1$, any weights / 任意正权重 | After absolute values and logarithmic weighting, operator norm off the diagonal at most $2^{-72}$ / 非对角绝对相关经对数加权后算子范数至多 $2^{-72}$ |
 | [Signed spectrum and row sums / 带符号谱与行和](notebook/853-861/861-signed-guide.md) | Any positive weights / 任意正权重 | A signed weighted norm for all levels, or an absolute row sum bound depending on the level / 带符号的加权范数覆盖全水平，另有依赖水平的绝对行和判据 |
+| [All levels and weights / 全部水平与权重](notebook/869-873/873-all-weights-guide.md) | $0<\alpha<1$, any weights / 任意正权重 | Eigenvalues within $2^{-227}(m+1)^{-3/2}$ of 1 / 特征值偏离 1 不超过所列半径 |
 | [Uniform spectral radius / 统一谱半径](notebook/862-868/868-radius-guide.md) | $0<\alpha\le\alpha_0<1$, any weights / 任意正权重 | Each eigenvalue differs from 1 by at most $2^{-199}(1-\alpha_0)^6$ / 每个特征值与 1 的距离至多为所列上界 |
 | [Growing row sums / 逐行平方和](notebook/297-300/) | $\alpha\le 1-m^{-1/1500}$ | $\max_i\sum_{j\ne i}\rho_{ij}^2\le m^{1/1500}$ |
 | [Two passes / 两轮计数](notebook/262-267/) | $m\le\alpha^{-19/20}$ | Any correlation matrix / 任意相关矩阵 |

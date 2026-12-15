@@ -1,0 +1,5 @@
+Path integrals 120
+Complement recursions, cells, strict cases 39 118908 18
+Normalized Jacobian corner comparisons 13128
+Weight and level combinations 1089
+Finite checks passed. The analytic proof requires separate review.
