@@ -8,13 +8,14 @@
 
 **双侧高斯 Simes 不等式**　[Outline / 英文提纲](preprints/001-gaussian-simes/two-passes.pdf) · [Source & build / 源码与编译](preprints/001-gaussian-simes/) · [中文证明](statistics/gaussian-simes/notebook/262-267/267-two-pass.md)
 
-The [drafts](statistics/gaussian-simes/) await independent review. The drafts cover all levels for three tests and a narrow interval near 1 for four. The row-sum result requires sufficiently large $m$. Subsequent rows require sufficiently small $\alpha$.\
+The [drafts](statistics/gaussian-simes/) await independent review. The drafts cover all levels for three tests and a narrow interval near 1 for four. The growing row sums result requires sufficiently large $m$. Subsequent rows require sufficiently small $\alpha$.\
 三项等权覆盖全部水平，四项等权覆盖靠近 1 的一小段。逐行平方和要求 $m$ 充分大，后续各行要求 $\alpha$ 充分小。草稿待独立复核，一般问题尚未解决。
 
 | Draft / 稿件 | Range / 适用范围 | Extra assumption / 附加条件 |
 | --- | --- | --- |
 | [Three tests / 三项等权](statistics/gaussian-simes/notebook/573-576/) | $m=3$, $0<\alpha<1$ | Any correlation matrix / 任意相关矩阵 |
 | [Four tests / 四项等权](statistics/gaussian-simes/notebook/577-582/) | $m=4$, $0.9999\le\alpha<1$ | Any correlation matrix / 任意相关矩阵 |
+| [Forests, chains, stars / 森林、链、星形](statistics/gaussian-simes/notebook/788-797/797-forest-guide.md) | $0<\alpha<1$, any weights / 任意正权重 | Acyclic correlation graph with absolute row sums off the diagonal at most $1/4$. Larger bounds for chains and stars / 相关图无环，非对角绝对行和至多 $1/4$。链和星形可放宽 |
 | [Growing row sums / 逐行平方和](statistics/gaussian-simes/notebook/297-300/) | $\alpha\le 1-m^{-1/1500}$ | $\max_i\sum_{j\ne i}\rho_{ij}^2\le m^{1/1500}$ |
 | [Two passes / 两轮计数](statistics/gaussian-simes/notebook/262-267/) | $m\le\alpha^{-19/20}$ | None / 无 |
 | [Local shares / 局部份额](statistics/gaussian-simes/notebook/243-separated.md) | $m\le\alpha^{-21/20}$ | $\sqrt{1-\rho_{ij}^2}\ge\alpha^{1/500}$ for $i\ne j$ |

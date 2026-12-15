@@ -1,0 +1,5 @@
+Scalar comparisons passed.
+Kernel samples (small, large, strictly negative): (170, 1224, 585)
+Boundary grids, internal moves, changed lower thresholds: (20000, 36440, 6000)
+Labelled trees, directed checks: (1441, 14070)
+Finite checks only. The proof for all inputs requires separate review.

@@ -7,6 +7,7 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [788–797](788-797/797-forest-guide.md) | All levels for a class of correlation trees / 一类树形相关的全水平判据 |
 | [778–787](778-787/787-group-guide.md) | Joint rejection probability across independent groups / 多个独立组的联合拒绝概率 |
 | [770–777](770-777/777-star-guide.md) | Comparing the new weight with the largest original weight / 新增权重与最大旧权重的比较 |
 | [762–769](762-769/769-star-extension.md) | A lower bound on the new test’s weight / 新增检验的权重下界 |

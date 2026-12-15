@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Correlation trees / 树形相关](statistics/gaussian-simes/notebook/788-797/797-forest-guide.md)**
+
+A draft for every level and arbitrary positive weights covers acyclic correlation graphs with off-diagonal absolute row sums at most $1/4$. Chains and stars admit larger bounds. Independent review is pending.\
+相关图无环且非对角绝对行和至多 $1/4$ 时，草稿覆盖全部水平及任意正权重。链和星形可放宽该界。待独立复核。
+
 **001 · [Independent groups / 多个独立组](statistics/gaussian-simes/notebook/778-787/787-group-guide.md)**
 
 At sufficiently small levels the draft bounds the combined error from interactions between groups by a multiple of the level times the sum of the individual deficits. Each group adds one Gaussian linear combination with a weight comparable to the largest. Independent review is pending.\
