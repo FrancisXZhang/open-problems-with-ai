@@ -1,0 +1,6 @@
+Boundary cells, jumps, labeled cases: 1385670 87381 4679900659
+Discrete share examples, sample rows: 196 3332
+Quadratic swap evaluations: 5670
+Signed permutations, second moments: 50360 15
+Binomial initial segments: 1260
+The continuous estimates and the uniform existence proof need review.

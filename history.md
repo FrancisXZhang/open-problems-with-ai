@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Bounded groups / 组大小有界](statistics/gaussian-simes/notebook/825-832/832-fixed-guide.md)**
+
+The draft gives a positive correlation bound depending on the maximum group size for any number of independent groups with equal weights within each group. Its proof is nonquantitative and awaits independent review.\
+任意多个独立组、每组内部等权时，草稿给出只依赖组大小上界的正相关范围。一般常数尚未数值化，待独立复核。
+
 **001 · [Unequal correlations in triples / 相关不等的三元组](statistics/gaussian-simes/notebook/818-824/824-pooled-guide.md)**
 
 Pooling six directions gives an all-level draft for independent triples with equal weights within each triple and absolute correlations at most $0.001$. A separate condition allows unequal weights. Independent review is pending.\

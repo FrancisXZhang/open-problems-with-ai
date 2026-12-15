@@ -21,6 +21,7 @@ $$
 | [Independent triples / 独立三元组](notebook/798-804/804-triangle-guide.md) | $0<\alpha<1$, any weights / 任意正权重 | Three equal correlations in $[-1/5,0]$ per triple after sign flips / 每组可调号使三条相关相同且在 $[-1/5,0]$ 内 |
 | [Equal negative correlations / 等负相关](notebook/805-817/816-equal-guide.md) | $0<\alpha<1$, any weights / 任意正权重 | Independent groups of size $n\ge3$, each with common correlation $-r$ and $0\le r\le 1/(2^{38}n+n-1)$ / 各组独立，组内相关一致 |
 | [Unequal correlations in triples / 相关不等的三元组](notebook/818-824/824-pooled-guide.md) | $0<\alpha<1$ | Independent triples with equal weights within each triple and absolute correlations up to $0.001$ / 各组独立，组内等权，另有不等权判据 |
+| [Bounded groups / 组大小有界](notebook/825-832/832-fixed-guide.md) | $0<\alpha<1$ | Independent groups of size at most $N$ with equal weights within each group and weak correlations / 组内等权，相关上限只依赖 $N$ |
 | [Growing row sums / 逐行平方和](notebook/297-300/) | $\alpha\le 1-m^{-1/1500}$ | $\max_i\sum_{j\ne i}\rho_{ij}^2\le m^{1/1500}$ |
 | [Two passes / 两轮计数](notebook/262-267/) | $m\le\alpha^{-19/20}$ | Any correlation matrix / 任意相关矩阵 |
 | [Local shares / 局部份额](notebook/243-separated.md) | $m\le\alpha^{-21/20}$ | $\sqrt{1-\rho_{ij}^2}\ge\alpha^{1/500}$ for $i\ne j$ |
