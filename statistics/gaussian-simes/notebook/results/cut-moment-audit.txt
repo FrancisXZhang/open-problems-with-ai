@@ -1,0 +1,5 @@
+Exact inverse cuts 11200 flat at the cut 3576
+Exact expansion pairs 35128 jump comparisons 31572
+Exact cancellation comparisons 100555
+Floating one-atom moment comparisons 81 relative tolerance 1e-9
+Floating two-jump integral comparisons 36 relative tolerance 1e-11

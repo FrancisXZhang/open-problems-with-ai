@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [A gap in noise levels / 噪声间隔](statistics/gaussian-simes/notebook/676-689/688-uniform-interior-gap.md)**
+
+The draft derives a common positive lower bound for nonzero private noise standard deviations in a selected auxiliary model, even in infinite dimensions. It still allows directions with zero private noise. The general conjecture remains open here. See the [proof guide and finite checks](statistics/gaussian-simes/notebook/676-689/689-cut-moment-checks.md). Independent review is pending.\
+草稿推出所选辅助模型中非零私有噪声标准差的共同正下界，允许无限维。仍可能有私有噪声为零的方向。一般猜想尚未解决，推导待独立复核。参见[证明路线和有限核验](statistics/gaussian-simes/notebook/676-689/689-cut-moment-checks.md)。
+
 **001 · [Near the sphere / 靠近球面](statistics/gaussian-simes/notebook/671-675/)**
 
 Sharing the noise in a small group gives a necessary condition for accumulation at the unit sphere. Two explicit sequences show the scope of this exclusion. The analytic argument awaits independent review.\

@@ -89,6 +89,7 @@ FOREST = [
     ('audit_direction_score.py', 'score-audit.txt'),
     ('audit_atom_increment.py', 'atom-increment-audit.txt'),
     ('audit_margin_variation.py', 'margin-variation-audit.txt'),
+    ('audit_cut_moments.py', 'cut-moment-audit.txt'),
 ]
 PROJECTION_GRAPH = [
     ('check_projection_graph.py', 'projection-graph-checks.txt'),

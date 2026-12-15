@@ -7,6 +7,7 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [676–689](676-689/) | A uniform gap for interior directions in the selected model / 所选模型内部支撑方向与单位球面的统一间隔 |
 | [671–675](671-675/) | A concentration condition near the unit sphere / 单位球面附近的集中条件 |
 | [653–670](653-670/) | Joint second variation and an inequality for changes of weights / 联合二阶变化和重配权重的必要条件 |
 | [650–652](650-652/) | Exact insertion formula and second derivative at an atom / 新增一项的精确公式与原子处的二阶导数 |
