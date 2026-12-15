@@ -89,6 +89,9 @@ The [group check](notebook/checks/audit_group_product.py) runs with the same com
 The [bridge edge check](notebook/checks/audit_bridge_edges.py) uses the same command. It checks constants, kernel values, thresholds and regressions for the [tree criteria](notebook/788-797/797-forest-guide.md). See the [log](notebook/results/bridge-edges-audit.txt).\
 同一命令运行[桥边核验](notebook/checks/audit_bridge_edges.py)。它检查[树形相关判据](notebook/788-797/797-forest-guide.md)中的常数、核函数值、门槛和回归系数。详见[记录](notebook/results/bridge-edges-audit.txt)。
 
+The [triangle check](notebook/checks/audit_triangle_cutoff.py) uses the same command to enclose 13 [group thresholds](notebook/798-804/802-triangle-masses.md). The [log](notebook/results/triangle-cutoff-audit.txt) also records a negative local integral.\
+同一命令运行[三元组核验](notebook/checks/audit_triangle_cutoff.py)，用有理数夹住 13 个[质量门槛](notebook/798-804/802-triangle-masses.md)。[记录](notebook/results/triangle-cutoff-audit.txt)还包含一个严格为负的局部积分。
+
 ## Projection and correlation graphs / 中心投影与相关图
 
 Use Python 3.10 or later and python-flint 0.9.0. Run from this directory with assertions enabled.\
@@ -837,5 +840,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 169 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 169 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 170 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 170 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

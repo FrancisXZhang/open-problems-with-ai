@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Independent triples / 独立三元组](statistics/gaussian-simes/notebook/798-804/804-triangle-guide.md)**
+
+The draft handles equal negative correlations of magnitude at most $1/5$ within each triple for all levels and weights. A separate mass condition allows stronger correlations. Independent review is pending.\
+组内三条负相关相同且绝对值至多 $1/5$ 时，草稿覆盖所有水平和权重。另有允许更强负相关的组质量判据。待独立复核。
+
 **001 · [Correlation trees / 树形相关](statistics/gaussian-simes/notebook/788-797/797-forest-guide.md)**
 
 A draft for every level and arbitrary positive weights covers acyclic correlation graphs with off-diagonal absolute row sums at most $1/4$. Chains and stars admit larger bounds. Independent review is pending.\

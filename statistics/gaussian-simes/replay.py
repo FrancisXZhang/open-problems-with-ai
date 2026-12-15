@@ -100,6 +100,7 @@ FOREST = [
     ('audit_root_weights.py', 'root-weights-audit.txt'),
     ('audit_group_product.py', 'group-product-audit.txt'),
     ('audit_bridge_edges.py', 'bridge-edges-audit.txt'),
+    ('audit_triangle_cutoff.py', 'triangle-cutoff-audit.txt'),
 ]
 PROJECTION_GRAPH = [
     ('check_projection_graph.py', 'projection-graph-checks.txt'),
