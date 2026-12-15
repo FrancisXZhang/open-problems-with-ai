@@ -1,0 +1,11 @@
+Loss bounds in millionths 315048 19625
+Slab negative endpoint plus allocation below 0.010
+Tail ratios, weak endpoint charges and scalar cutoffs passed.
+Slab 320 weak up to 20 / 100, leaves 3 lower 77 / 100
+Slab 320 weak up to 25 / 100, leaves 3 lower 69 / 100
+Large scaled distance, lower 1.10
+Crossing grid 180 leaves 3 lower 1.10
+Slab 451 weak up to 20 / 100, leaves 3 lower 77 / 100
+Slab 451 weak up to 25 / 100, leaves 3 lower 69 / 100
+Large scaled distance, lower 1.10
+Crossing grid 257 leaves 3 lower 1.10

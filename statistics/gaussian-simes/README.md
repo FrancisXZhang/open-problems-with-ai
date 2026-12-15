@@ -10,12 +10,13 @@ $$
 \Pr\left(\exists\, k\in\{1,\ldots,m\}:\ p_{(k)}\le k\alpha/m\right)\le\alpha .
 $$
 
-**Open here / 尚未解决**　The drafts cover all levels for three tests and a narrow interval near 1 for four. The growing row sums result requires sufficiently large $m$. Subsequent rows require sufficiently small $\alpha$. Independent review is pending.\
-三项等权覆盖全部水平，四项等权覆盖靠近 1 的一小段。逐行平方和要求 $m$ 充分大，后续各行要求 $\alpha$ 充分小。草稿待独立复核，一般问题尚未解决。
+**Open here / 尚未解决**　For three tests the drafts cover all levels. For four they cover $0<\alpha\le0.05$ and $0.9999\le\alpha<1$. The growing row sums result requires sufficiently large $m$. Subsequent rows require sufficiently small $\alpha$. Independent review is pending.\
+三项等权覆盖全部水平，四项等权覆盖 $0<\alpha\le0.05$ 及 $0.9999\le\alpha<1$。逐行平方和要求 $m$ 充分大，后续各行要求 $\alpha$ 充分小。草稿待独立复核，一般问题尚未解决。
 
 | Draft / 稿件 | Range / 适用范围 | Assumption / 相关条件 |
 | --- | --- | --- |
 | [Three tests / 三项等权](notebook/573-576/) | $m=3$, $0<\alpha<1$ | Any correlation matrix / 任意相关矩阵 |
+| [Four tests up to 5% / 四项等权至 5%](notebook/1046-1062/1062-four-guide.md) | $m=4$, $0<\alpha\le0.05$ | Any correlation matrix, with equality cases / 任意相关矩阵，含等号条件 |
 | [Four tests / 四项等权](notebook/577-582/) | $m=4$, $0.9999\le\alpha<1$ | Any correlation matrix / 任意相关矩阵 |
 | [All independent Gaussian triples / 任意独立高斯三元组](notebook/976-982/982-triples-guide.md) | Equal weights, levels up to 5% / 等权，水平至 5% | Independent groups of at most three, any positive semidefinite correlation matrix in each group / 组间独立，每组至多三项，组内任意半正定相关阵 |
 | [Independent groups of bounded size / 组大小有界的独立分组](notebook/983-990/990-bounded-guide.md) | Sufficiently small levels / 充分小的水平 | Arbitrary correlations within groups, sharp asymptotic coefficient / 组内任意相关，最优渐近系数 |

@@ -1,0 +1,3 @@
+Small correlations and the extension up to 0.60 passed.
+Dyadic subdivisions 3 leaves 662 largest denominator 80 volume 43/200 lower bound 0.0001
+Dyadic subdivisions 5 leaves 636 largest denominator 80 volume 43/200 lower bound 0.0001

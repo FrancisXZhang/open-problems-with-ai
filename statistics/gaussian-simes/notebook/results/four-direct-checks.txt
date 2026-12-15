@@ -1,0 +1,4 @@
+Both merge radii and the strict comparison constants passed.
+Loss integrals on 680 intervals and analytic tail passed.
+Direct regular check. Bands 91 leaves 2408 margin above 0.18
+Direct near-one check. Leaves [53, 29, 21, 26] margin above 0.18

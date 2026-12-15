@@ -1,0 +1,5 @@
+Bound on a negative strong edge with allocations < 0.012
+Integral grid 384 leaves 6 depth 4 lower bound 1.01
+Integral grid 513 leaves 5 depth 3 lower bound 1.01
+Follower intervals 385 upper bound 0.84
+Follower intervals 565 upper bound 0.84

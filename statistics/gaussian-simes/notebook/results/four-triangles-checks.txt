@@ -1,0 +1,10 @@
+Small correlations. Gain > 1.03 and loss < 0.99 per squared correlation.
+Outside labels: 25. Full label patterns: 625. Directed transitions: 7500.
+Sorted triangle cover, subdivisions per octave 2
+Leaves by denominator [(10, 2), (20, 131), (40, 495), (80, 235), (160, 216), (320, 24)]
+Volumes with permutations 1/1000 31/250
+Strict lower bounds for triangle sums -0.0014 0.0015
+Sorted triangle cover, subdivisions per octave 3
+Leaves by denominator [(10, 2), (20, 137), (40, 455), (80, 211), (160, 188), (320, 24)]
+Volumes with permutations 1/1000 31/250
+Strict lower bounds for triangle sums -0.0014 0.0015

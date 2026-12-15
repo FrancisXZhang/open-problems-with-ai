@@ -1,0 +1,16 @@
+Grid 128 tail grid 2000 precision 120
+Loss bounds in millionths 315048 19625
+500000 600000 bands 20 leaves 259
+600000 700000 bands 20 leaves 213
+700000 800000 bands 20 leaves 289
+800000 850000 bands 10 leaves 230
+850000 900000 bands 11 leaves 755
+900000 950000 bands 10 leaves 681
+Grid 192 tail grid 1536 precision 160
+Loss bounds in millionths 315048 19625
+500000 600000 bands 20 leaves 254
+600000 700000 bands 20 leaves 210
+700000 800000 bands 20 leaves 288
+800000 850000 bands 10 leaves 228
+850000 900000 bands 11 leaves 721
+900000 950000 bands 10 leaves 666

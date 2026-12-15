@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Four Gaussian tests at levels up to 5% / 四项高斯检验在 5% 及以下](statistics/gaussian-simes/notebook/1046-1062/1062-four-guide.md)**
+
+A computer-assisted proof draft covers arbitrary correlations, including singular matrices. Equality requires that the distinct groups of identical p-values be independent. Eight scripts accompany the draft. The analytic argument awaits independent review.\
+计算机辅助证明草稿覆盖任意相关，包括奇异阵。等号恰在合并相同 p 值后各组独立时成立。附八份程序，解析论证待独立复核。
+
 **001 · [Three regimes near level one / 显著性水平接近 1 时的三个区间](statistics/gaussian-simes/notebook/1040-1045/1045-transition-guide.md)**
 
 A distributional limit gives the other two regimes under the existing growth restrictions. On the critical line, the best asymptotic coefficient can differ between the maximum-degree and row sum of squares constraints.\

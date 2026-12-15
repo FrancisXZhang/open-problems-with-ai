@@ -212,6 +212,19 @@ For [Notes 1035–1039](notebook/1035-1039/1039-joint-guide.md), the [twenty-fou
 For [Notes 1040–1045](notebook/1040-1045/1045-transition-guide.md), the [twenty-fifth script](notebook/checks/check_critical_kernel.py) uses a direct integral and an independent series with 192-bit Arb to enclose the crossover on the critical line. See the [output](notebook/results/critical-kernel-checks.txt).\
 对[第 1040 至 1045 篇](notebook/1040-1045/1045-transition-guide.md)，[第二十五个脚本](notebook/checks/check_critical_kernel.py)以 192 位 Arb 用直接积分和独立级数分别包围临界线上的分界点。见[输出](notebook/results/critical-kernel-checks.txt)。
 
+## Four tests at levels up to 5% / 四项检验在 5% 及以下
+
+[Notes 1046–1062](notebook/1046-1062/1062-four-guide.md) include eight [checks and logs](notebook/1046-1062/1061-four-review.md). Use Python 3.10 or later with assertions enabled. From statistics/gaussian-simes in a Python environment, run the following commands.\
+[第 1046 至 1062 篇](notebook/1046-1062/1062-four-guide.md)附八份[程序和日志](notebook/1046-1062/1061-four-review.md)。使用 Python 3.10 或以上，保持断言开启。请在 Python 环境中进入 statistics/gaussian-simes 目录后执行以下命令。
+
+~~~sh
+python3 -m pip install python-flint==0.9.0
+python3 -B replay.py --four-low
+~~~
+
+The direct check repeats the two-direction estimates with fresh subdivisions and evaluates Gaussian tails without the integer tables. Both versions rely on the same analytic reductions, which still await independent review.\
+直接计算版本重新分段，不调用整数尾表，复算两个方向的估计。两个版本都依赖同一数学归约，仍待独立复核。
+
 ## Projection and correlation graphs / 中心投影与相关图
 
 Use Python 3.10 or later and python-flint 0.9.0. Run from this directory with assertions enabled.\
@@ -960,5 +973,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 209 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 209 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 217 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 217 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

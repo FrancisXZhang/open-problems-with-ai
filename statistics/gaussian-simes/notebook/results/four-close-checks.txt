@@ -1,0 +1,4 @@
+Loss bounds in millionths 315048 19625
+Grid 96 normal tail resolution 2000 leaves [59, 28, 21, 25] lower bound per label 0.18
+Loss bounds in millionths 315048 19625
+Grid 151 normal tail resolution 1800 leaves [55, 28, 21, 23] lower bound per label 0.18
