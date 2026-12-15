@@ -1,0 +1,6 @@
+Center, permutation, excess and tail constants passed
+Swap identity grid points: 729
+Discrete laws with fixed outside data: 1012
+Sample rows: 11132
+Pair or full threshold ties counted by origin: 6408
+No continuous Gaussian integral is evaluated by this audit.

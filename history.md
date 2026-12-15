@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Unequal correlations in triples / 相关不等的三元组](statistics/gaussian-simes/notebook/818-824/824-pooled-guide.md)**
+
+Pooling six directions gives an all-level draft for independent triples with equal weights within each triple and absolute correlations at most $0.001$. A separate condition allows unequal weights. Independent review is pending.\
+合计六个方向后，草稿覆盖组内等权、绝对相关至多 $0.001$ 的独立三元组及所有水平。另有允许不等权的条件。待独立复核。
+
 **001 · [Equal negative correlations / 等负相关](statistics/gaussian-simes/notebook/805-817/816-equal-guide.md)**
 
 The draft covers a fixed fraction of the admissible negative correlation interval for every group size at every level, with arbitrary weights. The fraction is very small. Independent review is pending.\

@@ -102,6 +102,7 @@ FOREST = [
     ('audit_bridge_edges.py', 'bridge-edges-audit.txt'),
     ('audit_triangle_cutoff.py', 'triangle-cutoff-audit.txt'),
     ('audit_equal_signs.py', 'equal-signs-audit.txt'),
+    ('audit_pooled_triples.py', 'pooled-triples-audit.txt'),
 ]
 PROJECTION_GRAPH = [
     ('check_projection_graph.py', 'projection-graph-checks.txt'),

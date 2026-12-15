@@ -7,6 +7,7 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [818–824](818-824/824-pooled-guide.md) | Adding the six directed contributions in a triple / 合计三元组的六个有向贡献 |
 | [805–817](805-817/816-equal-guide.md) | Equal negative correlations in arbitrary group sizes / 任意大小的等负相关组 |
 | [798–804](798-804/804-triangle-guide.md) | Independent triples with equal negative correlations / 等负相关三元组的混合 |
 | [788–797](788-797/797-forest-guide.md) | All levels for a class of correlation trees / 一类树形相关的全水平判据 |
