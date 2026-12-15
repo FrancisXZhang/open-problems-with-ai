@@ -7,6 +7,7 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [1133–1142](1133-1142/1142-shared-guide.md) | Two concentrated groups at every weight and level / 两个集中组，权重与水平均任意 |
 | [1123–1132](1123-1132/1132-light-guide.md) | Two groups of arbitrary weights, including levels tending to zero / 两组权重任意，允许水平趋于零 |
 | [1116–1122](1116-1122/1122-all-groups-guide.md) | Two concentrated groups at every level, and extensions near independent groups / 两个集中组的全部水平，以及独立组附近的推广 |
 | [1108–1115](1108-1115/1115-tight-guide.md) | One bound for all levels in a neighborhood of rank one / 秩一邻域中全部显著性水平共用的相关下限 |

@@ -1,0 +1,4 @@
+single cases 1350 first failure 1350 recovery 40 shared 0 cap binds 0 exact bound 272 below one 0
+small cases 2880 first failure 2227 recovery 184 shared 2698 cap binds 1867 exact bound 29 below one 19
+large cases 2880 first failure 1636 recovery 0 shared 2592 cap binds 1820 exact bound 0 below one 2850
+uncapped failures 29 uncapped example 119/120

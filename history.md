@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Two concentrated groups at all weights and levels / 两个集中组的任意权重和全部水平](statistics/gaussian-simes/notebook/1133-1142/1142-shared-guide.md)**
+
+The new draft handles the simultaneous limit of one group weight tending to zero and the level tending to one. A single within-group condition now covers all weights and levels. Its numerical threshold is unknown. The analytic proof awaits independent review.\
+新增草稿处理一组权重趋零且水平同时趋于 1 的极限。同一个组内条件可覆盖任意权重和全部水平。相关门槛数值未知，解析证明待独立复核。
+
 **001 · [Two groups of arbitrary weights / 两组权重任意](statistics/gaussian-simes/notebook/1123-1132/1132-light-guide.md)**
 
 The draft removes the minimum group weight for two sufficiently concentrated groups at levels up to any fixed upper limit below one. The correlation threshold is unknown. Twenty-four algebra checks and finite examples cover selected steps. The proof awaits independent review.\
