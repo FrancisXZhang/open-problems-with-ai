@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Three tests and their standardized sum / 三个检验与它们的标准化和](statistics/gaussian-simes/notebook/1178-1187/1187-sum-guide.md)**
+
+For four equal weights, a neighborhood of three independent normals and their standardized sum now has an all-level draft. Two calculations check the middle range. Separately, for the initial derivative when adding a test to three independent equal masses, the squared projection can reach one. Both arguments await independent review.\
+四项等权时，三个独立正态与其标准化和附近已有全水平草稿。两种计算核验中段。另一个结果针对三个独立等质量检验新增一项时的初始导数，投影长度平方可达 1。两份推导均待独立复核。
+
 **001 · [Adding one correlated test / 加入一个相关检验](statistics/gaussian-simes/notebook/1172-1177/1177-insertion-guide.md)**
 
 For the derivative at zero added mass, the sufficient upper bound on the squared projection increases from one third to four fifths. This requires the Simes inequality for the replacement tables. Two programs verify the bounded part of the shifted normal estimate. The analytic argument awaits independent review.\

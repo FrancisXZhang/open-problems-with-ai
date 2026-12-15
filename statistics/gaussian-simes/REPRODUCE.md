@@ -212,6 +212,29 @@ For [Notes 1035–1039](notebook/1035-1039/1039-joint-guide.md), the [twenty-fou
 For [Notes 1040–1045](notebook/1040-1045/1045-transition-guide.md), the [twenty-fifth script](notebook/checks/check_critical_kernel.py) uses a direct integral and an independent series with 192-bit Arb to enclose the crossover on the critical line. See the [output](notebook/results/critical-kernel-checks.txt).\
 对[第 1040 至 1045 篇](notebook/1040-1045/1045-transition-guide.md)，[第二十五个脚本](notebook/checks/check_critical_kernel.py)以 192 位 Arb 用直接积分和独立级数分别包围临界线上的分界点。见[输出](notebook/results/critical-kernel-checks.txt)。
 
+## Three tests and their standardized sum / 三个检验与它们的标准化和
+
+[Notes 1178–1187](notebook/1178-1187/1187-sum-guide.md) include five programs. Run in statistics/gaussian-simes with Python 3.10 or later, python-flint 0.9.0 and a C++17 compiler supporting __int128. The first command checks the new estimates. The next three revisit earlier results used in the drafts.\
+[第 1178 至 1187 篇](notebook/1178-1187/1187-sum-guide.md)有五份核验程序。请在 statistics/gaussian-simes 目录使用 Python 3.10 或更高版本、python-flint 0.9.0 和支持 __int128 的 C++17 编译器。第一条命令复算本组，后三条复算本组引用的部分早期结论。
+
+~~~sh
+python3 -B replay.py --entry-strips
+python3 -B replay.py --three-all
+python3 -B replay.py --four-low
+python3 -B replay.py --four-high
+~~~
+
+| Check / 核验 | Output / 输出 |
+| --- | --- |
+| [Integer cover / 整数覆盖](notebook/checks/check_entry_strips.cpp) | [Parameter boxes / 参数盒](notebook/results/entry-strips-checks.txt) |
+| [Interval audit / 区间复算](notebook/checks/audit_entry_strips.py) | [Second cover / 第二种覆盖](notebook/results/entry-strips-audit.txt) |
+| [Finite insertion / 有限步](notebook/checks/check_finite_insertion.py) | [Constants and threshold cases / 常数与门槛组合](notebook/results/finite-insertion-checks.txt) |
+| [Four tests / 四项](notebook/checks/check_sum_four.py) | [Clipped volumes, high levels and group constants / 切割体积、高水平与组常数](notebook/results/sum-four-checks.txt) |
+| [Quadrature / 数值积分](notebook/checks/audit_sum_four.py) | [Separate middle calculation / 中段另算](notebook/results/sum-four-audit.txt) |
+
+The last two methods share the perturbation estimate and the Arb library. The explicit group tolerances use the stronger bound from clipped volumes. The analytic reductions still need independent review.\
+后两套计算共用扰动估计及 Arb。组条件的显式常数使用体积法的较强下界。解析归约仍待独立审查。
+
 ## Adding one correlated test / 加入一个相关检验
 
 [Notes 1172–1177](notebook/1172-1177/1177-insertion-guide.md) use an [integer certificate](notebook/checks/check_shift_curvature.py), a [separate interval proof](notebook/checks/audit_shift_curvature.py) and [16 algebra checks](notebook/shift-curvature.smt2). Use Python 3.10 or later, python-flint 0.9.0 and Z3 on the executable path in statistics/gaussian-simes. The first command runs the integer certificate alone with the standard library.\
@@ -1143,5 +1166,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 244 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 244 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 249 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 249 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

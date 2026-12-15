@@ -7,6 +7,7 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [1178–1187](1178-1187/1187-sum-guide.md) | Three independent tests, a fourth direction and a neighborhood of their standardized sum / 三个独立检验、第四个方向与标准化和附近的结论 |
 | [1172–1177](1172-1177/1177-insertion-guide.md) | Adding one correlated test to an independent family / 向独立表加入一个相关检验 |
 | [1157–1171](1157-1171/1171-unequal-guide.md) | Unequal weights outside concentrated groups / 集中组之外的不等权重 |
 | [1143–1156](1143-1156/1156-exceptions-guide.md) | A concentrated group and a fixed number of exceptions / 一个集中组及固定个数的例外项 |

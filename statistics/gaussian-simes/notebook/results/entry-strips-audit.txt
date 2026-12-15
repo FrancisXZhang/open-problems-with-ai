@@ -1,0 +1,4 @@
+Arb precision 104 integer scale 16384 strips split into 12 bins
+discharged by depth [(0, 586), (1, 6801), (2, 13390), (3, 10799), (4, 8796)]
+verified 40372 excluded by order or norm 11178
+OK

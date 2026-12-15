@@ -1,0 +1,3 @@
+Arb precision 104 quadrature nodes evaluated 85296
+certified intervals 87 by depth [(5, 19), (6, 13), (7, 13), (8, 15), (9, 17), (10, 10)]
+minimum certified surplus in billionths 17040

@@ -1,0 +1,15 @@
+integer scale 131072 CDF mesh denominator 16384
+T up to 3/8, visited 448
+T up to 4/8, visited 1984
+T up to 5/8, visited 6032
+T up to 6/8, visited 13872
+T up to 7/8, visited 26060
+T up to 8/8, visited 45260
+depth 0 passed 147
+depth 1 passed 3568
+depth 2 passed 14730
+depth 3 passed 13238
+depth 4 passed 9470
+depth 5 passed 1156
+outside 48 minimum scaled gap 1
+OK

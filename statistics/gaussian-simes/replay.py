@@ -120,6 +120,13 @@ PROJECTION_GRAPH = [
     ('check_projection_graph.py', 'projection-graph-checks.txt'),
     ('audit_projection_graph.py', 'projection-graph-audit.txt'),
 ]
+ENTRY_STRIPS = [
+    ('check_entry_strips.cpp', 'entry-strips-checks.txt'),
+    ('audit_entry_strips.py', 'entry-strips-audit.txt'),
+    ('check_finite_insertion.py', 'finite-insertion-checks.txt'),
+    ('check_sum_four.py', 'sum-four-checks.txt'),
+    ('audit_sum_four.py', 'sum-four-audit.txt'),
+]
 SHIFT_CURVATURE = [
     ('shift-curvature.smt2', 'shift-curvature-algebra.txt'),
     ('check_shift_curvature.py', 'shift-curvature-checks.txt'),
@@ -578,6 +585,7 @@ def main():
                        help='check random mappings, rooted forests, resampling and rounding')
     group.add_argument('--projection-graph', action='store_true',
                        help='check finite inequalities in the projection argument for correlation graphs')
+    group.add_argument('--entry-strips', action='store_true', help='check insertion estimates, a standardized sum and four groups in Notes 1178-1187')
     group.add_argument('--shift-curvature', action='store_true', help='check shifted normal intervals and selected polynomial implications in Notes 1172-1175')
     group.add_argument('--unequal-exceptions', action='store_true', help='check selected polynomial implications and finite examples in Notes 1157-1170')
     group.add_argument('--fixed-exceptions', action='store_true', help='check selected polynomial implications and finite examples in Notes 1143-1155')
@@ -643,13 +651,15 @@ def main():
     group.add_argument('--supplement',action='store_true',help='run only the five checks for Notes 236–238')
     parser.add_argument('--z3',action='store_true',help='include the 14 real-algebra checks for Note 250')
     args=parser.parse_args()
-    if (args.supplement or args.separated or args.anchor or args.neighborhood or args.two_pass or args.windows or args.example or args.queries or args.singular or args.growth or args.rows or args.dense or args.factors or args.shift or args.close or args.horizon or args.slices or args.flat or args.transfer or args.residual or args.poisson or args.quadratic or args.groups or args.energy or args.retained or args.transition or args.partners or args.clocks or args.neighbours or args.variable or args.cutoffs or args.rare_union or args.late_crossings or args.spectral_limit or args.cluster_transfer or args.pick_gap or args.joint_return or args.finite_extremizer or args.triple_trace or args.mixed_curvature or args.three_lines or args.angle_window or args.pruning or args.three_low or args.upper_three or args.three_all or args.shift_curvature or args.unequal_exceptions or args.fixed_exceptions or args.shared_strips or args.light_groups or args.upper_groups or args.upper_strips or args.radial_crossings or args.group_means or args.weak_bridge or args.reference_shift or args.independent_groups or args.first_level or args.four_low or args.four_high or args.projection_graph or args.forest) and (args.z3 or args.all):
-        parser.error('Use --forest, --projection-graph, --shift-curvature, --unequal-exceptions, --fixed-exceptions, --shared-strips, --light-groups, --upper-groups, --upper-strips, --radial-crossings, --group-means, --weak-bridge, --reference-shift, --independent-groups, --first-level, --four-low, --four-high, --three-all, --upper-three, --three-low, --pruning, --angle-window, --three-lines, --triple-trace, --mixed-curvature, --finite-extremizer, --joint-return, --pick-gap, --cluster-transfer, --spectral-limit, --late-crossings, --rare-union, --cutoffs, --variable, --neighbours, --clocks, --partners, --transition, --retained, --energy, --groups, --quadratic, --poisson, --residual, --transfer, --flat, --slices, --horizon, --close, --shift, --factors, --dense, --rows, --growth, --singular, --queries, --windows, --example, --two-pass, --neighborhood, --anchor, --supplement or --separated alone, or --all for the full archive.')
+    if (args.supplement or args.separated or args.anchor or args.neighborhood or args.two_pass or args.windows or args.example or args.queries or args.singular or args.growth or args.rows or args.dense or args.factors or args.shift or args.close or args.horizon or args.slices or args.flat or args.transfer or args.residual or args.poisson or args.quadratic or args.groups or args.energy or args.retained or args.transition or args.partners or args.clocks or args.neighbours or args.variable or args.cutoffs or args.rare_union or args.late_crossings or args.spectral_limit or args.cluster_transfer or args.pick_gap or args.joint_return or args.finite_extremizer or args.triple_trace or args.mixed_curvature or args.three_lines or args.angle_window or args.pruning or args.three_low or args.upper_three or args.three_all or args.entry_strips or args.shift_curvature or args.unequal_exceptions or args.fixed_exceptions or args.shared_strips or args.light_groups or args.upper_groups or args.upper_strips or args.radial_crossings or args.group_means or args.weak_bridge or args.reference_shift or args.independent_groups or args.first_level or args.four_low or args.four_high or args.projection_graph or args.forest) and (args.z3 or args.all):
+        parser.error('Use --forest, --projection-graph, --entry-strips, --shift-curvature, --unequal-exceptions, --fixed-exceptions, --shared-strips, --light-groups, --upper-groups, --upper-strips, --radial-crossings, --group-means, --weak-bridge, --reference-shift, --independent-groups, --first-level, --four-low, --four-high, --three-all, --upper-three, --three-low, --pruning, --angle-window, --three-lines, --triple-trace, --mixed-curvature, --finite-extremizer, --joint-return, --pick-gap, --cluster-transfer, --spectral-limit, --late-crossings, --rare-union, --cutoffs, --variable, --neighbours, --clocks, --partners, --transition, --retained, --energy, --groups, --quadratic, --poisson, --residual, --transfer, --flat, --slices, --horizon, --close, --shift, --factors, --dense, --rows, --growth, --singular, --queries, --windows, --example, --two-pass, --neighborhood, --anchor, --supplement or --separated alone, or --all for the full archive.')
     selected = CORE
     if args.forest:
         selected = FOREST
     elif args.projection_graph:
         selected = PROJECTION_GRAPH
+    elif args.entry_strips:
+        selected = ENTRY_STRIPS
     elif args.shift_curvature:
         selected = SHIFT_CURVATURE
     elif args.unequal_exceptions:
@@ -776,7 +786,7 @@ def main():
     if args.z3 or args.all:
         tasks.append(FORMAL[0])
     if args.all:
-        tasks.extend(FORMAL[1:] + REVISION3 + SUPPLEMENT + SEPARATED + ANCHOR + NEIGHBORHOOD + TWO_PASS + WINDOWS + QUERIES + SINGULAR + GROWTH + ROWS + DENSE + FACTORS + SHIFT + CLOSE + HORIZON + SLICES + FLAT + TRANSFER + RESIDUAL + POISSON + QUADRATIC + GROUPS + ENERGY + RETAINED + TRANSITION + PARTNERS + CLOCKS + NEIGHBOURS + VARIABLE + CUTOFFS + RARE_UNION + LATE_CROSSINGS + SPECTRAL_LIMIT + CLUSTER_TRANSFER + PICK_GAP + JOINT_RETURN + FINITE_EXTREMIZER + MIXED_CURVATURE + TRIPLE_TRACE + THREE_LINES + ANGLE_WINDOW + PRUNING + THREE_LOW + UPPER_THREE + THREE_MIDDLE + FOUR_HIGH + FOUR_LOW + FIRST_LEVEL + INDEPENDENT_GROUPS + REFERENCE_SHIFT + WEAK_BRIDGE + GROUP_MEANS + RADIAL_CROSSINGS + UPPER_STRIPS + UPPER_GROUPS + LIGHT_GROUPS + SHARED_STRIPS + FIXED_EXCEPTIONS + UNEQUAL_EXCEPTIONS + SHIFT_CURVATURE + PROJECTION_GRAPH + FOREST + EXTRA)
+        tasks.extend(FORMAL[1:] + REVISION3 + SUPPLEMENT + SEPARATED + ANCHOR + NEIGHBORHOOD + TWO_PASS + WINDOWS + QUERIES + SINGULAR + GROWTH + ROWS + DENSE + FACTORS + SHIFT + CLOSE + HORIZON + SLICES + FLAT + TRANSFER + RESIDUAL + POISSON + QUADRATIC + GROUPS + ENERGY + RETAINED + TRANSITION + PARTNERS + CLOCKS + NEIGHBOURS + VARIABLE + CUTOFFS + RARE_UNION + LATE_CROSSINGS + SPECTRAL_LIMIT + CLUSTER_TRANSFER + PICK_GAP + JOINT_RETURN + FINITE_EXTREMIZER + MIXED_CURVATURE + TRIPLE_TRACE + THREE_LINES + ANGLE_WINDOW + PRUNING + THREE_LOW + UPPER_THREE + THREE_MIDDLE + FOUR_HIGH + FOUR_LOW + FIRST_LEVEL + INDEPENDENT_GROUPS + REFERENCE_SHIFT + WEAK_BRIDGE + GROUP_MEANS + RADIAL_CROSSINGS + UPPER_STRIPS + UPPER_GROUPS + LIGHT_GROUPS + SHARED_STRIPS + FIXED_EXCEPTIONS + UNEQUAL_EXCEPTIONS + SHIFT_CURVATURE + ENTRY_STRIPS + PROJECTION_GRAPH + FOREST + EXTRA)
     with tempfile.TemporaryDirectory(prefix='simes-') as tmp:
         for item in tasks:
             replay(*item, tmp)

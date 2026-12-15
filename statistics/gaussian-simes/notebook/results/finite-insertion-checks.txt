@@ -1,0 +1,6 @@
+normal bounds, constants, and coefficient 24/25 passed
+old mass 4 added 1 non-solo cases 2352 critical 2040 needing pair allowance 312
+old mass 4 added 3 non-solo cases 9216 critical 6408 needing pair allowance 2808
+old mass 4 added 4 non-solo cases 4563 critical 2943 needing pair allowance 1620
+old mass 200 added 1 non-solo cases 2352 critical 2040 needing pair allowance 312
+OK
