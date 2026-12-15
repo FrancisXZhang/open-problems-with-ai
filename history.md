@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Sharp asymptotic margins / 最佳渐近余量](statistics/gaussian-simes/notebook/1016-1022/1022-sharp-guide.md)**
+
+The draft derives the best asymptotic coefficient at each fixed level for bounded-degree correlation graphs. Matching examples use one weakly correlated pair with copies and an independent exterior. The starting dimension is unknown.\
+草稿给出有界度相关图在各固定水平下的最佳渐近系数。匹配例子用一对弱相关变量、它们的副本与独立外部构成。维数起点未知。
+
 **001 · [A deletion obstruction at every level / 每个水平都有删项障碍](statistics/gaussian-simes/notebook/1010-1015/1015-any-level-guide.md)**
 
 At each fixed level between zero and one, positive definite examples defeat every single deletion with equal redistribution. An integral with a positive integrand determines the sign. The examples satisfy the original Simes inequality.\
