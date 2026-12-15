@@ -164,6 +164,9 @@ For [Notes 942–948](notebook/942-948/948-block-guide.md), the [eighth script](
 For [Notes 949–954](notebook/949-954/954-equal-guide.md), the [ninth script](notebook/checks/check_equal_spectrum.py) checks the independent margin, the geometric series and the four error bounds with 144-bit Arb. The sum is checked before rounding. See the [table](notebook/949-954/953-equal-comparison.md) and [log](notebook/results/equal-spectrum-checks.txt).\
 对[第 949 至 954 篇](notebook/949-954/954-equal-guide.md)，[第九个脚本](notebook/checks/check_equal_spectrum.py)用 144 位 Arb 核验独立参考余量、几何级数及四项误差。总和在各项取整前核验。见[表格](notebook/949-954/953-equal-comparison.md)与[记录](notebook/results/equal-spectrum-checks.txt)。
 
+For [Notes 955–960](notebook/955-960/960-absolute-guide.md), the [tenth script](notebook/checks/check_positive_triples.py) checks three gain bounds, two subdivisions of the loss integrals and the resulting margin. It uses 128-bit Arb and rational arithmetic. See the [proof](notebook/955-960/958-mixed-sign-margin.md) and [log](notebook/results/positive-triples-checks.txt).\
+对[第 955 至 960 篇](notebook/955-960/960-absolute-guide.md)，[第十个脚本](notebook/checks/check_positive_triples.py)用 128 位 Arb 和有理数核验三项增益、两种分割下的损失积分与合并后的余量。见[证明](notebook/955-960/958-mixed-sign-margin.md)与[记录](notebook/results/positive-triples-checks.txt)。
+
 ## Projection and correlation graphs / 中心投影与相关图
 
 Use Python 3.10 or later and python-flint 0.9.0. Run from this directory with assertions enabled.\
@@ -912,5 +915,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 193 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 193 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 194 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 194 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

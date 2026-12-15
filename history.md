@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Either sign within and between triples / 组内和组间均允许任意符号](statistics/gaussian-simes/notebook/955-960/960-absolute-guide.md)**
+
+The draft removes the sign restriction within triples. The same margin holds with equal weights, levels up to 5%, absolute correlations between 0.2 and 0.5 within groups and normalized operator norm at most 0.0001 between groups.\
+草稿去掉了组内相关的符号限制。等权且显著性水平不超过 5% 时，只要组内相关绝对值从 0.2 至 0.5，组间归一化算子范数至多万分之一，原有余量就仍然成立。
+
 **001 · [A larger range of dependence between triples / 放宽三元组间的相关限制](statistics/gaussian-simes/notebook/949-954/954-equal-guide.md)**
 
 For equal weights, the sufficient bound on the normalized operator norm between groups increases to 0.0001. The draft treats the two-group terms and the first triangle term separately before estimating the remaining series.\
