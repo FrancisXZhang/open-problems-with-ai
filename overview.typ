@@ -1,4 +1,4 @@
-#set document(title: "Open Problems with AI — Research catalogue", author: "Open Problems with AI", date: datetime(year: 2026, month: 12, day: 13))
+#set document(title: "Open Problems with AI — Research catalogue", author: "Open Problems with AI", date: datetime(year: 2026, month: 12, day: 15))
 #let ink = rgb("#1a252c")
 #let accent = rgb("#155f60")
 #let sub = rgb("#4d6062")
@@ -13,7 +13,7 @@
 ])
 #set text(font:("Libertinus Serif","Noto Serif CJK SC"),size:12.1pt,fill:ink,lang:"en")
 #set par(leading:.74em,spacing:1em)
-#label[#smallcaps[Open Problems with AI] #h(1fr) 13 December 2026]
+#label[#smallcaps[Open Problems with AI] #h(1fr) 15 December 2026]
 #v(4pt)
 #text(size:26pt,weight:"bold")[Research catalogue] #h(7pt) #text(size:18pt)[研究目录]
 #v(3pt)
@@ -36,29 +36,26 @@
     #v(8pt)
     *Partial results* #h(3pt) #label[局部结论 · 待独立复核]
 
-    Let $sigma_(i j)=sqrt(1-rho_(i j)^2)$. The first row requires large $m$, the others small $alpha$. The cutoffs are unknown.
-
-    首行要求 $m$ 充分大，其余各行要求 $alpha$ 充分小。尚无显式起点。
-    #v(3pt)
-    #set text(size:12pt)
-    #grid(columns:(.89fr,1.12fr),column-gutter:8pt,row-gutter:9pt,align:(left+horizon,left+horizon),
-      url(stats+"notebook/297-300/README.md")[Growing row sums / 逐行平方和], [#text(size:11pt)[$e=1/1500, quad alpha<=1-m^(-e)$ #linebreak() $max_i sum_(j!=i) rho_(i j)^2 <= m^e$]],
-      url(stats+"notebook/262-267/267-two-pass.md")[Any correlation / 任意相关], [$m<=alpha^(-19/20)$],
-      url(stats+"notebook/243-separated.md")[Separation / 方向分离], [$m<=alpha^(-21/20), quad sigma_(i j)>=alpha^(1/500) " for " i!=j$],
-      url(stats+"notebook/277-282/README.md")[Unequal groups / 不等组重], [#text(size:10.7pt)[$m<=alpha^(-L), quad "fixed" L>=1$ #linebreak() Row and eigenvalue bounds after merging #linebreak() 合并后另需满足行与特征值条件]],
-      url(stats+"notebook/262-267/README.md")[Local weight / 邻域总权重], [$min_i abs({j:sigma_(i j)<=10^(-4)}) >= m alpha^(19/20)$])
-    #set text(size:12.1pt)
-    #v(8pt)
-    #label[Supporting material / 核验材料]
+    #url(base+"/blob/main/preprints/001-gaussian-simes/low-dimensions/paper.pdf")[Two-sided Gaussian Simes tests in dimensions three and four]
     #linebreak()
-    #url(base+"/blob/main/preprints/001-gaussian-simes/five-percent.pdf")[5% example / 一页算例] #h(3pt) One model with 1,001 tests and three directions. The general question remains open here.
+    三项与四项双侧高斯 Simes 检验 · 英文正文与中文证明附录
+    #v(6pt)
+    #set text(size:11.6pt)
+    #grid(columns:(1.14fr,1fr),row-gutter:10pt,column-gutter:9pt,
+      [Three tests / 三项任意相关], [$0<alpha<1$],
+      [Four tests / 四项任意相关], [$0<alpha<=0.05$ or $0.9999<=alpha<1$],
+      [Four, rank at most two / 四项秩至多二], [$0<alpha<1$])
+    #v(8pt)
+    The article gives the equality cases. The general question remains unresolved here. The formal proofs cover selected statements. The Gaussian arguments await independent review.
 
-    5% 算例仅涉及三个不同方向的 1,001 项检验。一般问题仍未解决。
-    #v(4pt)
-    #url(base+"/blob/main/preprints/001-gaussian-simes/two-passes.pdf")[Outline (PDF)] #h(9pt)
-    #url(stats+"notebook/262-267/267-two-pass.md")[中文证明] #h(9pt)
+    论文给出等号分类。一般问题尚未解决。形式化证明覆盖部分命题，完整高斯论证仍待独立复核。
+    #v(6pt)
+    #url(stats+"formal/README.md")[Lean and Z3 / 形式化] #h(9pt)
     #url(stats+"REPRODUCE.md")[Checks / 复算] #h(9pt)
     #url(stats+"REFERENCES.md")[References / 文献]
+    #v(6pt)
+    #url(base+"/blob/main/preprints/001-gaussian-simes/README.md")[Earlier manuscripts / 早期稿件] #h(9pt)
+    #url(stats+"notebook/README.md")[Working notes / 研究笔记]
   ])
 #v(1fr)
 #rule()

@@ -11,7 +11,11 @@ I chose the first question. OpenAI Codex developed the arguments, wrote the code
 
 | No. | Statistics / 统计学 | Draft / 草稿 |
 | --- | --- | --- |
-| 001 | [Two-sided Gaussian Simes inequality / 双侧高斯 Simes 不等式](statistics/gaussian-simes/) | [PDF](preprints/001-gaussian-simes/two-passes.pdf) · [中文](statistics/gaussian-simes/notebook/262-267/267-two-pass.md) |
+| 001 | [Two-sided Gaussian Simes inequality / 双侧高斯 Simes 不等式](statistics/gaussian-simes/) | [Paper / 论文](preprints/001-gaussian-simes/low-dimensions/paper.pdf) · [Lean](statistics/gaussian-simes/formal/) |
 
-The draft covers a special case and awaits independent review. Credit for prior work belongs to its authors. I claim no priority.\
-草稿只覆盖部分情形，尚待独立复核。已有成果归原作者。我不主张学术优先权。
+**Three and four tests.** The [article and technical appendices](preprints/001-gaussian-simes/low-dimensions/) cover all levels for three tests. For four tests the draft covers two end intervals with arbitrary correlation, and all levels at rank at most two. [Verification scope](statistics/gaussian-simes/formal/) · [Earlier drafts](preprints/001-gaussian-simes/)
+
+[论文与技术附录](preprints/001-gaussian-simes/low-dimensions/)给出三项全水平、四项任意相关的两端区间，以及四项秩至多二时的全水平论证。[中文平面证明](statistics/gaussian-simes/notebook/1230-1231/1231-planar.md) · [复算与核验范围](statistics/gaussian-simes/formal/)
+
+The general problem remains open here. Formal verification is partial and independent review is pending. Credit for prior work belongs to its authors. I claim no priority.\
+一般问题尚未在本项目解决。形式化核验只覆盖部分命题，草稿待独立复核。已有成果归原作者。我不主张学术优先权。

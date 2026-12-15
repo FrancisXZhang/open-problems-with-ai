@@ -1,6 +1,6 @@
 # 001 · 双侧高斯 Simes 不等式
 
-[Outline / 英文提纲](../../preprints/001-gaussian-simes/two-passes.pdf) · [中文证明](notebook/262-267/267-two-pass.md) · [Checks / 复算](REPRODUCE.md) · [Notes / 笔记](notebook/)
+[Full paper / 完整论文](../../preprints/001-gaussian-simes/low-dimensions/paper.pdf) · [Source / 正文与附录](../../preprints/001-gaussian-simes/low-dimensions/) · [Lean / 形式化](formal/) · [Replay / 复算](REPRODUCE.md) · [Earlier drafts / 早期稿件](../../preprints/001-gaussian-simes/)
 
 Let $Z\sim N_m(0,R)$, with $R$ any correlation matrix, possibly singular. Set $p_i=2\Phi(-|Z_i|)$ and sort in increasing order. Does the following hold for every finite $m$ and every $0<\alpha<1$?
 
@@ -10,12 +10,13 @@ $$
 \Pr\left(\exists\, k\in\{1,\ldots,m\}:\ p_{(k)}\le k\alpha/m\right)\le\alpha .
 $$
 
-**Open here / 尚未解决**　For three tests the drafts cover all levels. For four they cover $0<\alpha\le0.05$ and $0.9999\le\alpha<1$. The growing row sums result requires sufficiently large $m$. Subsequent rows require sufficiently small $\alpha$. Independent review is pending.\
-三项等权覆盖全部水平，四项等权覆盖 $0<\alpha\le0.05$ 及 $0.9999\le\alpha<1$。逐行平方和要求 $m$ 充分大，后续各行要求 $\alpha$ 充分小。草稿待独立复核，一般问题尚未解决。
+**Open here / 尚未解决**　For three tests the drafts cover all levels. For four they cover $0<\alpha\le0.05$ and $0.9999\le\alpha<1$. At rank at most two, four tests are covered for every level. The growing row sums result requires sufficiently large $m$. Subsequent rows require sufficiently small $\alpha$. Independent review is pending.\
+三项等权覆盖全部水平，四项等权覆盖 $0<\alpha\le0.05$ 及 $0.9999\le\alpha<1$。四项秩至多二时覆盖全部水平。逐行平方和要求 $m$ 充分大，后续各行要求 $\alpha$ 充分小。草稿待独立复核，一般问题尚未解决。
 
 | Draft / 稿件 | Range / 适用范围 | Assumption / 相关条件 |
 | --- | --- | --- |
 | [Three tests / 三项等权](notebook/573-576/) | $m=3$, $0<\alpha<1$ | Any correlation matrix / 任意相关矩阵 |
+| [Four tests in a plane / 平面四项](notebook/1230-1231/1231-planar.md) | $m=4$, $0<\alpha<1$ | Rank at most two / 相关矩阵秩至多二 |
 | [Four tests up to 5% / 四项等权至 5%](notebook/1046-1062/1062-four-guide.md) | $m=4$, $0<\alpha\le0.05$ | Any correlation matrix, with equality cases / 任意相关矩阵，含等号条件 |
 | [Four tests / 四项等权](notebook/577-582/) | $m=4$, $0.9999\le\alpha<1$ | Any correlation matrix / 任意相关矩阵 |
 | [Any number of tests / 任意检验项数](notebook/1063-1073/1073-first-guide.md) | Any weights, levels up to 5% / 任意正权重，水平至 5% | Absolute correlations at least 0.48. Separate bounds allow some zeros / 相关绝对值至少 0.48。另有允许部分零相关的条件 |

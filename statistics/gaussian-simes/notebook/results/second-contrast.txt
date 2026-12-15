@@ -1,0 +1,2 @@
+Rows 34 minimum normalized surplus in units of 1e-8 and its level band 331 5000000 5750000
+PASS

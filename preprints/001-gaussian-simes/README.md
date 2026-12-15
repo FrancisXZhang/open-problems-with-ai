@@ -1,4 +1,12 @@
-# 001 · The two-sided Gaussian Simes inequality at small levels
+# 001 · Two-sided Gaussian Simes tests / 双侧高斯 Simes 检验
+
+[Full paper / 完整论文](low-dimensions/paper.pdf) · [Source and appendices / 正文与附录](low-dimensions/) · [Formal verification / 形式化范围](../../statistics/gaussian-simes/formal/)
+
+**15 December 2026**　The [article on dimensions three and four](low-dimensions/) includes full technical appendices and the equality cases. Computer-assisted draft, pending independent review.
+
+**2026 年 12 月 15 日**　[三项与四项的论文](low-dimensions/)包含中文技术附录与等号分类。计算机辅助证明草稿，待独立复核。
+
+## Earlier manuscripts at small levels / 早期小水平稿件
 
 [Outline / 英文提纲](two-passes.pdf) · [Source / 源文件](two-passes.typ) · [中文证明](../../statistics/gaussian-simes/notebook/262-267/267-two-pass.md) · [Checks / 复算](../../statistics/gaussian-simes/REPRODUCE.md)
 
@@ -10,13 +18,13 @@ The two-page addendum extends [Revision 4](paper.pdf) from $14/15$ to $19/20$. B
 
 [5% example / 一页算例](five-percent.pdf) · [Source / 源文件](five-percent.typ) · [Derivation / 推导](../../statistics/gaussian-simes/notebook/268-276/276-five-percent.md)
 
-## Build / 编译
+## Build earlier manuscripts / 编译早期稿件
 
-Run from the repository root with Typst 0.13.1. The archived files were built with the Python package `typst==0.13.5`. The overview uses Noto Serif CJK SC and Noto Sans CJK SC for Chinese.\
-以下命令使用 Typst 0.13.1，在仓库根目录运行。概览中文使用思源宋体及思源黑体的 Noto CJK 版本。
+Run from the repository root. The archived files were built with the Python package `typst==0.13.5`. The updated catalogue uses typst 0.15.2. The overview uses Noto Serif CJK SC and Noto Sans CJK SC for Chinese.\
+在仓库根目录运行以下命令。更新后的目录用 typst 0.15.2 编译。概览中文使用思源宋体及思源黑体的 Noto CJK 版本。
 
 ~~~sh
-typst compile overview.typ
+typst compile --no-pdf-tags overview.typ
 typst compile preprints/001-gaussian-simes/five-percent.typ
 typst compile preprints/001-gaussian-simes/paper.typ
 typst compile preprints/001-gaussian-simes/two-passes.typ

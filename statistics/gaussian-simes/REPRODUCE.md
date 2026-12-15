@@ -1,5 +1,26 @@
 # Reproduction / 复算
 
+## Three and four tests / 三项与四项
+
+[Article / 论文](../../preprints/001-gaussian-simes/low-dimensions/) · [Lean 4 and Z3 / 形式化](formal/) · [Planar proof / 平面推导](notebook/1230-1231/1231-planar.md)
+
+Run in statistics/gaussian-simes with Python 3.10+, assertions enabled, python-flint 0.9.0 and C++17. The paper option replays 17 distinct records. The planar option selects two of them. The contrast option separately checks [Note 1230](notebook/1230-1231/1230-second-contrast.md) against the stored margins for [Note 1226](notebook/1224-1229/1226-shared-certificate.md). Use the shared-pairs option to recompute those margins.
+
+在统计项目目录执行。需要 Python 3.10 以上、开启断言、python-flint 0.9.0 及 C++17。首条命令核对论文的 17 份记录。第二条只复算其中的平面部分。第三条独立核对第 1230 篇，依赖已有的两对检验余量。最后一条可以重算这些余量。
+
+~~~sh
+python3 -B replay.py --paper
+python3 -B replay.py --planar
+python3 -B replay.py --contrast
+python3 -B replay.py --shared-pairs
+~~~
+
+The [planar endpoint check](notebook/checks/check_flat_ends.py) verifies the merge and high-level bounds. The [mesh check](notebook/checks/check_flat_mesh.py) uses the [integer enumerator](notebook/checks/flat_mesh.cpp) for the grid sums. [Endpoint log](notebook/results/flat-ends.txt) · [Mesh log](notebook/results/flat-mesh.txt) · [Contrast log](notebook/results/second-contrast.txt). See [formal](formal/) for the separate command to check Lean.
+
+平面部分分别核验合并与高水平界，以及网格与误差界。网格程序调用 C++ 整数枚举器。Lean 另按[形式化说明](formal/)运行。
+
+## Earlier manuscripts / 早期稿件
+
 [001 · Revision 4 / 第四版](../../preprints/001-gaussian-simes/paper.pdf) · [中文证明](notebook/250-fourteen-fifteenths.md) · [Programs / 程序](notebook/checks/) · [Logs / 输出](notebook/results/)
 
 From the repository root, use Python 3 and a C++17 compiler. Set the environment variable `CXX` to the compiler executable if it is not named `c++`. The default run uses Python’s standard library and a temporary directory for the compiled check.\

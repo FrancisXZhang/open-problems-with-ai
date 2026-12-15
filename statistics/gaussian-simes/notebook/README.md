@@ -1,12 +1,13 @@
 # Research notes / 研究笔记
 
-[001 · Outline / 英文提纲](../../../preprints/001-gaussian-simes/two-passes.pdf) · [中文证明](262-267/267-two-pass.md) · [Checks / 复算](../REPRODUCE.md)
+[Article / 论文](../../../preprints/001-gaussian-simes/low-dimensions/) · [Checks / 复算](../REPRODUCE.md) · [Formal verification / 形式化范围](../formal/)
 
-Start with Note 267. All numbered entries are working notes for a single problem. Earlier estimates may have been revised.\
-建议从第 267 篇读起。以下是同一课题的工作笔记，后文可能修订早期估计。
+The article collects selected results. These working notes record the broader exploration. Later notes may correct earlier arguments.\
+建议从论文读起。下面的笔记保留更多探索结果。后文可能修订早期估计。
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [1230–1231](1230-1231/) | A second contrast and four planar directions / 第二个差方向与平面四方向 |
 | [1224–1229](1224-1229/1229-shared-guide.md) | Two pairs, singular endpoints and a Gaussian comparison bound / 两对检验、奇异端点与高斯概率比较界 |
 | [1217–1223](1217-1223/1223-dense-guide.md) | Signed permutations and spectral intervals for four to six tests / 带符号置换与四至六项的谱区间 |
 | [1209–1216](1209-1216/1216-blocks-guide.md) | Two groups of Gaussian tests and a limit for tight clusters / 两组高斯检验和集中组的极限 |

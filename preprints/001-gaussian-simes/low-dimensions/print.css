@@ -1,0 +1,39 @@
+* { box-sizing: border-box }
+body { width:165.8mm; margin:0; color:#1b262b; font:11.45pt/1.38 "Liberation Serif","Noto Serif CJK SC",serif }
+a { text-decoration:none; color:#046b69 }
+h1,h2,h3,h4, .chapter { break-after:avoid; line-height:1.18; orphans:3; widows:3 }
+h1 { margin:4mm 0 3mm; font-size:27pt; font-weight:600; color:#112f3a }
+main h2 { break-before:page; margin:0 0 5mm; font-size:20pt; color:#113844 }
+h3 { font-size:13.2pt; margin:4.5mm 0 1.7mm; color:#15575c }
+h4 { font-size:11.8pt; margin:4mm 0 1.4mm }
+p, ul, ol { margin:0 0 2.3mm; orphans:2; widows:2 }
+li { margin-bottom:1.4mm }
+ul,ol { padding-left:6mm }
+strong { font-weight:600; color:#103540 }
+main > p:first-child { color:#136961; font:600 9pt "Liberation Sans",sans-serif; letter-spacing:.7pt }
+blockquote { margin:4mm 0; background:#eef6f5; border-left:2pt solid #17766e; padding:3mm 4mm; break-inside:avoid }
+blockquote p:last-child { margin-bottom:0 }
+.display { break-inside:avoid; margin:2.4mm auto; width:100% }
+.katex-display { margin:0; padding:2px 0 }
+.katex { font-size:1.003em; color:#0e2028 }
+.katex-display > .katex { font-size:1.038em }
+table { width:100%; font-size:10.3pt; margin:3mm auto; border-collapse:collapse; break-inside:avoid }
+th { background:#edf4f4; text-align:left; color:#15575c }
+td,th { padding:1.45mm 2mm; border-bottom:.45pt solid #c9d6d9 }
+code { font:8.7pt "Liberation Mono",monospace; overflow-wrap:anywhere }
+pre { white-space:pre-wrap; background:#f3f6f6; padding:2mm 3mm; margin:2mm auto; break-inside:avoid }
+.appendix { break-before:page; font-size:10.45pt; line-height:1.48 }
+.appendix h1 { margin:7mm 0 3.8mm; padding-top:3.2mm; border-top:.8pt solid #a7bfc0; font-size:15pt; line-height:1.42 }
+.appendix h2 { font-size:12.3pt; margin:4mm 0 2mm; color:#165d5e; line-height:1.4 }
+.appendix h3 { font-size:11pt; line-height:1.4; margin:3mm 0 2mm }
+.appendix .chapter { color:#1b424e; font:11pt "Liberation Sans","Noto Sans CJK SC"; line-height:1.45 }
+.appendix .chapter b { font:bold 10pt "Liberation Sans",sans-serif; color:#12776f }
+.appendix table { font-size:9.1pt; line-height:1.36; break-inside:auto }
+tr { break-inside:avoid }
+.appendix .display { margin:2.1mm 0 }
+.appendix .src { font:11pt "Noto Sans CJK SC" }
+.appendix p { margin-bottom:1.9mm }
+.appendix a { overflow-wrap:anywhere }
+hr { border:0; border-top:.5pt solid #91b5b6; margin:4mm 0 }
+
+main table th:first-child { min-width:35mm }

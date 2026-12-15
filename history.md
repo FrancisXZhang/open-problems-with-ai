@@ -4,6 +4,12 @@
 
 ## 2026-12-15
 
+**001 · [Two-sided Gaussian Simes tests in dimensions three and four / 三项与四项双侧高斯 Simes 检验](preprints/001-gaussian-simes/low-dimensions/)**
+
+The article brings together the three-test proof, both unrestricted four-test end intervals and the all-level planar argument. It includes 43 supporting notes, [replay instructions](statistics/gaussian-simes/REPRODUCE.md) and [partial Lean verification](statistics/gaussian-simes/formal/). [Notes 1230–1231](statistics/gaussian-simes/notebook/1230-1231/) include a separate extension of the two-pair model. The general problem remains open here.
+
+论文汇集三项全水平、四项任意相关的两端区间及平面四项全水平论证。附 43 篇技术笔记、复算方法和部分 Lean 形式化证明。第 1230 篇另收录两对检验的推广。一般问题尚未解决，草稿待独立复核。
+
 **001 · [Two pairs with a shared direction / 两对检验共享方向](statistics/gaussian-simes/notebook/1224-1229/1229-shared-guide.md)**
 
 All levels are covered when the two within-pair correlations are in $[-0.75,0.75]$ and the four cross correlations are equal. This includes the singular case with all correlations $-1/3$. A comparison estimate gives a small explicit neighborhood. The general conjecture remains unresolved here and the drafts await independent review.\

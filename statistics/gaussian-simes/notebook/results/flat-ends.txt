@@ -1,0 +1,11 @@
+Merge. Included, excluded, other, keep one choice, drop, enlarge
+1 1 0 5 0 9
+1 1 1 14 19 35
+1 1 2 23 266 173
+1 2 0 5 0 8
+1 2 1 11 3 24
+2 1 0 8 0 13
+2 1 1 17 2 30
+High levels, directions 3 lower bounds per million 33111 33292 23018 13436
+High levels, directions 4 lower bounds per million 16555 16646 18090
+PASS
