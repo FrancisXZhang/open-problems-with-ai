@@ -1,0 +1,5 @@
+precision in bits 112
+verified boxes 38720 outside strip 193 finest denominator 512
+dropping the probability term fails at a=2 and m=0
+atanh ratio upper bound 1315104202037/811916015625
+OK

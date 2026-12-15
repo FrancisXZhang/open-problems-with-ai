@@ -212,6 +212,21 @@ For [Notes 1035–1039](notebook/1035-1039/1039-joint-guide.md), the [twenty-fou
 For [Notes 1040–1045](notebook/1040-1045/1045-transition-guide.md), the [twenty-fifth script](notebook/checks/check_critical_kernel.py) uses a direct integral and an independent series with 192-bit Arb to enclose the crossover on the critical line. See the [output](notebook/results/critical-kernel-checks.txt).\
 对[第 1040 至 1045 篇](notebook/1040-1045/1045-transition-guide.md)，[第二十五个脚本](notebook/checks/check_critical_kernel.py)以 192 位 Arb 用直接积分和独立级数分别包围临界线上的分界点。见[输出](notebook/results/critical-kernel-checks.txt)。
 
+## Adding one correlated test / 加入一个相关检验
+
+[Notes 1172–1177](notebook/1172-1177/1177-insertion-guide.md) use an [integer certificate](notebook/checks/check_shift_curvature.py), a [separate interval proof](notebook/checks/audit_shift_curvature.py) and [16 algebra checks](notebook/shift-curvature.smt2). Use Python 3.10 or later, python-flint 0.9.0 and Z3 on the executable path in statistics/gaussian-simes. The first command runs the integer certificate alone with the standard library.\
+[第 1172 至 1177 篇](notebook/1172-1177/1177-insertion-guide.md)附有[整数证书](notebook/checks/check_shift_curvature.py)、[另一套区间核验](notebook/checks/audit_shift_curvature.py)和 [16 条实代数检查](notebook/shift-curvature.smt2)。在 statistics/gaussian-simes 目录使用 Python 3.10 或以上和 python-flint 0.9.0，确保能直接运行 Z3。第一条命令单独运行只依赖标准库的整数证书。
+
+~~~sh
+python3 -I -B notebook/checks/check_shift_curvature.py
+python3 -B replay.py --shift-curvature
+~~~
+
+[Integer output / 整数输出](notebook/results/shift-curvature-checks.txt) · [Arb output / 区间输出](notebook/results/shift-curvature-audit.txt) · [Z3 output / 代数输出](notebook/results/shift-curvature-algebra.txt)
+
+The programs cover the bounded part of the interval estimate and selected algebra. The analytic steps and earlier dependencies await independent review.\
+程序核验区间估计的有界部分与若干代数推论。解析步骤及早期依赖仍待独立复核。
+
 ## Unequal weights outside concentrated groups / 集中组之外的不等权重
 
 [Notes 1157–1171](notebook/1157-1171/1171-unequal-guide.md) include [28 real-algebra checks](notebook/unequal-exceptions.smt2) and [exact finite tests](notebook/checks/check_unequal_exceptions.py). Use Python 3.10 or later and Z3 on the executable path in statistics/gaussian-simes.\
@@ -1128,5 +1143,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 241 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 241 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 244 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 244 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

@@ -1,0 +1,6 @@
+mesh denominator 512 exp scale 1152921504606846976 squarings 22
+tiles entirely at a<=1 6
+certified tiles by side length in mesh units [(2, 4084), (4, 5075), (8, 2960), (16, 2063), (32, 1144), (64, 476), (128, 169), (256, 24), (512, 16)]
+total terminal tiles 16017
+minimum scaled lower bound on tested tiles 29697175473385451683840
+OK

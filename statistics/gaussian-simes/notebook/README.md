@@ -7,6 +7,7 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [1172–1177](1172-1177/1177-insertion-guide.md) | Adding one correlated test to an independent family / 向独立表加入一个相关检验 |
 | [1157–1171](1157-1171/1171-unequal-guide.md) | Unequal weights outside concentrated groups / 集中组之外的不等权重 |
 | [1143–1156](1143-1156/1156-exceptions-guide.md) | A concentrated group and a fixed number of exceptions / 一个集中组及固定个数的例外项 |
 | [1133–1142](1133-1142/1142-shared-guide.md) | Two concentrated groups at every weight and level / 两个集中组，权重与水平均任意 |

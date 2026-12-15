@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Adding one correlated test / 加入一个相关检验](statistics/gaussian-simes/notebook/1172-1177/1177-insertion-guide.md)**
+
+For the derivative at zero added mass, the sufficient upper bound on the squared projection increases from one third to four fifths. This requires the Simes inequality for the replacement tables. Two programs verify the bounded part of the shifted normal estimate. The analytic argument awaits independent review.\
+在新增质量为零处的右导数问题上，投影长度平方的充分上限从三分之一提高到五分之四。仍要求各替换表满足 Simes 不等式。两套程序核验平移正态估计的有界部分，解析证明待独立审查。
+
 **001 · [Unequal outside weights / 外部权重不等](statistics/gaussian-simes/notebook/1157-1171/1171-unequal-guide.md)**
 
 For a fixed bound on the outside count and sufficiently small total outside weight, one draft permits vanishing outside shares at a controlled rate for all levels. A second permits arbitrary shares with one or two substantial concentrated groups, separated outside directions and a fixed level cap below one. Constants are unspecified. Both drafts await independent review.\
