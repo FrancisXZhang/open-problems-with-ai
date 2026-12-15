@@ -1,0 +1,6 @@
+Jacobian box corners 6564
+Ordered uniform integrals 873
+Closed walks and multigraphs 9840 387
+Pairs of trace identities 7
+Remainder coefficient bound 75557863728113346674687/39614081257114154398262493184
+Finite checks passed. Analytic claims require separate review.

@@ -7,6 +7,7 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [847–852](847-852/852-operator-guide.md) | A weighted operator norm bound / 对数加权的算子范数判据 |
 | [837–846](837-846/846-contrasts-guide.md) | Dependent pairs and a logarithmic bound for arbitrary weights / 成对相关模型与任意权重的对数判据 |
 | [833–836](833-836/836-conditional-guide.md) | A counterexample to a conditional share bound / 条件份额上界的反例 |
 | [825–832](825-832/832-fixed-guide.md) | Weak correlations within bounded groups / 组大小有界的弱相关判据 |

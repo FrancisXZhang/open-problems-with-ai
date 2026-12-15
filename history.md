@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Weighted operator norm / 加权算子范数](statistics/gaussian-simes/notebook/847-852/852-operator-guide.md)**
+
+The all-level draft allows unequal weights and a growing sum of squared correlations. It needs a very small operator norm after taking absolute values and applying logarithmic weights. Independent review is pending.\
+全水平草稿允许不等权及随项数增长的相关平方和，要求对非对角相关取绝对值并作对数加权后的算子范数很小。待独立复核。
+
 **001 · [Dependent pairs / 组间相关的成对检验](statistics/gaussian-simes/notebook/837-846/846-contrasts-guide.md)**
 
 The drafts cover nearly coincident pairs with arbitrary correlations among their differences, including a singular family of rank $N+1$ for $2N$ tests. A separate criterion uses a logarithmically weighted sum of squared correlations. Independent review is pending.\

@@ -107,6 +107,9 @@ The same command checks the [conditional example](notebook/833-836/836-condition
 For [dependent pairs](notebook/837-846/846-contrasts-guide.md), the [integer and fraction checks](notebook/checks/audit_shared_contrasts.py) compare decisions, mixed moments, ordered partitions, graph coefficients and selected constants. The [output](notebook/results/shared-contrasts-audit.txt) is part of the same run.\
 同一命令在[成对模型](notebook/837-846/846-contrasts-guide.md)中用[整数与分数](notebook/checks/audit_shared_contrasts.py)核验拒绝决定、混合矩、有序分拆、图系数与部分常数，见[输出](notebook/results/shared-contrasts-audit.txt)。
 
+The [operator norm draft](notebook/847-852/852-operator-guide.md) includes [exact checks](notebook/checks/audit_weighted_operator.py) for ordered integrals and closed walks. See the [output](notebook/results/weighted-operator-audit.txt) from the same command.\
+[算子范数草稿](notebook/847-852/852-operator-guide.md)附有排序积分和闭路的[精确核验](notebook/checks/audit_weighted_operator.py)，见同一命令生成的[输出](notebook/results/weighted-operator-audit.txt)。
+
 ## Projection and correlation graphs / 中心投影与相关图
 
 Use Python 3.10 or later and python-flint 0.9.0. Run from this directory with assertions enabled.\
@@ -855,5 +858,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 175 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 175 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 176 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 176 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
