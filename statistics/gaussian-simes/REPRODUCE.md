@@ -212,6 +212,18 @@ For [Notes 1035–1039](notebook/1035-1039/1039-joint-guide.md), the [twenty-fou
 For [Notes 1040–1045](notebook/1040-1045/1045-transition-guide.md), the [twenty-fifth script](notebook/checks/check_critical_kernel.py) uses a direct integral and an independent series with 192-bit Arb to enclose the crossover on the critical line. See the [output](notebook/results/critical-kernel-checks.txt).\
 对[第 1040 至 1045 篇](notebook/1040-1045/1045-transition-guide.md)，[第二十五个脚本](notebook/checks/check_critical_kernel.py)以 192 位 Arb 用直接积分和独立级数分别包围临界线上的分界点。见[输出](notebook/results/critical-kernel-checks.txt)。
 
+## Two concentrated groups at every level / 两个集中组的全部水平
+
+[Notes 1116–1122](notebook/1116-1122/1122-all-groups-guide.md) include [14 polynomial implications](notebook/upper-groups.smt2) and [their output](notebook/results/upper-groups-checks.txt). In statistics/gaussian-simes use Python 3.10 or later with Z3 on the executable path.\
+[第 1116 至 1122 篇](notebook/1116-1122/1122-all-groups-guide.md)附有 [14 条多项式推论](notebook/upper-groups.smt2)和[核验记录](notebook/results/upper-groups-checks.txt)。在 statistics/gaussian-simes 目录用 Python 3.10 或以上，确保能直接运行 Z3。
+
+~~~sh
+python3 -B replay.py --upper-groups
+~~~
+
+The algebra checks do not verify the asymptotic or probability arguments. Those drafts still need independent review.\
+代数核验没有覆盖渐近论证和概率推导，这些草稿仍待独立复核。
+
 ## Near one line at all levels / 靠近同一直线的全水平情形
 
 [Notes 1108–1115](notebook/1108-1115/1115-tight-guide.md) use rational scalar checks, 16 Z3 queries and 240 tests of the moving intervals. From statistics/gaussian-simes, use Python 3.10 or later with Z3 on the executable path.\
@@ -1060,5 +1072,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 232 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 232 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 233 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 233 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

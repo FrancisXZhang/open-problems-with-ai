@@ -7,6 +7,7 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [1116–1122](1116-1122/1122-all-groups-guide.md) | Two concentrated groups at every level, and extensions near independent groups / 两个集中组的全部水平，以及独立组附近的推广 |
 | [1108–1115](1108-1115/1115-tight-guide.md) | One bound for all levels in a neighborhood of rank one / 秩一邻域中全部显著性水平共用的相关下限 |
 | [1098–1107](1098-1107/1107-low-group-guide.md) | Concentrated groups down to arbitrarily small levels, radial comparison for growing group counts / 集中组适用水平延伸至任意小，径向比较允许组数增长 |
 | [1093–1097](1093-1097/1097-means-guide.md) | Two groups with unrestricted cross-correlations and an extension to more groups under a finite-dimensional hypothesis / 跨组相关任意的两组及有限维前提下向多组的推广 |

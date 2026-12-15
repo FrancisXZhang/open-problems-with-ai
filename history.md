@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Two concentrated groups at every level / 两个集中组的全部水平](statistics/gaussian-simes/notebook/1116-1122/1122-all-groups-guide.md)**
+
+With weights bounded below for both groups, a single within-group condition covers every level with unrestricted cross-correlations. The draft gives existence of the threshold. Its value is unknown. Fourteen polynomial implications were checked, and the proof still needs independent review.\
+两组各自的总权重有固定正下限时，同一组内条件覆盖全部显著性水平，允许任意跨组相关。草稿只证明门槛存在，具体数值未知。已核验 14 条多项式推论，解析证明仍待独立复核。
+
 **001 · [Near one line at all levels / 靠近同一直线的全水平情形](statistics/gaussian-simes/notebook/1108-1115/1115-tight-guide.md)**
 
 For every finite number of tests and all positive weights, the same lower bound $1-5\cdot10^{-13}$ on all absolute correlations covers the entire level interval. The draft includes rational checks, real-algebra queries and finite tests of the interval construction. The argument awaits independent review.\
