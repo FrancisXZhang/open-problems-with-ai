@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Three equal absolute correlations / 三条相关的绝对值相等](statistics/gaussian-simes/notebook/904-909/909-trace-guide.md)**
+
+A second derivative comparison gives a proof draft for a single triple with equal absolute correlations, arbitrary positive weights and all levels. A circle average includes the singular endpoint. Two interval computations agree on 24 cases.\
+草稿通过二阶导数比较，处理三条相关绝对值相等的一组三项，允许任意正权重和全部水平。用圆周平均处理奇异端点。两套区间运算在 24 个配置上相符。
+
 **001 · [Conditional shares for triples / 三元组条件份额](statistics/gaussian-simes/notebook/897-903/903-ratio-guide.md)**
 
 In a Gaussian triple with common correlation $-r$, the draft gives a sharp cutoff of $r=1/3$ for the conditional share bound. It proves the Simes inequality for independent groups in that range. At $r=1/2$ a 5% example separates conditional failure from unconditional rejection control.\

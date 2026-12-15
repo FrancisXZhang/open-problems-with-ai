@@ -7,6 +7,7 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [904–909](904-909/909-trace-guide.md) | Three equal absolute correlations with arbitrary weights / 三条相关的绝对值相等，权重任意 |
 | [897–903](897-903/903-ratio-guide.md) | A sharp conditional bound for triples / 三元组条件份额的精确界 |
 | [889–896](889-896/896-uniform-guide.md) | One explicit radius for all positive weights / 全部正权重共用的显式半径 |
 | [882–888](882-888/888-signed-guide.md) | Keeping correlation signs and estimating hitting probabilities / 保留相关符号与估计命中概率 |

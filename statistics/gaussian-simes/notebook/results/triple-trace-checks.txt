@@ -1,0 +1,7 @@
+r=2/5, masses (1, 2, 4) / 140 trace [9.416844659109958 +/- 2.64e-16]
+r=2/5, masses (2, 3, 6) / 22 trace [2.400964334195506 +/- 6.71e-17]
+r=2/5, masses (1, 2, 95) / 100 trace [0.4510003434031413 +/- 9.91e-18]
+r=2/5, masses (1, 16, 19) / 42 trace [1.254196959277873 +/- 3.01e-16]
+Rejecting cells per configuration: 448 of 512
+Positive trace comparisons: 24 directed bounds: 144
+Every trace difference encloses zero inside (-1e-55,1e-55).

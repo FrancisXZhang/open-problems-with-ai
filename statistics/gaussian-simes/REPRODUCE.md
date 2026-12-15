@@ -131,6 +131,18 @@ For the [uniform radius](notebook/889-896/896-uniform-guide.md), the same comman
 The [conditional triple bound](notebook/897-903/903-ratio-guide.md) uses the same command for [finite checks](notebook/checks/audit_triple_ratio.py) of the identities, derivatives and the 5% example. See the [output](notebook/results/triple-ratio-audit.txt).\
 [三元组条件份额界](notebook/897-903/903-ratio-guide.md)使用同一命令[核验](notebook/checks/audit_triple_ratio.py)有限个恒等式、导数系数和 5% 算例，见[记录](notebook/results/triple-ratio-audit.txt)。
 
+## Three equal absolute correlations / 三条相关的绝对值相等
+
+For the [mass derivatives](notebook/904-909/909-trace-guide.md), use Python 3.10 or later with python-flint 0.9.0. Run in the project directory.\
+[质量导数](notebook/904-909/909-trace-guide.md)的核验使用 Python 3.10 或更新版本和 python-flint 0.9.0。在项目目录运行
+
+~~~sh
+python3 -B replay.py --triple-trace
+~~~
+
+The [program](notebook/checks/check_triple_trace.py) takes two routes through the derivatives in 24 cases and checks 144 directed bounds. See the [comparison](notebook/904-909/908-trace-checks.md) and [results](notebook/results/triple-trace-checks.txt).\
+[程序](notebook/checks/check_triple_trace.py)用两套算法核对 24 个配置的导数和及 144 个有向下界。参见[比较说明](notebook/904-909/908-trace-checks.md)与[记录](notebook/results/triple-trace-checks.txt)。
+
 ## Projection and correlation graphs / 中心投影与相关图
 
 Use Python 3.10 or later and python-flint 0.9.0. Run from this directory with assertions enabled.\
@@ -879,5 +891,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 184 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 184 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 185 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 185 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
