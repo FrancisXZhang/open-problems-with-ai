@@ -7,6 +7,7 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [976–982](976-982/982-triples-guide.md) | All independent Gaussian triples at levels up to 5%, with equality cases / 5% 以内任意独立高斯三元组及等号条件 |
 | [975](975/975-angular-audit.md) | Direct angular integration for two singular triples / 两个奇异三元组的直接角度积分 |
 | [968–974](968-974/974-large-guide.md) | The largest absolute correlation in each triple may reach 0.995 / 每组三条相关的最大绝对值可至 0.995 |
 | [961–967](961-967/967-full-guide.md) | Triples with arbitrary correlations from −0.5 to 0.5 / 组内相关在 −0.5 至 0.5 间任取 |

@@ -1,0 +1,6 @@
+All 64 bin configurations passed the copy comparison.
+Direct ranks with exterior labels, dimensions 3 through 7: 202997
+Copy comparison. Cost below 0.107, including the infinite tail.
+Either a crossing or the merged pair supplies coefficient 0.18.
+Direct comparison. Two lower sums passed with 384 and 509 panels.
+Gain above 1.07, 0.76 or 0.0002. Loss below 1, 0.32 or 0.00001.

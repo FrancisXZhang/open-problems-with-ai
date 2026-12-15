@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [All independent Gaussian triples / 任意独立高斯三元组](statistics/gaussian-simes/notebook/976-982/982-triples-guide.md)**
+
+For equal weights and levels up to 5%, the draft removes the last restriction on correlations within independent groups of size at most three. It characterizes equality and treats correlations arbitrarily close to 1 by comparing a pair with two copies of one member.\
+等权且水平至 5% 时，草稿覆盖所有独立分组、每组至多三项的高斯相关阵，并刻画等号情形。对接近 1 的相关，将一对检验与其中一项的两个副本比较。
+
 **001 · [A direct six-test check / 六项检验的直接核验](statistics/gaussian-simes/notebook/975/975-angular-audit.md)**
 
 For one family of two independent singular triples at level 5%, angular integration gives a rejection probability below 0.0495 as the largest absolute correlation runs from 0.995 to 1.\
