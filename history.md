@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Unequal outside weights / 外部权重不等](statistics/gaussian-simes/notebook/1157-1171/1171-unequal-guide.md)**
+
+For a fixed bound on the outside count and sufficiently small total outside weight, one draft permits vanishing outside shares at a controlled rate for all levels. A second permits arbitrary shares with one or two substantial concentrated groups, separated outside directions and a fixed level cap below one. Constants are unspecified. Both drafts await independent review.\
+固定外部项数上限、外部总权重充分小时，一份草稿允许各项占比按一定速度趋零，适用全部水平。另一份允许任意占比，要求有一个或两个权重有正下限的集中组，外部方向分离，水平上限固定且小于 1。常数未量化，两份证明都待独立复核。
+
 **001 · [A fixed number of exceptions / 固定个数的例外项](statistics/gaussian-simes/notebook/1143-1156/1156-exceptions-guide.md)**
 
 For any fixed number of exceptions, the proof draft allows those directions to be arbitrary. The remaining tests must be sufficiently concentrated and, in the equal-weight version, sufficiently numerous. Both thresholds depend on the number of exceptions and remain unquantified.\

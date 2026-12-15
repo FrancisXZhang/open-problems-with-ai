@@ -1,0 +1,10 @@
+band tuples 3461184 second count raises the lower bound 431640
+failures without the movement allowance in the second count 36136
+first (masses, curvature, coordinates, Q, T, unpadded T, true cut) ((1, 2, 4, 1), 0, (0, 0, 0, 32), 7, 7, 8, 7)
+independent masses (3, 4, 5) denominator 16 critical numerator 3072 of 4096
+independent masses (1, 3, 1, 5) denominator 12 critical numerator 17280 of 20736
+independent masses (3, 1, 2) denominator 9 critical numerator 486 of 729
+addition candidates 3674160 successful extensions 389996 tight widths 179556
+failures if q+V is replaced by q 93184
+first (old, zero-based subset, new, q, d, wide, narrow) ((5, 10, 14), (0,), (5, 5), 4, 1, 3, 0)
+OK
