@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Near one line at all levels / 靠近同一直线的全水平情形](statistics/gaussian-simes/notebook/1108-1115/1115-tight-guide.md)**
+
+For every finite number of tests and all positive weights, the same lower bound $1-5\cdot10^{-13}$ on all absolute correlations covers the entire level interval. The draft includes rational checks, real-algebra queries and finite tests of the interval construction. The argument awaits independent review.\
+在任意有限项数和任意正权重下，全部相关绝对值共用下限 $1-5\cdot10^{-13}$ 的情形覆盖全部显著性水平。草稿附有有理数核验、实代数查询和区间构造的有限测试，证明仍待独立复核。
+
 **001 · [Concentrated groups at small levels / 低水平下的集中组](statistics/gaussian-simes/notebook/1098-1107/1107-low-group-guide.md)**
 
 With group weights bounded below, one within-group condition covers all sufficiently small levels with arbitrary cross-correlations. Under a separation condition the number of groups can grow. These drafts give no numerical level cutoff. Z3 checks 21 polynomial implications. The probability arguments await independent review.\

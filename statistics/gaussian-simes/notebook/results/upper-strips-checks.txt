@@ -1,0 +1,6 @@
+Verified density bounds, normalizations and overlap of level ranges.
+1108-1109: core and tail bounds verified.
+1110: separated good points and interval lengths verified.
+1111: variance and rare-event constants verified.
+1112-1113: area, overlap and probability margins verified.
+1114: same-sign and opposite-sign estimates verified.
