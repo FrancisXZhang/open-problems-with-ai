@@ -7,6 +7,7 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [762–769](762-769/769-star-extension.md) | A lower bound on the new test’s weight / 新增检验的权重下界 |
 | [744–761](744-761/761-star-guide.md) | Adding one correlated test to independent tests / 在独立表上增加一个相关检验 |
 | [737–743](737-743/743-coupling-guide.md) | Coupling with independent groups at every level / 在所有显著性水平上与独立组比较 |
 | [726–736](726-736/736-sphere-guide.md) | Nearly parallel directions, limits of projection and a sharper finite bound / 相近方向、投影的局限及有限分块表的改进界 |

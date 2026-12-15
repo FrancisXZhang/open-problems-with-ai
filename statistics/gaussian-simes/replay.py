@@ -96,6 +96,7 @@ FOREST = [
     ('audit_transfer.py', 'transfer-audit.txt'),
     ('audit_forced.py', 'forced-audit.txt'),
     ('audit_star_mixed.py', 'star-mixed-audit.txt'),
+    ('audit_star_subsets.py', 'star-subsets-audit.txt'),
 ]
 PROJECTION_GRAPH = [
     ('check_projection_graph.py', 'projection-graph-checks.txt'),

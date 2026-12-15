@@ -1,0 +1,3 @@
+Exact near-singular subsets, including nonempty tails 10323 6966
+Exact designated-label sums 140
+Floating rectangles, including opposite signs 96 48

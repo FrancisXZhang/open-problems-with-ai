@@ -23,7 +23,7 @@ $$
 | [Unequal groups / 不等组重](notebook/277-282/) | $m\le\alpha^{-L}$, fixed / 固定 $L\ge1$ | Row and eigenvalue bounds after merging / 合并后须满足行与谱条件 |
 | [Local weight / 邻域总权重](notebook/262-267/267-two-pass.md) | Any finite $m$ / 任意有限项数 | $\min_i\sum_{j:\sqrt{1-\rho_{ij}^2}\le10^{-4}} 1\ge m\alpha^{19/20}$ |
 
-[Adding one test / 加入一项检验](notebook/744-761/761-star-guide.md) · A small-level criterion near independence or duplication, with arbitrary original masses. 原检验相互独立、权重任意时，给出新增项接近独立或复制的小水平判别。
+[Adding one test / 加入一项检验](notebook/744-761/761-star-guide.md) · [Extension / 扩展](notebook/762-769/769-star-extension.md) · At sufficiently small levels a lower bound on the new weight allows any correlation with the independent tests. 总水平充分小时，若新增项权重达到文中的下界，它与独立旧项的相关可任意选取。
 
 [Approximate equality / 近似等号](notebook/737-743/743-coupling-guide.md) · At fixed rank, a single pair statistic controls the distance from equality across all levels and all finite table sizes. 固定秩时，一个成对平均量能控制所有显著性水平和任意有限表长下的等号误差。
 
