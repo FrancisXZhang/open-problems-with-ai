@@ -1,0 +1,10 @@
+Strong term below 0.000005 and distant tail below 0.00143.
+Grids 800 600 both positive coefficients above 0.01935
+Grids 1121 803 both positive coefficients above 0.01935
+0.001 0.01 lower margin in millionths 83
+0.005 0.0085 lower margin in millionths 554
+0.01 0.0065 lower margin in millionths 1253
+0.015 0.005 lower margin in millionths 311
+0.02 0.003 lower margin in millionths 779
+0.025 0.0013 lower margin in millionths 1466
+0.03 0.00024 lower margin in millionths 2311

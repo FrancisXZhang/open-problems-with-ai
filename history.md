@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Row bounds for any number of tests / 任意检验项数的逐行界](statistics/gaussian-simes/notebook/1063-1073/1073-first-guide.md)**
+
+At levels up to 5%, a proof draft allows arbitrary weights if all absolute correlations are at least 0.48. Other sufficient conditions permit some zeros. Two programs check the 0.48 case using interval and integer arithmetic respectively. The general conjecture remains unresolved here.\
+在 5% 及以下，证明草稿允许任意正权重，要求每对相关绝对值至少为 0.48。另有允许部分零相关的充分条件。0.48 一行已分别用区间和整数算术核验。一般猜想仍未解决。
+
 **001 · [Four Gaussian tests at levels up to 5% / 四项高斯检验在 5% 及以下](statistics/gaussian-simes/notebook/1046-1062/1062-four-guide.md)**
 
 A computer-assisted proof draft covers arbitrary correlations, including singular matrices. Equality requires that the distinct groups of identical p-values be independent. Eight scripts accompany the draft. The analytic argument awaits independent review.\

@@ -7,6 +7,7 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [1063–1073](1063-1073/1073-first-guide.md) | Row bounds for any number of tests, with a standard-library check of the 5% case / 任意项数的逐行界，含 5% 一行的标准库复算 |
 | [1046–1062](1046-1062/1062-four-guide.md) | Four tests at levels up to 5%, any correlation matrix and equality cases / 四项检验在 5% 及以下，任意相关矩阵及等号分类 |
 | [1040–1045](1040-1045/1045-transition-guide.md) | Matching bounds in all three regimes under the growth restrictions / 受限增长速度下三个区间的匹配上下界 |
 | [1035–1039](1035-1039/1039-joint-guide.md) | Sharp asymptotic margins in a regime of growing row bounds and increasing levels / 行上限与显著性水平同时增长时一段范围内的最佳渐近余量 |

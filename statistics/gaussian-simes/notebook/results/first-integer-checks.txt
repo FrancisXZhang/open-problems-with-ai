@@ -1,0 +1,4 @@
+Rational constants verified. K > 0.370 and E < 0.001639.
+J lower bound 1687200 / 1000000000
+T lower bound 1704030 / 1000000000
+Both bounds exceed (201/200) times the upper bound on E.

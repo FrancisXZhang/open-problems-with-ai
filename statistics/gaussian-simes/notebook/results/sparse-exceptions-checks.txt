@@ -1,0 +1,6 @@
+Thresholds, hazard and row dispersion passed.
+Grids 240 160 J > 0.00230 and T* > 0.00125
+Grids 379 257 J > 0.00230 and T* > 0.00125
+Grid 360 strong < 0.00005, middle < 10, near < 180, far < 0.00032
+Grid 521 strong < 0.00005, middle < 10, near < 180, far < 0.00032
+Combined margin exceeds 0.00019 before rescaling.

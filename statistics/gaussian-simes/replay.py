@@ -120,6 +120,12 @@ PROJECTION_GRAPH = [
     ('check_projection_graph.py', 'projection-graph-checks.txt'),
     ('audit_projection_graph.py', 'projection-graph-audit.txt'),
 ]
+FIRST_LEVEL = [
+    ('check_first_level.py', 'first-level-checks.txt'),
+    ('check_first_integer.py', 'first-integer-checks.txt'),
+    ('check_sparse_exceptions.py', 'sparse-exceptions-checks.txt'),
+    ('check_row_gaps.py', 'row-gaps-checks.txt'),
+]
 FOUR_LOW = [
     ('check_four_triangles.py', 'four-triangles-checks.txt'),
     ('check_four_surface.py', 'four-surface-checks.txt'),
@@ -355,6 +361,19 @@ def check_factor_table(output):
     print('PASS Note 312 table (13 rows)')
 
 
+def check_level_table(filename, output, columns, size):
+    from fractions import Fraction
+    source = (BOOK / '1063-1073' / filename).read_text(encoding='utf-8')
+    lines = [s for s in source.splitlines() if s.startswith('|')]
+    table = [tuple(map(Fraction, line.strip('|').replace('*', '').split('|')))
+             for line in lines[2:]]
+    computed = [tuple(map(Fraction, line.split()[:columns]))
+                for line in output.splitlines() if line.startswith(('.', '0.'))]
+    if len(table) != size or table != computed:
+        raise SystemExit(f'The numerical parameters in {filename} differ from the checked values.')
+    print(f'PASS {filename} ({size} rows)')
+
+
 def replay(program, log, tmp):
     if program.endswith('.smt2'):
         exe = shutil.which('z3')
@@ -371,6 +390,10 @@ def replay(program, log, tmp):
     env = dict(os.environ, OPENBLAS_NUM_THREADS='1', PYTHONDONTWRITEBYTECODE='1')
     run = subprocess.run([exe] if program.endswith('.cpp') else [exe, program], cwd=BOOK if program.endswith('.smt2') else BOOK / 'checks', env=env, check=True,
                          text=True, encoding='utf-8', stdout=subprocess.PIPE)
+    if program == 'check_first_level.py':
+        check_level_table('1067-first-level-table.md', run.stdout, 5, 17)
+    if program == 'check_row_gaps.py':
+        check_level_table('1071-separated-rows.md', run.stdout, 2, 7)
     if program == 'certify_two_factors.py':
         check_factor_table(run.stdout)
     expected = (BOOK / 'results' / log).read_text(encoding='utf-8')
@@ -393,6 +416,7 @@ def main():
                        help='check random mappings, rooted forests, resampling and rounding')
     group.add_argument('--projection-graph', action='store_true',
                        help='check finite inequalities in the projection argument for correlation graphs')
+    group.add_argument('--first-level', action='store_true', help='run four programs and compare the tables in Notes 1067 and 1071')
     group.add_argument('--four-low', action='store_true', help='run the eight checks for Notes 1046–1062')
     group.add_argument('--four-high', action='store_true',
                        help='run three checks for four equal tests at levels from 0.9999 up to 1')
@@ -445,13 +469,15 @@ def main():
     group.add_argument('--supplement',action='store_true',help='run only the five checks for Notes 236–238')
     parser.add_argument('--z3',action='store_true',help='include the 14 real-algebra checks for Note 250')
     args=parser.parse_args()
-    if (args.supplement or args.separated or args.anchor or args.neighborhood or args.two_pass or args.windows or args.example or args.queries or args.singular or args.growth or args.rows or args.dense or args.factors or args.shift or args.close or args.horizon or args.slices or args.flat or args.transfer or args.residual or args.poisson or args.quadratic or args.groups or args.energy or args.retained or args.transition or args.partners or args.clocks or args.neighbours or args.variable or args.cutoffs or args.rare_union or args.late_crossings or args.spectral_limit or args.cluster_transfer or args.pick_gap or args.joint_return or args.finite_extremizer or args.triple_trace or args.mixed_curvature or args.three_lines or args.angle_window or args.pruning or args.three_low or args.upper_three or args.three_all or args.four_low or args.four_high or args.projection_graph or args.forest) and (args.z3 or args.all):
-        parser.error('Use --forest, --projection-graph, --four-low, --four-high, --three-all, --upper-three, --three-low, --pruning, --angle-window, --three-lines, --triple-trace, --mixed-curvature, --finite-extremizer, --joint-return, --pick-gap, --cluster-transfer, --spectral-limit, --late-crossings, --rare-union, --cutoffs, --variable, --neighbours, --clocks, --partners, --transition, --retained, --energy, --groups, --quadratic, --poisson, --residual, --transfer, --flat, --slices, --horizon, --close, --shift, --factors, --dense, --rows, --growth, --singular, --queries, --windows, --example, --two-pass, --neighborhood, --anchor, --supplement or --separated alone, or --all for the full archive.')
+    if (args.supplement or args.separated or args.anchor or args.neighborhood or args.two_pass or args.windows or args.example or args.queries or args.singular or args.growth or args.rows or args.dense or args.factors or args.shift or args.close or args.horizon or args.slices or args.flat or args.transfer or args.residual or args.poisson or args.quadratic or args.groups or args.energy or args.retained or args.transition or args.partners or args.clocks or args.neighbours or args.variable or args.cutoffs or args.rare_union or args.late_crossings or args.spectral_limit or args.cluster_transfer or args.pick_gap or args.joint_return or args.finite_extremizer or args.triple_trace or args.mixed_curvature or args.three_lines or args.angle_window or args.pruning or args.three_low or args.upper_three or args.three_all or args.first_level or args.four_low or args.four_high or args.projection_graph or args.forest) and (args.z3 or args.all):
+        parser.error('Use --forest, --projection-graph, --first-level, --four-low, --four-high, --three-all, --upper-three, --three-low, --pruning, --angle-window, --three-lines, --triple-trace, --mixed-curvature, --finite-extremizer, --joint-return, --pick-gap, --cluster-transfer, --spectral-limit, --late-crossings, --rare-union, --cutoffs, --variable, --neighbours, --clocks, --partners, --transition, --retained, --energy, --groups, --quadratic, --poisson, --residual, --transfer, --flat, --slices, --horizon, --close, --shift, --factors, --dense, --rows, --growth, --singular, --queries, --windows, --example, --two-pass, --neighborhood, --anchor, --supplement or --separated alone, or --all for the full archive.')
     selected = CORE
     if args.forest:
         selected = FOREST
     elif args.projection_graph:
         selected = PROJECTION_GRAPH
+    elif args.first_level:
+        selected = FIRST_LEVEL
     elif args.four_low:
         selected = FOUR_LOW
     elif args.four_high:
@@ -552,7 +578,7 @@ def main():
     if args.z3 or args.all:
         tasks.append(FORMAL[0])
     if args.all:
-        tasks.extend(FORMAL[1:] + REVISION3 + SUPPLEMENT + SEPARATED + ANCHOR + NEIGHBORHOOD + TWO_PASS + WINDOWS + QUERIES + SINGULAR + GROWTH + ROWS + DENSE + FACTORS + SHIFT + CLOSE + HORIZON + SLICES + FLAT + TRANSFER + RESIDUAL + POISSON + QUADRATIC + GROUPS + ENERGY + RETAINED + TRANSITION + PARTNERS + CLOCKS + NEIGHBOURS + VARIABLE + CUTOFFS + RARE_UNION + LATE_CROSSINGS + SPECTRAL_LIMIT + CLUSTER_TRANSFER + PICK_GAP + JOINT_RETURN + FINITE_EXTREMIZER + MIXED_CURVATURE + TRIPLE_TRACE + THREE_LINES + ANGLE_WINDOW + PRUNING + THREE_LOW + UPPER_THREE + THREE_MIDDLE + FOUR_HIGH + FOUR_LOW + PROJECTION_GRAPH + FOREST + EXTRA)
+        tasks.extend(FORMAL[1:] + REVISION3 + SUPPLEMENT + SEPARATED + ANCHOR + NEIGHBORHOOD + TWO_PASS + WINDOWS + QUERIES + SINGULAR + GROWTH + ROWS + DENSE + FACTORS + SHIFT + CLOSE + HORIZON + SLICES + FLAT + TRANSFER + RESIDUAL + POISSON + QUADRATIC + GROUPS + ENERGY + RETAINED + TRANSITION + PARTNERS + CLOCKS + NEIGHBOURS + VARIABLE + CUTOFFS + RARE_UNION + LATE_CROSSINGS + SPECTRAL_LIMIT + CLUSTER_TRANSFER + PICK_GAP + JOINT_RETURN + FINITE_EXTREMIZER + MIXED_CURVATURE + TRIPLE_TRACE + THREE_LINES + ANGLE_WINDOW + PRUNING + THREE_LOW + UPPER_THREE + THREE_MIDDLE + FOUR_HIGH + FOUR_LOW + FIRST_LEVEL + PROJECTION_GRAPH + FOREST + EXTRA)
     with tempfile.TemporaryDirectory(prefix='simes-') as tmp:
         for item in tasks:
             replay(*item, tmp)

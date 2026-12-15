@@ -16,6 +16,7 @@ The [drafts](statistics/gaussian-simes/) await independent review. For three tes
 | [Three tests / 三项等权](statistics/gaussian-simes/notebook/573-576/) | $m=3$, $0<\alpha<1$ | Any correlation matrix / 任意相关矩阵 |
 | [Four tests up to 5% / 四项等权至 5%](statistics/gaussian-simes/notebook/1046-1062/1062-four-guide.md) | $m=4$, $0<\alpha\le0.05$ | Any correlation matrix, with equality cases / 任意相关矩阵，含等号条件 |
 | [Four tests / 四项等权](statistics/gaussian-simes/notebook/577-582/) | $m=4$, $0.9999\le\alpha<1$ | Any correlation matrix / 任意相关矩阵 |
+| [Any number of tests / 任意检验项数](statistics/gaussian-simes/notebook/1063-1073/1073-first-guide.md) | Any weights, levels up to 5% / 任意正权重，水平至 5% | Absolute correlations at least 0.48. Separate bounds allow some zeros / 相关绝对值至少 0.48。另有允许部分零相关的条件 |
 | [All independent Gaussian triples / 任意独立高斯三元组](statistics/gaussian-simes/notebook/976-982/982-triples-guide.md) | Equal weights, levels up to 5% / 等权，水平至 5% | Independent groups of at most three, any positive semidefinite correlation matrix in each group / 组间独立，每组至多三项，组内任意半正定相关阵 |
 | [Independent groups of bounded size / 组大小有界的独立分组](statistics/gaussian-simes/notebook/983-990/990-bounded-guide.md) | Sufficiently small levels / 充分小的水平 | Arbitrary correlations within groups, sharp asymptotic coefficient / 组内任意相关，最优渐近系数 |
 | [Large systems at fixed levels / 固定水平下的大规模检验](statistics/gaussian-simes/notebook/991-995/995-large-guide.md) | Any fixed level cap below 1 / 水平上限固定且小于 1 | Bounded independent groups, sufficiently many tests / 分组独立且组大小有界，总项数充分大 |
