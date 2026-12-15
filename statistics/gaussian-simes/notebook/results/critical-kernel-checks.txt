@@ -1,0 +1,11 @@
+Arb precision 192
+K(1/100000000) times 10^16 between 39999993339872605 and 39999993339872606
+K(1/20000) times 10^16 between 39983730713000586 and 39983730713000587
+K(1/10000) times 10^16 between 39970228862818800 and 39970228862818801
+K(1/1000) times 10^16 between 39793687310954265 and 39793687310954266
+K(1/10) times 10^16 between 35338055300899981 and 35338055300899982
+K(1/1) times 10^16 between 30235345497811150 and 30235345497811151
+Transition A times 10^16 between 633703202104 and 633703202105
+Row sum choice: copies on the correlated pair.
+Degree choice: copies on independent outside variables.
+These computations test the kernel. Optimality requires the proof.

@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Three regimes near level one / 显著性水平接近 1 时的三个区间](statistics/gaussian-simes/notebook/1040-1045/1045-transition-guide.md)**
+
+A distributional limit gives the other two regimes under the existing growth restrictions. On the critical line, the best asymptotic coefficient can differ between the maximum-degree and row sum of squares constraints.\
+在原有增长速度限制下，用分布极限补齐另外两个区间。临界线上，最大度与行平方和约束下的最佳渐近系数可以不同。
+
 **001 · [When the level approaches one / 当显著性水平趋于 1](statistics/gaussian-simes/notebook/1035-1039/1039-joint-guide.md)**
 
 A product distribution and the quadratic term of an entropy bound sharpen the estimated gap when the level approaches one. Matching examples require an additional relation between the two growth rates.\

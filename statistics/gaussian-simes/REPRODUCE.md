@@ -209,6 +209,9 @@ For [Notes 1029–1034](notebook/1029-1034/1034-growing-guide.md), the [twenty-t
 For [Notes 1035–1039](notebook/1035-1039/1039-joint-guide.md), the [twenty-fourth script](notebook/checks/check_joint_rates.py) checks 957 moment cases by exact arithmetic and 16 Laplace transform series using 160-bit Arb. See the [output](notebook/results/joint-rates-checks.txt).\
 对[第 1035 至 1039 篇](notebook/1035-1039/1039-joint-guide.md)，[第二十四个脚本](notebook/checks/check_joint_rates.py)用精确算术核查 957 组矩、用 160 位 Arb 核查 16 组 Laplace 变换级数。见[输出](notebook/results/joint-rates-checks.txt)。
 
+For [Notes 1040–1045](notebook/1040-1045/1045-transition-guide.md), the [twenty-fifth script](notebook/checks/check_critical_kernel.py) uses a direct integral and an independent series with 192-bit Arb to enclose the crossover on the critical line. See the [output](notebook/results/critical-kernel-checks.txt).\
+对[第 1040 至 1045 篇](notebook/1040-1045/1045-transition-guide.md)，[第二十五个脚本](notebook/checks/check_critical_kernel.py)以 192 位 Arb 用直接积分和独立级数分别包围临界线上的分界点。见[输出](notebook/results/critical-kernel-checks.txt)。
+
 ## Projection and correlation graphs / 中心投影与相关图
 
 Use Python 3.10 or later and python-flint 0.9.0. Run from this directory with assertions enabled.\
@@ -957,5 +960,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 208 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 208 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 209 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 209 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

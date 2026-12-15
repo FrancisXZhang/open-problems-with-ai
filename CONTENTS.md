@@ -54,6 +54,8 @@ The [drafts](statistics/gaussian-simes/) await independent review. The drafts co
 
 [Approximate equality / 近似等号](statistics/gaussian-simes/notebook/737-743/743-coupling-guide.md) · At fixed rank, a single pair statistic controls the distance from equality across all levels and all finite table sizes. 固定秩时，一个成对平均量能控制所有显著性水平和任意有限表长下的等号误差。
 
+[Three regimes near level one / 显著性水平接近 1 时的三个区间](statistics/gaussian-simes/notebook/1040-1045/1045-transition-guide.md) · The remaining two regimes have matching bounds, with two competing constructions at equal exponents. 补齐两个指数相等和反序时的最佳系数，临界线上有两种构造。
+
 [When the level approaches one / 当显著性水平趋于 1](statistics/gaussian-simes/notebook/1035-1039/1039-joint-guide.md) · Matching bounds when row sums grow and the level approaches one at restricted rates. 在速度受限时，同时处理行平方和上限增长与显著水平趋于 1，给出匹配上下界。
 
 [Growing row bounds / 行上限增长](statistics/gaussian-simes/notebook/1029-1034/1034-growing-guide.md) · A finite exchange identity yields sharp margins for slowly growing row bounds. 用有限交换恒等式求出行上限缓慢增长时的最佳渐近余量。
