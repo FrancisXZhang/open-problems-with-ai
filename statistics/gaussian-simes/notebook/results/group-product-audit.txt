@@ -1,0 +1,10 @@
+direct laws = 28
+full expansions = 6
+group contrasts = 22
+mapped terms = 629
+mass tables = 138
+mixed differences = 1435956
+nonzero cross terms = 9
+pivotal tests = 766500
+selected subsets = 42
+Integer-grid identities passed. Analytic estimates require separate review.

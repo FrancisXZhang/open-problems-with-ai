@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Independent groups / 多个独立组](statistics/gaussian-simes/notebook/778-787/787-group-guide.md)**
+
+At sufficiently small levels the draft bounds the combined error from interactions between groups by a multiple of the level times the sum of the individual deficits. Each group adds one Gaussian linear combination with a weight comparable to the largest. Independent review is pending.\
+每组增加一个高斯线性组合检验，其权重与最大权重可比。水平充分小时，草稿将组间交互的总误差控制在各组余量之和乘显著性水平再乘一个常数以内。待独立复核。
+
 **001 · [Adding one test / 加入一项检验](statistics/gaussian-simes/notebook/744-761/761-star-guide.md)** · [Unequal weights / 不等权](statistics/gaussian-simes/notebook/770-777/777-star-guide.md)
 
 The drafts give a sufficient condition for unequal masses at small levels and estimate the worst initial increase in rejection probability. The latest extension compares the new weight with the largest original weight and allows all coefficients. Independent review is pending.\

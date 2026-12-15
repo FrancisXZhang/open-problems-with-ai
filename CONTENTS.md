@@ -21,7 +21,7 @@ The [drafts](statistics/gaussian-simes/) await independent review. The drafts co
 | [Unequal groups / 不等组重](statistics/gaussian-simes/notebook/277-282/) | $m\le\alpha^{-L}$, fixed / 固定 $L\ge1$ | Row and eigenvalue bounds after merging / 合并后须满足行与谱条件 |
 | [Local weight / 邻域总权重](statistics/gaussian-simes/notebook/262-267/267-two-pass.md) | Any finite $m$ / 任意有限项数 | $\min_i\sum_{j:\sqrt{1-\rho_{ij}^2}\le10^{-4}} 1\ge m\alpha^{19/20}$ |
 
-[Adding one test / 加入一项检验](statistics/gaussian-simes/notebook/744-761/761-star-guide.md) · [Unequal weights / 不等权](statistics/gaussian-simes/notebook/770-777/777-star-guide.md) · At sufficiently small levels it suffices for the new test to weigh at least as much as each independent test. 总水平充分小时，新增项权重只要不低于任一独立旧项，就允许所有合法的星形相关。
+[One group / 单组](statistics/gaussian-simes/notebook/770-777/777-star-guide.md) · [Independent groups / 多个独立组](statistics/gaussian-simes/notebook/778-787/787-group-guide.md) · Each group adds one linear combination to independent Gaussian tests. A common small-level interval works if each added weight is at least a fixed fraction of the largest weight. 每组在独立高斯检验上增加一个线性组合检验。若每个新增权重都达到最大权重的固定正比例，各种组数共用一段小水平区间。
 
 [Approximate equality / 近似等号](statistics/gaussian-simes/notebook/737-743/743-coupling-guide.md) · At fixed rank, a single pair statistic controls the distance from equality across all levels and all finite table sizes. 固定秩时，一个成对平均量能控制所有显著性水平和任意有限表长下的等号误差。
 

@@ -83,6 +83,9 @@ The [subset check](notebook/checks/audit_star_subsets.py) also compares the two 
 The [mass and coupling check](notebook/checks/audit_root_weights.py) uses the same command. Its [log](notebook/results/root-weights-audit.txt) covers the finite identities in the [unequal weight extension](notebook/770-777/777-star-guide.md).\
 同一命令运行[质量与耦合核验](notebook/checks/audit_root_weights.py)，[记录](notebook/results/root-weights-audit.txt)覆盖[不等权扩展](notebook/770-777/777-star-guide.md)中的有限恒等式。
 
+The [group check](notebook/checks/audit_group_product.py) runs with the same command. Its [log](notebook/results/group-product-audit.txt) compares the [expansion over groups](notebook/778-787/787-group-guide.md) with direct sorting on integer grids.\
+同一命令运行[多组核验](notebook/checks/audit_group_product.py)。[记录](notebook/results/group-product-audit.txt)将整数网格上的[多组展开](notebook/778-787/787-group-guide.md)与直接排序的结果比较。
+
 ## Projection and correlation graphs / 中心投影与相关图
 
 Use Python 3.10 or later and python-flint 0.9.0. Run from this directory with assertions enabled.\
@@ -831,5 +834,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 167 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 167 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 168 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 168 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

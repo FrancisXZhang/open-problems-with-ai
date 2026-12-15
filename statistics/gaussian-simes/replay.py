@@ -98,6 +98,7 @@ FOREST = [
     ('audit_star_mixed.py', 'star-mixed-audit.txt'),
     ('audit_star_subsets.py', 'star-subsets-audit.txt'),
     ('audit_root_weights.py', 'root-weights-audit.txt'),
+    ('audit_group_product.py', 'group-product-audit.txt'),
 ]
 PROJECTION_GRAPH = [
     ('check_projection_graph.py', 'projection-graph-checks.txt'),
