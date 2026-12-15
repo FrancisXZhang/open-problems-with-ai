@@ -1,0 +1,4 @@
+signed subset cases 79632 accepted 58576 both signs 10352
+interval lengths 16384
+paired profiles 83521 moderate 8959 moderate with spread 7030 clipped signs 77028
+retained-set checks 1308150 with trimming 116550

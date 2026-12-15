@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Two groups of arbitrary weights / 两组权重任意](statistics/gaussian-simes/notebook/1123-1132/1132-light-guide.md)**
+
+The draft removes the minimum group weight for two sufficiently concentrated groups at levels up to any fixed upper limit below one. The correlation threshold is unknown. Twenty-four algebra checks and finite examples cover selected steps. The proof awaits independent review.\
+两组内部充分集中且水平上限预先固定为小于 1 的常数时，草稿去掉了组权重下限。相关门槛数值未知。24 条代数核验及有限样例覆盖部分步骤，证明待独立复核。
+
 **001 · [Two concentrated groups at every level / 两个集中组的全部水平](statistics/gaussian-simes/notebook/1116-1122/1122-all-groups-guide.md)**
 
 With weights bounded below for both groups, a single within-group condition covers every level with unrestricted cross-correlations. The draft gives existence of the threshold. Its value is unknown. Fourteen polynomial implications were checked, and the proof still needs independent review.\
