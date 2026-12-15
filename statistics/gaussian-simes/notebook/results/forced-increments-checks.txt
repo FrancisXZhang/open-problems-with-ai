@@ -1,0 +1,5 @@
+At 41/25: G > 1/10, pair tail < 1/4, loss coefficient < 0.205.
+Window < 0.8, hazard factor < 7/4, boundary factor > 3/4, gain > 0.29.
+Outside multiplier 40/29, share margin coefficient 21/5800.
+Rational checks of all endpoint constants passed.
+Finite inputs, enlarged sets, enlarged blocks, upper-end ties: 59729 20579 30200 16443

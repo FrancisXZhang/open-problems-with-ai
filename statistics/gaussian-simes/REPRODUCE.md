@@ -149,6 +149,9 @@ The same command also checks [Notes 910–917](notebook/910-917/917-star-guide.m
 For [Notes 918–923](notebook/918-923/923-extended-guide.md), the [fourth script](notebook/checks/check_negative_extension.py) covers three regions, bounds the same endpoint integrals by two methods, verifies constants, and tests the two choices of pair on 20,566 finite inputs. See the [log](notebook/results/negative-extension-checks.txt). The density comparison and the general change of variables require the written arguments.\
 对[第 918 至 923 篇](notebook/918-923/923-extended-guide.md)，[第四个脚本](notebook/checks/check_negative_extension.py)覆盖三个区域，用两种方法核验同一端点的积分，检查常数，并在 20,566 个有限输入上核对两种配对的选择。见[记录](notebook/results/negative-extension-checks.txt)。一般换元及密度比较仍需核对文字证明。
 
+For [Notes 924–929](notebook/924-929/929-increments-guide.md), the [fifth script](notebook/checks/check_forced_increments.py) checks constants using both 128-bit Arb and rational arithmetic. It enumerates 59,729 inputs for the deletion argument. See the [elementary bounds](notebook/924-929/928-increment-checks.md) and [output](notebook/results/forced-increments-checks.txt).\
+对[第 924 至 929 篇](notebook/924-929/929-increments-guide.md)，[第五个脚本](notebook/checks/check_forced_increments.py)用 128 位 Arb 和有理数分别核对常数。整组删除的核验枚举 59,729 个输入。见[初等界](notebook/924-929/928-increment-checks.md)和[记录](notebook/results/forced-increments-checks.txt)。
+
 ## Projection and correlation graphs / 中心投影与相关图
 
 Use Python 3.10 or later and python-flint 0.9.0. Run from this directory with assertions enabled.\
@@ -897,5 +900,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 188 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 188 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 189 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 189 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

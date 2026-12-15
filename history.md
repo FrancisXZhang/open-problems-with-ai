@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Independent triples including the singular endpoint / 含奇异端点的独立三元组](statistics/gaussian-simes/notebook/924-929/929-increments-guide.md)**
+
+At levels up to 10%, the draft covers independent triples with arbitrary positive weights and equal correlations from −0.5 to 0 within each group. Deleting whole groups avoids inverting a singular correlation matrix.\
+显著性水平不超过 10% 时，草稿覆盖任意正权重的独立三元组，允许各组内等相关从 −0.5 到 0。整组删除避免了对奇异相关阵求逆。
+
 **001 · [Averaging over outside tests / 对组外数据取平均](statistics/gaussian-simes/notebook/918-923/923-extended-guide.md)**
 
 The draft covers arbitrarily many independent triples at all levels with equal within-group correlations from −0.35 to 0 and a weight ratio of at most 1.4. It uses a change of variables on the outside tests where the conditional argument can fail.\
