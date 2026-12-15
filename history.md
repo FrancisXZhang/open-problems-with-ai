@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Nearly parallel directions / 相近方向](statistics/gaussian-simes/notebook/726-736/736-sphere-guide.md)**
+
+The draft gives a small-height limit and an example where every orthogonal projection retaining at least two but fewer than all dimensions increases the auxiliary ratio. A separate argument improves the error bound for a class of finite correlation matrices. Independent review is pending.\
+草稿给出小高度极限，并构造一张表，使所有保留至少二维的正交降维都增加辅助比值。另有一条直接改进一类有限相关矩阵误差界的推导。仍待独立复核。
+
 **001 · [Adjacent dimensions / 相邻维数](statistics/gaussian-simes/notebook/718-725/725-rank-guide.md)**
 
 At fixed dimension, the draft obtains finite support from weight variations alone. It then bounds the change of the auxiliary minimum when the dimension drops by one. The bound leaves room for a positive difference. Independent review is pending.\

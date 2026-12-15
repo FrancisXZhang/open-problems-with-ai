@@ -1,0 +1,8 @@
+Exact projection grids, ordinary and near parallel 1568 60
+Exact two-largest comparisons, total and changed 229635 52492
+Exact inverse fourth moments 496
+Exact disjoint scales, tuples and selected 98280 792
+Exact weighted pivot identities, graphs and nonzero cases 1024 972
+Slice, second derivative, two B integrals and scaling checks passed
+B samples 0.2499519 1.9210115 2.1845597 1.6991497
+K2 K3 K4 estimates 0.3387504 1.0000000 3.3899562
