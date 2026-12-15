@@ -1,0 +1,5 @@
+Double path identities and grid cells 17 7670
+Support sets, maps, mixed moments 126 61776 1100
+Multiple components, triangles with stars, other graphs, markings 270 126 2440 20015
+Two marked edge trace comparisons 56
+Finite checks passed. The analytic proof requires separate review.

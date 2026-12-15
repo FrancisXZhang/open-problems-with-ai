@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Two operator norms / 两种算子范数](statistics/gaussian-simes/notebook/874-881/881-two-radii-guide.md)**
+
+Counting disjoint paths gives explicit bounds that decay more slowly with dimension. One uses the signed matrix and the other takes absolute values entry by entry. Both cover all positive weights and levels. Independent review is pending.\
+用互不相交的路径计数，得到随维数增加而收紧得较慢的两种显式界。一种保留相关符号，另一种先逐项取绝对值。两种界都允许任意正权重和全部水平，待独立复核。
+
 **001 · [All levels and weights / 全部水平与权重](statistics/gaussian-simes/notebook/869-873/873-all-weights-guide.md)**
 
 At fixed dimension, one explicit spectral radius now covers all positive weights and all levels. A separate bound uses the sum of squared weights. The constants are extremely small and independent review is pending.\
