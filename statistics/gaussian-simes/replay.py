@@ -101,6 +101,7 @@ FOREST = [
     ('audit_group_product.py', 'group-product-audit.txt'),
     ('audit_bridge_edges.py', 'bridge-edges-audit.txt'),
     ('audit_triangle_cutoff.py', 'triangle-cutoff-audit.txt'),
+    ('audit_equal_signs.py', 'equal-signs-audit.txt'),
 ]
 PROJECTION_GRAPH = [
     ('check_projection_graph.py', 'projection-graph-checks.txt'),

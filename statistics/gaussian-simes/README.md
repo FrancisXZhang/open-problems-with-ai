@@ -19,6 +19,7 @@ $$
 | [Four tests / 四项等权](notebook/577-582/) | $m=4$, $0.9999\le\alpha<1$ | Any correlation matrix / 任意相关矩阵 |
 | [Forests, chains, stars / 森林、链、星形](notebook/788-797/797-forest-guide.md) | $0<\alpha<1$, any weights / 任意正权重 | Acyclic correlation graph with absolute row sums off the diagonal at most $1/4$. Larger bounds for chains and stars / 相关图无环，非对角绝对行和至多 $1/4$。链和星形可放宽 |
 | [Independent triples / 独立三元组](notebook/798-804/804-triangle-guide.md) | $0<\alpha<1$, any weights / 任意正权重 | Three equal correlations in $[-1/5,0]$ per triple after sign flips / 每组可调号使三条相关相同且在 $[-1/5,0]$ 内 |
+| [Equal negative correlations / 等负相关](notebook/805-817/816-equal-guide.md) | $0<\alpha<1$, any weights / 任意正权重 | Independent groups of size $n\ge3$, each with common correlation $-r$ and $0\le r\le 1/(2^{38}n+n-1)$ / 各组独立，组内相关一致 |
 | [Growing row sums / 逐行平方和](notebook/297-300/) | $\alpha\le 1-m^{-1/1500}$ | $\max_i\sum_{j\ne i}\rho_{ij}^2\le m^{1/1500}$ |
 | [Two passes / 两轮计数](notebook/262-267/) | $m\le\alpha^{-19/20}$ | Any correlation matrix / 任意相关矩阵 |
 | [Local shares / 局部份额](notebook/243-separated.md) | $m\le\alpha^{-21/20}$ | $\sqrt{1-\rho_{ij}^2}\ge\alpha^{1/500}$ for $i\ne j$ |

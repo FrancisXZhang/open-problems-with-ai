@@ -1,0 +1,5 @@
+Rational constant comparisons passed.
+Layers, sign vectors, adjacent ratios: (102, 16380, 42)
+Parity interval checks: 16372
+Kernel rows, positive sums, negative sign pairs, exchange checks: (36816, 87, 4350, 492)
+Finite checks only. Continuous estimates require independent review.

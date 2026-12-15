@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Equal negative correlations / 等负相关](statistics/gaussian-simes/notebook/805-817/816-equal-guide.md)**
+
+The draft covers a fixed fraction of the admissible negative correlation interval for every group size at every level, with arbitrary weights. The fraction is very small. Independent review is pending.\
+对组内等负相关的独立分量，草稿在每个组大小下覆盖可行相关区间的一段固定比例，适用所有水平和任意正权重。比例很小，待独立复核。
+
 **001 · [Independent triples / 独立三元组](statistics/gaussian-simes/notebook/798-804/804-triangle-guide.md)**
 
 The draft handles equal negative correlations of magnitude at most $1/5$ within each triple for all levels and weights. A separate mass condition allows stronger correlations. Independent review is pending.\
