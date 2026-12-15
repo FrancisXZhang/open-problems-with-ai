@@ -7,6 +7,7 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [968–974](968-974/974-large-guide.md) | The largest absolute correlation in each triple may reach 0.995 / 每组三条相关的最大绝对值可至 0.995 |
 | [961–967](961-967/967-full-guide.md) | Triples with arbitrary correlations from −0.5 to 0.5 / 组内相关在 −0.5 至 0.5 间任取 |
 | [955–960](955-960/960-absolute-guide.md) | Any sign pattern within and between triples / 组内和组间均允许任意符号 |
 | [949–954](949-954/954-equal-guide.md) | A bound of 0.0001 between equally weighted triples / 等权三元组之间的万分之一谱界 |

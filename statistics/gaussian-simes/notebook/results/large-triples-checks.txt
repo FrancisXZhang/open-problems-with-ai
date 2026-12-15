@@ -1,0 +1,10 @@
+Loss bounds passed. Total below 0.262, or 0.034 in the last large-edge case.
+Middle threshold, both orientations. 15 intervals passed.
+pair panels 120 correlation intervals 330 net coefficient above 0.032
+large panels 120 correlation intervals 16 net coefficient above 0.032
+small panels 120 correlation intervals 15 net coefficient above 0.032
+positive panels 120 correlation intervals 495 net coefficient above 0.032
+pair panels 193 correlation intervals 330 net coefficient above 0.032
+large panels 193 correlation intervals 16 net coefficient above 0.032
+small panels 193 correlation intervals 15 net coefficient above 0.032
+positive panels 193 correlation intervals 495 net coefficient above 0.032

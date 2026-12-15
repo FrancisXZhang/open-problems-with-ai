@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Triples up to 0.995 / 三元组相关绝对值可至 0.995](statistics/gaussian-simes/notebook/968-974/974-large-guide.md)**
+
+At levels up to 5%, the draft extends the equal-weight result to independent Gaussian triples with absolute correlations up to 0.995. The proof pairs two directions of the most correlated pair. A separate bound permits limited dependence between groups.\
+水平至 5% 时，独立高斯三元组的等权结果允许组内相关绝对值至 0.995。证明将最大相关边的两个方向配对。另一个界允许有限的组间相关。
+
 **001 · [Correction to the paired density estimate / 更正两个端点的密度估计](statistics/gaussian-simes/notebook/961-967/962-paired-density.md)**
 
 Two substitutions in the first version of Note 962 missed a factor. Section 1 now splits the derivative estimate into three cases. Section 2 gives the complete substitution. The script checks the additional endpoints. The statement of Note 966 is unchanged.\
