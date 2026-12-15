@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Independent Gaussian groups / 独立高斯组](statistics/gaussian-simes/notebook/1074-1081/1081-independent-guide.md)**
+
+Two proof drafts treat arbitrarily many independent groups. One bounds the rank of each group. The other averages over outside observations and bounds group size. For equal weights at levels up to 5%, absolute correlations of at least 0.60 within each group suffice for groups of up to 100 tests. The general conjecture remains unresolved.\
+两条证明草稿允许任意多个独立组。一条限制组内秩，另一条对外部数据取平均后限制组内项数。等权且水平不超过 5% 时，每组至多 100 项、同组相关绝对值至少为 0.60 即可。一般猜想仍未解决。
+
 **001 · [Row bounds for any number of tests / 任意检验项数的逐行界](statistics/gaussian-simes/notebook/1063-1073/1073-first-guide.md)**
 
 At levels up to 5%, a proof draft allows arbitrary weights if all absolute correlations are at least 0.48. Other sufficient conditions permit some zeros. Two programs check the 0.48 case using interval and integer arithmetic respectively. The general conjecture remains unresolved here.\

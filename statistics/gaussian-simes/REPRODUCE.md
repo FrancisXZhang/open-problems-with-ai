@@ -212,6 +212,19 @@ For [Notes 1035–1039](notebook/1035-1039/1039-joint-guide.md), the [twenty-fou
 For [Notes 1040–1045](notebook/1040-1045/1045-transition-guide.md), the [twenty-fifth script](notebook/checks/check_critical_kernel.py) uses a direct integral and an independent series with 192-bit Arb to enclose the crossover on the critical line. See the [output](notebook/results/critical-kernel-checks.txt).\
 对[第 1040 至 1045 篇](notebook/1040-1045/1045-transition-guide.md)，[第二十五个脚本](notebook/checks/check_critical_kernel.py)以 192 位 Arb 用直接积分和独立级数分别包围临界线上的分界点。见[输出](notebook/results/critical-kernel-checks.txt)。
 
+## Independent groups / 独立组
+
+[Notes 1074–1081](notebook/1074-1081/1081-independent-guide.md) include three programs. Run from statistics/gaussian-simes using Python 3.10+ with python-flint 0.9.0. The second command uses the standard library alone for the rank table.\
+[第 1074 至 1081 篇](notebook/1074-1081/1081-independent-guide.md)有三份程序。在 statistics/gaussian-simes 目录用 Python 3.10 或以上和 python-flint 0.9.0 运行。第二条只用标准库检查秩表。
+
+~~~sh
+python3 -B replay.py --independent-groups
+python3 -I -B notebook/checks/check_ray_ranks.py
+~~~
+
+Two programs check the 48 rank bounds by different integrations. A third checks the 22 size bounds. The runner also checks both tables and the four examples in Note 1081 against program output. The asymptotic result in Note 1080 uses an analytic argument.\
+两种积分核验 48 个秩上限，另一份程序核验 22 个组大小上限。复算程序将正文两张表和第 1081 篇四个示例与程序输出比对。第 1080 篇的渐近结论由解析推导得到。
+
 ## Bounds for any number of tests / 不限制检验项数的界
 
 [Notes 1063–1073](notebook/1063-1073/1073-first-guide.md) include four programs. With python-flint 0.9.0 and Python 3.10 or later, run the first command from statistics/gaussian-simes. The second command checks only the 5% row with a 0.48 lower bound on absolute correlations. It uses the standard library alone.\
@@ -986,5 +999,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 221 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 221 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 224 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 224 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

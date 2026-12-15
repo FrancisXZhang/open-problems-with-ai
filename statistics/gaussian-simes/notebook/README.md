@@ -7,6 +7,7 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [1074–1081](1074-1081/1081-independent-guide.md) | Independent groups with rank and size bounds, including growing groups / 独立组的秩与项数界，含增长的组 |
 | [1063–1073](1063-1073/1073-first-guide.md) | Row bounds for any number of tests, with a standard-library check of the 5% case / 任意项数的逐行界，含 5% 一行的标准库复算 |
 | [1046–1062](1046-1062/1062-four-guide.md) | Four tests at levels up to 5%, any correlation matrix and equality cases / 四项检验在 5% 及以下，任意相关矩阵及等号分类 |
 | [1040–1045](1040-1045/1045-transition-guide.md) | Matching bounds in all three regimes under the growth restrictions / 受限增长速度下三个区间的匹配上下界 |
