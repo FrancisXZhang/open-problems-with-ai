@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [One radius for all weights / 全部权重共用半径](statistics/gaussian-simes/notebook/889-896/896-uniform-guide.md)**
+
+A three-color representation of two nested thresholds gives the star margin and the signed error estimate a common scale. The draft obtains an explicit radius of $2^{-615}$ for all dimensions, levels and positive weights. The radius is extremely small and the proof awaits independent review.\
+两个嵌套门槛的三色表示使星形余量与带符号误差界采用同一个尺度。草稿得到适用于所有维数、水平和正权重的显式半径 $2^{-615}$。半径极小，证明待独立复核。
+
 **001 · [Keeping the signs / 保留相关符号](statistics/gaussian-simes/notebook/882-888/888-signed-guide.md)**
 
 A determinant series and a random mapping estimate remove dimension dependence from the relative error in the star expansion. The bound on individual stars still depends on dimension. The draft awaits independent review.\

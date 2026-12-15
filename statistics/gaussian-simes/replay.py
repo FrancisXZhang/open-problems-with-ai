@@ -113,6 +113,7 @@ FOREST = [
     ('audit_disjoint_moments.py', 'disjoint-moments-audit.txt'),
     ('audit_signed_series.py', 'signed-series-audit.txt'),
     ('audit_hit_times.py', 'hit-times-audit.txt'),
+    ('audit_three_colors.py', 'three-colors-audit.txt'),
 ]
 PROJECTION_GRAPH = [
     ('check_projection_graph.py', 'projection-graph-checks.txt'),

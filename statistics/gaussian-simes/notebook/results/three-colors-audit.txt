@@ -1,0 +1,6 @@
+Threshold cells and exact partition weights 104890 361
+First and second moment identities, deletion comparisons 65 169
+Arrow maps, colored maps, conditional inverse moments, cycle inclusion checks 5044 16018 45 29
+Interior scale roots and squared mass comparisons 26 268
+Marked-set comparisons, negative power cases 88 40
+Finite checks passed. The Gaussian inequalities need independent review.
