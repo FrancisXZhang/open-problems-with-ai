@@ -1,0 +1,4 @@
+weak margin in millionths 6006597
+boxes 663 margin in millionths 3561500
+boxes 3429 margin in millionths 71201
+boxes 60 margin in millionths 2666925

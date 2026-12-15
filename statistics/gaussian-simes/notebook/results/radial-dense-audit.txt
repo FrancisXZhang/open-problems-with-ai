@@ -1,0 +1,5 @@
+pairing identities, six matrices, full sign-permutation sums 768
+m 4 degree 8 boxes 4 mixed moments 80
+m 5 degree 8 boxes 4 mixed moments 108
+m 6 degree 8 boxes 4 mixed moments 124
+OK

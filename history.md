@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Spectral intervals / 谱区间](statistics/gaussian-simes/notebook/1217-1223/1223-dense-guide.md)**
+
+Averaging over signed permutations gives a coefficient bound in every finite dimension. Interval checks cover all levels when the eigenvalues lie in $[0.15,1.85]$ for four tests, $[0.25,1.75]$ for five or $[0.30,1.70]$ for six. Mixed signs are allowed. The general conjecture remains unresolved here and the drafts await independent review.\
+对带符号置换取平均，得到适用于任意有限维度的系数界。四项、五项、六项的特征值分别在 $[0.15,1.85]$、$[0.25,1.75]$、$[0.30,1.70]$ 内时，区间核验覆盖全部水平，允许正负相关混杂。一般猜想在本项目尚未解决，草稿待独立复核。
+
 **001 · [Two groups of Gaussian tests / 两组高斯检验](statistics/gaussian-simes/notebook/1209-1216/1216-blocks-guide.md)**
 
 With independence within each group, the two-pair bound now allows any second singular value up to the first, which may reach $0.98$. The bound for five and six tests is $0.85$ for every split. A limiting argument covers tight clusters of unbounded size with restricted representatives. These drafts await independent review.\

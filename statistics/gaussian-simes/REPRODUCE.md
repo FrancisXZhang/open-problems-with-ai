@@ -212,6 +212,21 @@ For [Notes 1035–1039](notebook/1035-1039/1039-joint-guide.md), the [twenty-fou
 For [Notes 1040–1045](notebook/1040-1045/1045-transition-guide.md), the [twenty-fifth script](notebook/checks/check_critical_kernel.py) uses a direct integral and an independent series with 192-bit Arb to enclose the crossover on the critical line. See the [output](notebook/results/critical-kernel-checks.txt).\
 对[第 1040 至 1045 篇](notebook/1040-1045/1045-transition-guide.md)，[第二十五个脚本](notebook/checks/check_critical_kernel.py)以 192 位 Arb 用直接积分和独立级数分别包围临界线上的分界点。见[输出](notebook/results/critical-kernel-checks.txt)。
 
+## Spectral intervals / 谱区间
+
+Run the three checks for [Notes 1217–1223](notebook/1217-1223/1223-dense-guide.md) from statistics/gaussian-simes. They use the dependencies and interval routines in the two-group section below. For four tests the low end also uses [Note 1060](notebook/1046-1062/1060-four-low.md) and its separate checks.\
+在 statistics/gaussian-simes 下运行[第 1217 至 1223 篇](notebook/1217-1223/1223-dense-guide.md)的三个核验。依赖和区间函数与下方的两组检验相同。四项的低水平部分另用[第 1060 篇](notebook/1046-1062/1060-four-low.md)及其核验程序。
+
+~~~sh
+python3 -B replay.py --radial-dense
+~~~
+
+| Check / 核验 | Output / 输出 |
+| --- | --- |
+| [Projected coefficients / 投影系数](notebook/checks/check_radial_dense.py) · [C++](notebook/checks/radial_dense.cpp) | [Intervals / 区间](notebook/results/radial-dense-checks.txt) |
+| [Gaussian pairings and bins / 高斯配对与分档](notebook/checks/audit_radial_dense.py) | [Comparisons / 交叉检查](notebook/results/radial-dense-audit.txt) |
+| [Small levels / 小水平](notebook/checks/check_radial_small.py) | [Four ranges / 四段余量](notebook/results/radial-small-checks.txt) |
+
 ## Two groups of Gaussian tests / 两组高斯检验
 
 Run the five checks for [Notes 1209–1216](notebook/1209-1216/1216-blocks-guide.md) from statistics/gaussian-simes with Python 3.10+, python-flint 0.9.0, GNU C++17, signed 128-bit integers and fork support. The grouped-limit argument in Note 1215 is analytic.\
@@ -1236,5 +1251,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 265 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 265 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 268 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 268 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
