@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Triples allowing zero correlations / 允许零相关的三元组](statistics/gaussian-simes/notebook/961-967/967-full-guide.md)**
+
+For equal weights and levels up to 5%, each correlation inside independent triples may range from −0.5 to 0.5. The bound for dependence between groups uses the root mean square of the largest absolute correlation in each triple.\
+等权且显著性水平不超过 5% 时，独立三元组内每条相关可以从 −0.5 到 0.5 任取。组间允许的相关强度由各组最大相关绝对值的均方根控制。
+
 **001 · [Either sign within and between triples / 组内和组间均允许任意符号](statistics/gaussian-simes/notebook/955-960/960-absolute-guide.md)**
 
 The draft removes the sign restriction within triples. The same margin holds with equal weights, levels up to 5%, absolute correlations between 0.2 and 0.5 within groups and normalized operator norm at most 0.0001 between groups.\
