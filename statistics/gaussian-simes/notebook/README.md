@@ -7,6 +7,7 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [882–888](882-888/888-signed-guide.md) | Keeping correlation signs and estimating hitting probabilities / 保留相关符号与估计命中概率 |
 | [874–881](874-881/881-two-radii-guide.md) | Two operator norms and disjoint paths / 两种算子范数与不交路径 |
 | [869–873](869-873/873-all-weights-guide.md) | All levels and arbitrary weights / 全部水平与任意权重 |
 | [862–868](862-868/868-radius-guide.md) | One spectral bound for all positive weights / 一个谱界覆盖所有正权重 |

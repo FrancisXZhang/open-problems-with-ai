@@ -111,6 +111,8 @@ FOREST = [
     ('audit_star_threshold.py', 'star-threshold-audit.txt'),
     ('audit_normalized_threshold.py', 'normalized-threshold-audit.txt'),
     ('audit_disjoint_moments.py', 'disjoint-moments-audit.txt'),
+    ('audit_signed_series.py', 'signed-series-audit.txt'),
+    ('audit_hit_times.py', 'hit-times-audit.txt'),
 ]
 PROJECTION_GRAPH = [
     ('check_projection_graph.py', 'projection-graph-checks.txt'),

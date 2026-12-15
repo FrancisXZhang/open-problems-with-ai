@@ -1,0 +1,6 @@
+Determinant coefficients through degree 7 660
+Recorded and unrecorded nonzero branches 662
+Nonzero second derivatives with 2, 3, 4 endpoints 360 1184 186
+Euler identities 650
+Endpoint power checks 462
+Finite checks passed. The analytic proof requires separate review.

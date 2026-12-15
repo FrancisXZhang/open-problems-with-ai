@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Keeping the signs / 保留相关符号](statistics/gaussian-simes/notebook/882-888/888-signed-guide.md)**
+
+A determinant series and a random mapping estimate remove dimension dependence from the relative error in the star expansion. The bound on individual stars still depends on dimension. The draft awaits independent review.\
+行列式级数与随机映射估计去掉了星形展开相对误差界中的维数依赖。单个星形的下界仍依赖维数，草稿待独立复核。
+
 **001 · [Two operator norms / 两种算子范数](statistics/gaussian-simes/notebook/874-881/881-two-radii-guide.md)**
 
 Counting disjoint paths gives explicit bounds that decay more slowly with dimension. One uses the signed matrix and the other takes absolute values entry by entry. Both cover all positive weights and levels. Independent review is pending.\

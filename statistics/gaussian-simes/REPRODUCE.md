@@ -122,6 +122,9 @@ The [all-level radius](notebook/869-873/873-all-weights-guide.md) uses [exact ch
 The [two operator norm bounds](notebook/874-881/881-two-radii-guide.md) use [exact checks](notebook/checks/audit_disjoint_moments.py) of double paths, joint moments and edge markings. See the [record](notebook/results/disjoint-moments-audit.txt) from the same command.\
 [两种算子范数界](notebook/874-881/881-two-radii-guide.md)用[精确算法](notebook/checks/audit_disjoint_moments.py)核对双路径、联合矩与边标记，见同一命令生成的[记录](notebook/results/disjoint-moments-audit.txt)。
 
+The [signed spectral bound](notebook/882-888/888-signed-guide.md) adds [series](notebook/checks/audit_signed_series.py) and [hitting time](notebook/checks/audit_hit_times.py) checks. The same command compares the [series output](notebook/results/signed-series-audit.txt) and [mapping output](notebook/results/hit-times-audit.txt).\
+[带符号谱界](notebook/882-888/888-signed-guide.md)增加[级数](notebook/checks/audit_signed_series.py)与[命中时刻](notebook/checks/audit_hit_times.py)两项核验。同一命令会比对[级数记录](notebook/results/signed-series-audit.txt)和[映射记录](notebook/results/hit-times-audit.txt)。
+
 ## Projection and correlation graphs / 中心投影与相关图
 
 Use Python 3.10 or later and python-flint 0.9.0. Run from this directory with assertions enabled.\
@@ -870,5 +873,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 180 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 180 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 182 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 182 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

@@ -1,0 +1,4 @@
+Complete maps with starts, label streams, first-hit vectors 27631 27631 170
+Collision comparisons after insertion 64512
+Endpoint compensation comparisons 2079
+Finite checks passed. Poisson and analytic estimates need separate review.
