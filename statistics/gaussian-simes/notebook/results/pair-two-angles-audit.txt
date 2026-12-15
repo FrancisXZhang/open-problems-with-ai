@@ -1,0 +1,4 @@
+two-angle expansion versus edge counts 1744
+pairs of integer enclosures for angle weights 19870
+rectangular sums and later layers, inputs 4
+OK

@@ -1,0 +1,3 @@
+weak margin in millionths 458700
+medium boxes 418 margin in millionths 187455
+strong boxes 599 margin in millionths 1210877

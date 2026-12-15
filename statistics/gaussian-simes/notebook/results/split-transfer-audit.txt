@@ -1,0 +1,3 @@
+5 nonempty row counts [5, 10] degree 6 boxes 6 moment comparisons 336
+6 nonempty row counts [6, 15, 20] degree 6 boxes 6 moment comparisons 444
+OK

@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Two groups of Gaussian tests / 两组高斯检验](statistics/gaussian-simes/notebook/1209-1216/1216-blocks-guide.md)**
+
+With independence within each group, the two-pair bound now allows any second singular value up to the first, which may reach $0.98$. The bound for five and six tests is $0.85$ for every split. A limiting argument covers tight clusters of unbounded size with restricted representatives. These drafts await independent review.\
+两组各自独立时，四项分为两对的最大奇异值可达 $0.98$，较小奇异值不再要求与它接近。五项、六项的任一分法都允许最大奇异值到 $0.85$。代表满足相应条件时可推广到任意大小的集中组。草稿待独立复核。
+
 **001 · [Nearly equal singular values / 两个相近的奇异值](statistics/gaussian-simes/notebook/1206-1208/1208-rotations-guide.md)**
 
 A cosine expansion handles all rotations for two pairs with equal cross singular values up to $0.98$. The draft also gives a small explicit allowance for unequal singular values. Independent review is pending.\

@@ -7,6 +7,7 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [1209–1216](1209-1216/1216-blocks-guide.md) | Two groups of Gaussian tests and a limit for tight clusters / 两组高斯检验和集中组的极限 |
 | [1206–1208](1206-1208/1208-rotations-guide.md) | Two nearly equal singular values up to 0.98 / 两个相近的奇异值，上限 0.98 |
 | [1196–1205](1196-1205/1205-pairs-guide.md) | Two pairs and two singular-value criteria / 两对检验的两条奇异值判据 |
 | [1188–1195](1188-1195/1195-star-guide.md) | All levels for three independent tests and an arbitrary fourth / 三个独立检验加任意第四项，全部水平 |

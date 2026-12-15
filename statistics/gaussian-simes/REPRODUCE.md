@@ -212,6 +212,23 @@ For [Notes 1035–1039](notebook/1035-1039/1039-joint-guide.md), the [twenty-fou
 For [Notes 1040–1045](notebook/1040-1045/1045-transition-guide.md), the [twenty-fifth script](notebook/checks/check_critical_kernel.py) uses a direct integral and an independent series with 192-bit Arb to enclose the crossover on the critical line. See the [output](notebook/results/critical-kernel-checks.txt).\
 对[第 1040 至 1045 篇](notebook/1040-1045/1045-transition-guide.md)，[第二十五个脚本](notebook/checks/check_critical_kernel.py)以 192 位 Arb 用直接积分和独立级数分别包围临界线上的分界点。见[输出](notebook/results/critical-kernel-checks.txt)。
 
+## Two groups of Gaussian tests / 两组高斯检验
+
+Run the five checks for [Notes 1209–1216](notebook/1209-1216/1216-blocks-guide.md) from statistics/gaussian-simes with Python 3.10+, python-flint 0.9.0, GNU C++17, signed 128-bit integers and fork support. The grouped-limit argument in Note 1215 is analytic.\
+[第 1209 至 1216 篇](notebook/1209-1216/1216-blocks-guide.md) 的五个核验在 statistics/gaussian-simes 下运行。使用 Python 3.10 或更高版本、python-flint 0.9.0、GNU C++17、有符号 128 位整数和 fork。第 1215 篇的集中组极限是解析推导。
+
+~~~sh
+python3 -B replay.py --split-transfer
+~~~
+
+| Check / 核验 | Output / 输出 |
+| --- | --- |
+| [Two angles / 两个角度](notebook/checks/check_pair_two_angles.py) · [C++](notebook/checks/pair_two_angles.cpp) | [Intervals / 区间](notebook/results/pair-two-angles-checks.txt) |
+| [Angular coefficients / 角度系数](notebook/checks/audit_pair_two_angles.py) | [Comparisons / 交叉检查](notebook/results/pair-two-angles-audit.txt) |
+| [Small levels / 小水平](notebook/checks/check_small_bipartite.py) | [Three ranges / 三段余量](notebook/results/small-bipartite-checks.txt) |
+| [Five and six tests / 五项和六项](notebook/checks/check_blocks.py) · [C++](notebook/checks/block_spectrum.cpp) | [Intervals / 区间](notebook/results/block-spectrum-checks.txt) |
+| [Direct bin sums / 直接分档](notebook/checks/audit_split_transfer.py) | [Comparisons / 交叉检查](notebook/results/split-transfer-audit.txt) |
+
 ## Nearly equal singular values / 两个相近的奇异值
 
 For [Notes 1206–1208](notebook/1206-1208/1208-rotations-guide.md), use the same dependencies as the two-pair check below on a system supporting fork. Run from statistics/gaussian-simes.\
@@ -1219,5 +1236,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 260 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 260 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 265 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 265 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
