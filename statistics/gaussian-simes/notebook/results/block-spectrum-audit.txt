@@ -1,0 +1,3 @@
+Dense examples N=2,4,8,16,32 and margin constants passed.
+Hermite coefficients, with odd coordinate degrees, ordered edge removals: 383 273 8689
+Mixed differences, nonzero, ruled out by an absent block: 62500 9190 16393

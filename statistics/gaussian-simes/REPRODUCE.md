@@ -131,7 +131,7 @@ For the [uniform radius](notebook/889-896/896-uniform-guide.md), the same comman
 The [conditional triple bound](notebook/897-903/903-ratio-guide.md) uses the same command for [finite checks](notebook/checks/audit_triple_ratio.py) of the identities, derivatives and the 5% example. See the [output](notebook/results/triple-ratio-audit.txt).\
 [三元组条件份额界](notebook/897-903/903-ratio-guide.md)使用同一命令[核验](notebook/checks/audit_triple_ratio.py)有限个恒等式、导数系数和 5% 算例，见[记录](notebook/results/triple-ratio-audit.txt)。
 
-## Three equal absolute correlations / 三条相关的绝对值相等
+## Gaussian triples and correlations between groups / 高斯三元组与组间相关
 
 For the [mass derivatives](notebook/904-909/909-trace-guide.md), use Python 3.10 or later with python-flint 0.9.0. Run in the project directory.\
 [质量导数](notebook/904-909/909-trace-guide.md)的核验使用 Python 3.10 或更新版本和 python-flint 0.9.0。在项目目录运行
@@ -157,6 +157,9 @@ For [Notes 930–935](notebook/930-935/935-unequal-guide.md), the [sixth script]
 
 For [Notes 936–941](notebook/936-941/941-cube-guide.md), the [seventh script](notebook/checks/check_negative_cube.py) verifies two tables of lower bounds and compares the gain and loss on 219 intervals. Two subdivisions bound the same loss integral. See the [derivation](notebook/936-941/939-cube-checks.md) and [log](notebook/results/negative-cube-checks.txt).\
 对[第 936 至 941 篇](notebook/936-941/941-cube-guide.md)，[第七个脚本](notebook/checks/check_negative_cube.py)核对两张增益下界表，在 219 个区间上比较增益与损失。损失积分使用两种划分。见[推导](notebook/936-941/939-cube-checks.md)与[记录](notebook/results/negative-cube-checks.txt)。
+
+For [Notes 942–948](notebook/942-948/948-block-guide.md), the [eighth script](notebook/checks/audit_block_spectrum.py) checks Hermite coefficients by expanding a generating function, enumerates 62,500 mixed differences and verifies five dense examples. See the [details](notebook/942-948/947-dense-singular.md) and [output](notebook/results/block-spectrum-audit.txt). The reference margin also uses the seventh script.\
+对[第 942 至 948 篇](notebook/942-948/948-block-guide.md)，[第八个脚本](notebook/checks/audit_block_spectrum.py)展开生成函数核对 Hermite 系数，枚举 62,500 个混合差分并检查五个稠密算例。见[说明](notebook/942-948/947-dense-singular.md)与[输出](notebook/results/block-spectrum-audit.txt)。参考模型中的余量还依赖第七个脚本。
 
 ## Projection and correlation graphs / 中心投影与相关图
 
@@ -906,5 +909,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 191 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 191 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 192 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 192 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

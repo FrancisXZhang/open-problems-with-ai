@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Correlations between triples / 三元组之间有相关](statistics/gaussian-simes/notebook/942-948/948-block-guide.md)**
+
+The draft gives a small operator norm bound for correlations between triples at levels up to 5%. For equal weights and correlations within each triple from −0.5 to −0.2, the bound is independent of the number of groups. The examples include singular matrices with all entries nonzero.\
+在显著性水平不超过 5% 时，草稿允许三元组之间的归一化相关矩阵有很小的算子范数。等权且组内相关在 −0.5 到 −0.2 之间时，界不随组数改变。例子包括所有元素非零的奇异矩阵。
+
 **001 · [Three unequal correlations from −0.5 to −0.2 / 三条相关分别从 −0.5 到 −0.2](statistics/gaussian-simes/notebook/936-941/941-cube-guide.md)**
 
 For independent triples at levels up to 5%, the draft compares the gain and loss at the same threshold ratio. This covers three unequal correlations in the stated range with arbitrary positive weights.\
