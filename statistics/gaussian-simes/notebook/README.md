@@ -7,6 +7,7 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [918–923](918-923/923-extended-guide.md) | A bound beyond the conditional limit for independent triples / 独立三元组超过条件份额界限的情形 |
 | [910–917](910-917/917-star-guide.md) | Singular triples with a standardized sum / 含标准化和的奇异三元组 |
 | [904–909](904-909/909-trace-guide.md) | Three equal absolute correlations with arbitrary weights / 三条相关的绝对值相等，权重任意 |
 | [897–903](897-903/903-ratio-guide.md) | A sharp conditional bound for triples / 三元组条件份额的精确界 |

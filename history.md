@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Averaging over outside tests / 对组外数据取平均](statistics/gaussian-simes/notebook/918-923/923-extended-guide.md)**
+
+The draft covers arbitrarily many independent triples at all levels with equal within-group correlations from −0.35 to 0 and a weight ratio of at most 1.4. It uses a change of variables on the outside tests where the conditional argument can fail.\
+对任意多个相互独立的三元组，组内等相关从 −0.35 到 0，最大权重至多为最小权重的 1.4 倍，草稿覆盖全部显著性水平。在条件份额法可能失效的区域，证明对组外数据换元。
+
 **001 · [Singular triples / 奇异三元组](statistics/gaussian-simes/notebook/910-917/917-star-guide.md)**
 
 For two independent standard normal variables and their standardized sum, the draft gives a conditional cutoff near 0.9315. In the equal-weight model it covers all levels up to 10,000 tests from independent groups. A density comparison covers a single such group plus any finite number of independent single tests at all levels.\

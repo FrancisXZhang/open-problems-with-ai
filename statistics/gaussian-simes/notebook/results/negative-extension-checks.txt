@@ -1,0 +1,7 @@
+Region 0 boxes 33 max depth 7
+Region 1 boxes 4 max depth 2
+Region 2 boxes 90 max depth 9
+At z=3, T-Gh > 1e-15 and 2h+G h' /g > 1e-11. Parameter intervals: 53 max depth: 7 panels: 64
+Tail constants: 1/400, 3/50, exp(9/4)<10, admissible ratio 7/5.
+Finite map checks: 20566 near: 14260 far: 6306 other pair differs: 16470
+Direct interval ranges, no derivatives: 55 parameter intervals, 8192 panels.
