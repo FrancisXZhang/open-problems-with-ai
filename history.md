@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Independent groups of bounded size / 组大小有界的独立分组](statistics/gaussian-simes/notebook/983-990/990-bounded-guide.md)**
+
+For each fixed maximum group size, the draft gives a positive level cutoff uniform in the number of independent groups and their internal correlation matrices. Under the normalization of Note 989 the sharp asymptotic coefficient is $4\log 2$. The cutoff is not numerical.\
+对每个固定的组大小上限，草稿给出一个正的显著性水平上限，对独立组的数量及其内部相关阵一致有效。按第 989 篇的归一化，最优渐近系数为 $4\log 2$。尚未得到水平上限的具体数值。
+
 **001 · [All independent Gaussian triples / 任意独立高斯三元组](statistics/gaussian-simes/notebook/976-982/982-triples-guide.md)**
 
 For equal weights and levels up to 5%, the draft removes the last restriction on correlations within independent groups of size at most three. It characterizes equality and treats correlations arbitrarily close to 1 by comparing a pair with two copies of one member.\

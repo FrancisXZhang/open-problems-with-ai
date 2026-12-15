@@ -7,6 +7,7 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [983–990](983-990/990-bounded-guide.md) | Independent groups of bounded size at small levels and a sharp asymptotic coefficient / 小水平下组大小有界的独立分组与最优渐近系数 |
 | [976–982](976-982/982-triples-guide.md) | All independent Gaussian triples at levels up to 5%, with equality cases / 5% 以内任意独立高斯三元组及等号条件 |
 | [975](975/975-angular-audit.md) | Direct angular integration for two singular triples / 两个奇异三元组的直接角度积分 |
 | [968–974](968-974/974-large-guide.md) | The largest absolute correlation in each triple may reach 0.995 / 每组三条相关的最大绝对值可至 0.995 |

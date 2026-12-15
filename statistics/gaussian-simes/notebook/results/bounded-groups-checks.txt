@@ -1,0 +1,14 @@
+2D < q exteriors, cells, nonzero differences of order >= 3 6 8418 13746
+2D >= q exteriors, cells, nonzero differences of order >= 3 21 21683 28474
+Exact integer checks of shares, independent means and support passed.
+Two equal weights, alpha = correlation = 2^(-k), Arb precision 192
+k = 32 ratio times 10^12 strictly between 2776289061595 and 2776289061596
+k = 64 ratio times 10^12 strictly between 2773536865087 and 2773536865088
+k = 256 ratio times 10^12 strictly between 2772648426132 and 2772648426133
+k = 1024 ratio times 10^12 strictly between 2772592441244 and 2772592441245
+k = 4096 ratio times 10^12 strictly between 2772588954151 and 2772588954152
+k = 16384 ratio times 10^12 strictly between 2772588736720 and 2772588736721
+k = 65536 ratio times 10^12 strictly between 2772588723144 and 2772588723145
+k = 262144 ratio times 10^12 strictly between 2772588722296 and 2772588722297
+k = 1048576 ratio times 10^12 strictly between 2772588722243 and 2772588722244
+Final distance to 4 log(2) below 4e-12. Finite checks only.
