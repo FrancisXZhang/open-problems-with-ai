@@ -1,0 +1,4 @@
+Pair probability < 1/7, margin >= 1/250 of scale, moment multiplier 2.1.
+Low-support series, D3 < 16, D4 < 25, high-support ratio < 1/8.
+Relative errors below 0.377, 0.003, 0.044, 0.257. Sum below 0.68.
+16th moment counts j=1,...,25. Triangle squared coefficients and product: 16961 3780

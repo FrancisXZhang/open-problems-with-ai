@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [A larger range of dependence between triples / 放宽三元组间的相关限制](statistics/gaussian-simes/notebook/949-954/954-equal-guide.md)**
+
+For equal weights, the sufficient bound on the normalized operator norm between groups increases to 0.0001. The draft treats the two-group terms and the first triangle term separately before estimating the remaining series.\
+等权时，组间归一化算子范数的充分上界放宽至万分之一。草稿单独估计两组的贡献与三角形首项，再处理剩余级数。
+
 **001 · [Correlations between triples / 三元组之间有相关](statistics/gaussian-simes/notebook/942-948/948-block-guide.md)**
 
 The draft gives a small operator norm bound for correlations between triples at levels up to 5%. For equal weights and correlations within each triple from −0.5 to −0.2, the bound is independent of the number of groups. The examples include singular matrices with all entries nonzero.\

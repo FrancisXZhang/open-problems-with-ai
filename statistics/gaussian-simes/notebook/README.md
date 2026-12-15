@@ -7,6 +7,7 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [949–954](949-954/954-equal-guide.md) | A bound of 0.0001 between equally weighted triples / 等权三元组之间的万分之一谱界 |
 | [942–948](942-948/948-block-guide.md) | Small correlations between strongly dependent triples / 强相关三元组之间加入弱相关 |
 | [936–941](936-941/941-cube-guide.md) | Independent triples with correlations from −0.5 to −0.2 / 三条相关分别从 −0.5 到 −0.2 的独立三元组 |
 | [930–935](930-935/935-unequal-guide.md) | Unequal negative correlations at levels up to 5% / 5% 以内的不等负相关 |
