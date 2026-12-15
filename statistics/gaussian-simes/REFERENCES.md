@@ -6,6 +6,19 @@
 
 The comparison is dated 15 December 2026. It distinguishes published theorems, preprints and public working drafts. We have not independently certified the other groups’ computations. This is a targeted search, with no claim of priority.
 
+## Three tests in context
+
+The table compares dependence assumptions and testing levels. The next section explains [how the three-test result relates to Wentao Meng’s Corollary 4](#connection-to-corollary-4).
+
+| Source | Dependence and levels covered |
+| --- | --- |
+| [Simes, 1986](https://doi.org/10.1093/biomet/73.3.751) | Independent uniform p-values, any number of tests, equality at every level. |
+| [Sarkar, 1998](https://doi.org/10.1214/aos/1028144846) | All levels under multivariate total positivity of order two (MTP₂) and the paper’s marginal assumptions. |
+| [Xianyang Zhang, November 2026](https://arxiv.org/pdf/2611.02513v1#page=7) | Three tests with arbitrary correlations at sufficiently small levels and on an explicit interval around 5%. |
+| [Yolanda101, 2 December 2026](https://github.com/Yolanda101/gaussian-simes-research/tree/20ef4395efcd83a166a5c06e01b1e5bb8d5c6086) | All levels for several trivariate families. A common interval near one for all trivariate correlation matrices. |
+| [Tan et al., 14 December 2026](https://github.com/mrzhsz3210/gaussian-bh-research/blob/v1.4.0/certificates/dawn/twoside/three.md) | Three tests with arbitrary correlations at levels through 10%, also allowing nonzero means. |
+| [This project’s three-test draft, 14 December 2026](https://github.com/FrancisXZhang/open-problems-with-ai/blob/cb766f5f45a632949e246ac54b680e65661a04c2/statistics/gaussian-simes/notebook/573-576/proof.md) | Under the global null, three two-sided Gaussian tests at every level for every correlation matrix, including singular cases, with equality characterized. |
+
 ## Connection to Corollary 4
 
 Wentao Meng’s [*Finite-Dimensional Counterexamples to FDR Control of the Benjamini–Hochberg Procedure under Two-Sided Gaussian Dependence*](https://hexagonmath.org/2612.00070v1) (Hexagon preprint, version 1, 1 December 2026) studies when the Benjamini–Hochberg (BH) procedure can exceed its target false discovery rate. [Proposition 3 and Corollary 4, page 6](https://hexagonmath.org/pdf/2612.00070v1#page=6) explain why **the three-test question reduces to the global null**.
@@ -43,7 +56,7 @@ Meng’s Corollary 4(i) already rules out counterexamples with fewer than three 
 
 The nonzero-mean cases use the separate arguments above. Theorem 1 itself concerns the global null. This conditional inference is recorded here for comparison and awaits independent review. It leaves the higher-dimensional counterexamples in Meng’s paper intact. The [14 December supplement by Tan and collaborators](https://github.com/mrzhsz3210/gaussian-bh-research/blob/v1.4.0/certificates/dawn/twoside/three.md) also treats arbitrary means for three tests through 10%.
 
-[Six results compared on the project homepage](../../README.md#three-tests-in-context) · [Original three-test argument, 14 December](https://github.com/FrancisXZhang/open-problems-with-ai/blob/cb766f5f45a632949e246ac54b680e65661a04c2/statistics/gaussian-simes/notebook/573-576/proof.md)
+[Comparison of six results](#three-tests-in-context) · [Original three-test argument, 14 December](https://github.com/FrancisXZhang/open-problems-with-ai/blob/cb766f5f45a632949e246ac54b680e65661a04c2/statistics/gaussian-simes/notebook/573-576/proof.md)
 
 ## Published background
 

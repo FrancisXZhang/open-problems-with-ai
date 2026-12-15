@@ -6,6 +6,19 @@
 
 比较截至 2026 年 12 月 15 日，区分正式论文、预印本和公开工作稿。我们没有独立核验其他团队的计算。以下是针对性查阅，不构成首创声明。
 
+## 三项检验与已有结果的比较
+
+表中列出各项工作对相关结构和显著性水平的要求。下节说明[本稿与 Wentao Meng 推论 4 的关系](#与推论-4-的关系)。
+
+| 来源 | 依赖条件与显著性水平 |
+| --- | --- |
+| [Simes，1986](https://doi.org/10.1093/biomet/73.3.751) | 独立均匀 p 值，任意项数，全部水平下取等号。 |
+| [Sarkar，1998](https://doi.org/10.1214/aos/1028144846) | 满足多元二阶全正性（MTP₂）等条件时，全部水平成立。 |
+| [Xianyang Zhang，2026 年 11 月](https://arxiv.org/pdf/2611.02513v1#page=7) | 三项任意相关，水平充分小时成立，另覆盖 5% 附近的一个显式区间。 |
+| [Yolanda101，2026 年 12 月 2 日](https://github.com/Yolanda101/gaussian-simes-research/tree/20ef4395efcd83a166a5c06e01b1e5bb8d5c6086) | 若干三项相关结构覆盖全部水平。任意三项相关矩阵共享一个接近 1 的区间。 |
+| [Tan 等，2026 年 12 月 14 日](https://github.com/mrzhsz3210/gaussian-bh-research/blob/v1.4.0/certificates/dawn/twoside/three.md) | 三项任意相关，水平不超过 10%。还允许非零均值。 |
+| [本项目三项证明草稿，2026 年 12 月 14 日](https://github.com/FrancisXZhang/open-problems-with-ai/blob/cb766f5f45a632949e246ac54b680e65661a04c2/statistics/gaussian-simes/notebook/573-576/573-three-levels.md) | 全局零假设下，三项双侧高斯检验、任意相关矩阵、全部水平，含奇异矩阵与等号条件。 |
+
 ## 与推论 4 的关系
 
 Wentao Meng 的 [Hexagon 预印本第一版（2026 年 12 月 1 日）](https://hexagonmath.org/2612.00070v1)研究 Benjamini–Hochberg（BH）程序的错误发现率何时可能超过目标水平。文中[第 6 页的命题 3 和推论 4](https://hexagonmath.org/pdf/2612.00070v1#page=6)说明了**为什么三项检验的关键在于三个零假设同时成立的情形**。
@@ -43,7 +56,7 @@ Meng 的推论 4(i) 已排除真实零假设少于三个的反例。结合上述
 
 涉及非零均值时，必须用到表中另外几行的论证。本稿定理 1 本身只讨论全局零假设。以上是对照两份工作得到的条件性推论，仍待独立复核，与 Meng 在更高维数中给出的反例相容。[Tan 等人 12 月 14 日的补充稿](https://github.com/mrzhsz3210/gaussian-bh-research/blob/v1.4.0/certificates/dawn/twoside/three.md)也直接讨论了三项任意均值的情形，覆盖所有不超过 10% 的水平。
 
-[首页六项工作对比表](../../README.zh-CN.md#三项检验与已有结果的比较) · [12 月 14 日的三项证明原稿](https://github.com/FrancisXZhang/open-problems-with-ai/blob/cb766f5f45a632949e246ac54b680e65661a04c2/statistics/gaussian-simes/notebook/573-576/573-three-levels.md)
+[六项工作对比表](#三项检验与已有结果的比较) · [12 月 14 日的三项证明原稿](https://github.com/FrancisXZhang/open-problems-with-ai/blob/cb766f5f45a632949e246ac54b680e65661a04c2/statistics/gaussian-simes/notebook/573-576/573-three-levels.md)
 
 ## 已发表的研究
 
