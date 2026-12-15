@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [A limit of conditioning / 条件比较的局限](statistics/gaussian-simes/notebook/833-836/836-conditional-guide.md)**
+
+In a 32-test example the expected share of a triple exceeds its mass on a rare outside event. The unconditional Simes inequality holds strictly for the very same matrix. The proof draft awaits independent review.\
+在 32 项的具体例子中，固定一小部分外部数据时，三元组期望份额超过其质量。同一矩阵仍严格满足无条件 Simes 不等式。证明草稿待独立复核。
+
 **001 · [Bounded groups / 组大小有界](statistics/gaussian-simes/notebook/825-832/832-fixed-guide.md)**
 
 The draft gives a positive correlation bound depending on the maximum group size for any number of independent groups with equal weights within each group. Its proof is nonquantitative and awaits independent review.\

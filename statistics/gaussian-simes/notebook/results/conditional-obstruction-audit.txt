@@ -1,0 +1,5 @@
+Upper bound for the limiting conditional coefficient: -1015023412/65663356275
+Matrix minors, rational error bounds and deletion identity passed
+Forced masses passed for 62 two-bin cases and the 32-test example
+Near-pair selection examples: 107406
+The analytic probability argument still needs independent review.

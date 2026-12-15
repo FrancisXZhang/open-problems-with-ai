@@ -101,6 +101,9 @@ The [triple check](notebook/checks/audit_pooled_triples.py) uses the same comman
 The [group check](notebook/checks/audit_fixed_blocks.py) uses the same command for [weak correlations within bounded groups](notebook/825-832/832-fixed-guide.md). Its [log](notebook/results/fixed-blocks-audit.txt) records finite checks of boundary counts, permutations and swaps.\
 同一命令还运行[分组核验](notebook/checks/audit_fixed_blocks.py)。[记录](notebook/results/fixed-blocks-audit.txt)覆盖[组大小有界的弱相关判据](notebook/825-832/832-fixed-guide.md)中的门槛计数、排列和交换。
 
+The same command checks the [conditional example](notebook/833-836/836-conditional-guide.md). Its [program](notebook/checks/audit_conditional_obstruction.py) uses exact fractions for the correlation matrix and error estimates. See the [output](notebook/results/conditional-obstruction-audit.txt).\
+同一命令还核验[条件份额反例](notebook/833-836/836-conditional-guide.md)。[程序](notebook/checks/audit_conditional_obstruction.py)使用精确分数检查相关矩阵与误差界，见[记录](notebook/results/conditional-obstruction-audit.txt)。
+
 ## Projection and correlation graphs / 中心投影与相关图
 
 Use Python 3.10 or later and python-flint 0.9.0. Run from this directory with assertions enabled.\
@@ -849,5 +852,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 173 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 173 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 174 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 174 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
