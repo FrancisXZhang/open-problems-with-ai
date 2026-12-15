@@ -1,0 +1,10 @@
+Acceptance and jump tables: 625 label assignments
+Singular example. Level in units of 1/10000, acceptance in units of 1e-12
+500 951760769851 951760769852
+1000 904956874300 904956874301
+5000 544429339531 544429339532
+9000 133740846882 133740846883
+9999 132761666 132761667
+Independent-coordinate coefficients checked: 510
+Covariance perturbation constants: PASS
+PASS

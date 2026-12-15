@@ -212,6 +212,20 @@ For [Notes 1035–1039](notebook/1035-1039/1039-joint-guide.md), the [twenty-fou
 For [Notes 1040–1045](notebook/1040-1045/1045-transition-guide.md), the [twenty-fifth script](notebook/checks/check_critical_kernel.py) uses a direct integral and an independent series with 192-bit Arb to enclose the crossover on the critical line. See the [output](notebook/results/critical-kernel-checks.txt).\
 对[第 1040 至 1045 篇](notebook/1040-1045/1045-transition-guide.md)，[第二十五个脚本](notebook/checks/check_critical_kernel.py)以 192 位 Arb 用直接积分和独立级数分别包围临界线上的分界点。见[输出](notebook/results/critical-kernel-checks.txt)。
 
+## Two pairs with a shared direction / 两对检验共享方向
+
+Run the two checks for [Notes 1224–1229](notebook/1224-1229/1229-shared-guide.md) from statistics/gaussian-simes. Use Python 3.10+, python-flint 0.9.0 and NumPy with signed 64-bit integer products (tested with 2.2.6). Allow several minutes with six workers. Set SIME_WORKERS=1 for a single process worker. The earlier spectral, low and high level checks are separate.\
+在 statistics/gaussian-simes 下运行[第 1224 至 1229 篇](notebook/1224-1229/1229-shared-guide.md)的两项核验。使用 Python 3.10 以上、python-flint 0.9.0 和支持有符号 64 位整数矩阵乘法的 NumPy，测试版本为 2.2.6。默认六个工作进程，通常需要几分钟。设 SIME_WORKERS=1 可改为单工作进程。此前的谱区间和低、高水平核验分别运行。
+
+~~~sh
+python3 -B replay.py --shared-pairs
+~~~
+
+| Check / 核验 | Output / 输出 |
+| --- | --- |
+| [Single-pair integrals and interpolation / 单对积分和插值](notebook/checks/check_shared_pairs.py) | [Levels / 水平区间](notebook/results/shared-pairs.txt) |
+| [Labels, Hermite moments and the singular example / 分档、Hermite 矩及奇异例子](notebook/checks/audit_shared_pairs.py) | [Enclosures / 区间核对](notebook/results/shared-pairs-audit.txt) |
+
 ## Spectral intervals / 谱区间
 
 Run the three checks for [Notes 1217–1223](notebook/1217-1223/1223-dense-guide.md) from statistics/gaussian-simes. They use the dependencies and interval routines in the two-group section below. For four tests the low end also uses [Note 1060](notebook/1046-1062/1060-four-low.md) and its separate checks.\

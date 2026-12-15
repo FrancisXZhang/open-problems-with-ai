@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Two pairs with a shared direction / 两对检验共享方向](statistics/gaussian-simes/notebook/1224-1229/1229-shared-guide.md)**
+
+All levels are covered when the two within-pair correlations are in $[-0.75,0.75]$ and the four cross correlations are equal. This includes the singular case with all correlations $-1/3$. A comparison estimate gives a small explicit neighborhood. The general conjecture remains unresolved here and the drafts await independent review.\
+两对内部相关在 $[-0.75,0.75]$ 内、四个交叉相关相等时覆盖全部水平，包括所有相关均为 $-1/3$ 的奇异情形。概率比较界还给出一个小的显式邻域。一般猜想在本项目尚未解决，草稿待独立复核。
+
 **001 · [Spectral intervals / 谱区间](statistics/gaussian-simes/notebook/1217-1223/1223-dense-guide.md)**
 
 Averaging over signed permutations gives a coefficient bound in every finite dimension. Interval checks cover all levels when the eigenvalues lie in $[0.15,1.85]$ for four tests, $[0.25,1.75]$ for five or $[0.30,1.70]$ for six. Mixed signs are allowed. The general conjecture remains unresolved here and the drafts await independent review.\

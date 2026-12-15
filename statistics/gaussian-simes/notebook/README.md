@@ -7,6 +7,7 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [1224–1229](1224-1229/1229-shared-guide.md) | Two pairs, singular endpoints and a Gaussian comparison bound / 两对检验、奇异端点与高斯概率比较界 |
 | [1217–1223](1217-1223/1223-dense-guide.md) | Signed permutations and spectral intervals for four to six tests / 带符号置换与四至六项的谱区间 |
 | [1209–1216](1209-1216/1216-blocks-guide.md) | Two groups of Gaussian tests and a limit for tight clusters / 两组高斯检验和集中组的极限 |
 | [1206–1208](1206-1208/1208-rotations-guide.md) | Two nearly equal singular values up to 0.98 / 两个相近的奇异值，上限 0.98 |
