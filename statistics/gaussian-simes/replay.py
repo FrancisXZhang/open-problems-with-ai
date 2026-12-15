@@ -120,6 +120,9 @@ PROJECTION_GRAPH = [
     ('check_projection_graph.py', 'projection-graph-checks.txt'),
     ('audit_projection_graph.py', 'projection-graph-audit.txt'),
 ]
+REFERENCE_SHIFT = [
+    ('check_coherent_groups.py', 'coherent-groups-checks.txt'),
+]
 INDEPENDENT_GROUPS = [
     ('check_ray_ranks.py', 'ray-ranks-checks.txt'),
     ('check_ray_integrals.py', 'ray-integrals-checks.txt'),
@@ -427,6 +430,42 @@ def check_independent_tables(program, output):
     print(f'PASS independent group tables ({len(actual)} entries and four examples)')
 
 
+def check_weight_tables(output):
+    from fractions import Fraction as F
+    import re
+
+    def read(name, index=0):
+        text = (BOOK / '1082-1087' / name).read_text(encoding='utf-8')
+        block = [b for b in text.split('\n\n') if b.startswith('|')][index]
+        return [[s.strip() for s in line.strip('|').split('|')]
+                for line in block.splitlines()[2:]]
+
+    def value(s):
+        match = re.fullmatch(r'\$10\^\{(\d+)\}\$', s)
+        return 10**int(match[1]) if match else F(s.strip('$'))
+
+    table = [[value(s) for s in row] for row in read('1084-weight-table.md')]
+    actual = [[F(s) for s in line.split()[:6]] for line in output.splitlines()
+              if line.startswith('.')]
+    if len(table) != 31 or table != actual:
+        raise SystemExit('The bounds in Note 1084 differ from the checked values.')
+    main = '1086-unbounded-groups.md'
+    base = [[value(s) for s in row] for row in read(main, 1)]
+    suffix = [[F(1, 4), 18, 360], [F(1, 5), 200, 180]]
+    anchors = [[c, m, u, b] for level, c, n, m, u, b in actual
+               if level == F(1, 20) and n == m and m in (45, 550)]
+    if len(anchors) != 2 or base != [a+t for a, t in zip(anchors, suffix)]:
+        raise SystemExit('The two choices of constants in Note 1086 have changed.')
+    conditions = [
+        ['0.87', r'$1/(1.3 k)\le g_D\le 1.3/k$'],
+        ['0.90', r'$1/(14 k)\le g_D\le 14/k$'],
+        ['0.90', r'$k^{-2}\le g_D\le k^{-7/10}$'],
+    ]
+    if read(main) != conditions or read('1087-reference-guide.md') != conditions:
+        raise SystemExit('Check the group weights in Notes 1086 and 1087.')
+    print('PASS 31 numerical bounds, two parameter choices and three group weight ranges')
+
+
 def replay(program, log, tmp):
     if program.endswith('.smt2'):
         exe = shutil.which('z3')
@@ -445,6 +484,8 @@ def replay(program, log, tmp):
                          text=True, encoding='utf-8', stdout=subprocess.PIPE)
     if program in ('check_ray_ranks.py', 'check_ray_integrals.py', 'check_group_sizes.py'):
         check_independent_tables(program, run.stdout)
+    if program == 'check_coherent_groups.py':
+        check_weight_tables(run.stdout)
     if program == 'check_first_level.py':
         check_level_table('1067-first-level-table.md', run.stdout, 5, 17)
     if program == 'check_row_gaps.py':
@@ -471,6 +512,7 @@ def main():
                        help='check random mappings, rooted forests, resampling and rounding')
     group.add_argument('--projection-graph', action='store_true',
                        help='check finite inequalities in the projection argument for correlation graphs')
+    group.add_argument('--reference-shift', action='store_true', help='check group weights and the tables in Notes 1084, 1086 and 1087')
     group.add_argument('--independent-groups', action='store_true', help='check independent groups and the tables in Notes 1076, 1079 and 1081')
     group.add_argument('--first-level', action='store_true', help='run four programs and compare the tables in Notes 1067 and 1071')
     group.add_argument('--four-low', action='store_true', help='run the eight checks for Notes 1046–1062')
@@ -525,13 +567,15 @@ def main():
     group.add_argument('--supplement',action='store_true',help='run only the five checks for Notes 236–238')
     parser.add_argument('--z3',action='store_true',help='include the 14 real-algebra checks for Note 250')
     args=parser.parse_args()
-    if (args.supplement or args.separated or args.anchor or args.neighborhood or args.two_pass or args.windows or args.example or args.queries or args.singular or args.growth or args.rows or args.dense or args.factors or args.shift or args.close or args.horizon or args.slices or args.flat or args.transfer or args.residual or args.poisson or args.quadratic or args.groups or args.energy or args.retained or args.transition or args.partners or args.clocks or args.neighbours or args.variable or args.cutoffs or args.rare_union or args.late_crossings or args.spectral_limit or args.cluster_transfer or args.pick_gap or args.joint_return or args.finite_extremizer or args.triple_trace or args.mixed_curvature or args.three_lines or args.angle_window or args.pruning or args.three_low or args.upper_three or args.three_all or args.independent_groups or args.first_level or args.four_low or args.four_high or args.projection_graph or args.forest) and (args.z3 or args.all):
-        parser.error('Use --forest, --projection-graph, --independent-groups, --first-level, --four-low, --four-high, --three-all, --upper-three, --three-low, --pruning, --angle-window, --three-lines, --triple-trace, --mixed-curvature, --finite-extremizer, --joint-return, --pick-gap, --cluster-transfer, --spectral-limit, --late-crossings, --rare-union, --cutoffs, --variable, --neighbours, --clocks, --partners, --transition, --retained, --energy, --groups, --quadratic, --poisson, --residual, --transfer, --flat, --slices, --horizon, --close, --shift, --factors, --dense, --rows, --growth, --singular, --queries, --windows, --example, --two-pass, --neighborhood, --anchor, --supplement or --separated alone, or --all for the full archive.')
+    if (args.supplement or args.separated or args.anchor or args.neighborhood or args.two_pass or args.windows or args.example or args.queries or args.singular or args.growth or args.rows or args.dense or args.factors or args.shift or args.close or args.horizon or args.slices or args.flat or args.transfer or args.residual or args.poisson or args.quadratic or args.groups or args.energy or args.retained or args.transition or args.partners or args.clocks or args.neighbours or args.variable or args.cutoffs or args.rare_union or args.late_crossings or args.spectral_limit or args.cluster_transfer or args.pick_gap or args.joint_return or args.finite_extremizer or args.triple_trace or args.mixed_curvature or args.three_lines or args.angle_window or args.pruning or args.three_low or args.upper_three or args.three_all or args.reference_shift or args.independent_groups or args.first_level or args.four_low or args.four_high or args.projection_graph or args.forest) and (args.z3 or args.all):
+        parser.error('Use --forest, --projection-graph, --reference-shift, --independent-groups, --first-level, --four-low, --four-high, --three-all, --upper-three, --three-low, --pruning, --angle-window, --three-lines, --triple-trace, --mixed-curvature, --finite-extremizer, --joint-return, --pick-gap, --cluster-transfer, --spectral-limit, --late-crossings, --rare-union, --cutoffs, --variable, --neighbours, --clocks, --partners, --transition, --retained, --energy, --groups, --quadratic, --poisson, --residual, --transfer, --flat, --slices, --horizon, --close, --shift, --factors, --dense, --rows, --growth, --singular, --queries, --windows, --example, --two-pass, --neighborhood, --anchor, --supplement or --separated alone, or --all for the full archive.')
     selected = CORE
     if args.forest:
         selected = FOREST
     elif args.projection_graph:
         selected = PROJECTION_GRAPH
+    elif args.reference_shift:
+        selected = REFERENCE_SHIFT
     elif args.independent_groups:
         selected = INDEPENDENT_GROUPS
     elif args.first_level:
@@ -636,7 +680,7 @@ def main():
     if args.z3 or args.all:
         tasks.append(FORMAL[0])
     if args.all:
-        tasks.extend(FORMAL[1:] + REVISION3 + SUPPLEMENT + SEPARATED + ANCHOR + NEIGHBORHOOD + TWO_PASS + WINDOWS + QUERIES + SINGULAR + GROWTH + ROWS + DENSE + FACTORS + SHIFT + CLOSE + HORIZON + SLICES + FLAT + TRANSFER + RESIDUAL + POISSON + QUADRATIC + GROUPS + ENERGY + RETAINED + TRANSITION + PARTNERS + CLOCKS + NEIGHBOURS + VARIABLE + CUTOFFS + RARE_UNION + LATE_CROSSINGS + SPECTRAL_LIMIT + CLUSTER_TRANSFER + PICK_GAP + JOINT_RETURN + FINITE_EXTREMIZER + MIXED_CURVATURE + TRIPLE_TRACE + THREE_LINES + ANGLE_WINDOW + PRUNING + THREE_LOW + UPPER_THREE + THREE_MIDDLE + FOUR_HIGH + FOUR_LOW + FIRST_LEVEL + INDEPENDENT_GROUPS + PROJECTION_GRAPH + FOREST + EXTRA)
+        tasks.extend(FORMAL[1:] + REVISION3 + SUPPLEMENT + SEPARATED + ANCHOR + NEIGHBORHOOD + TWO_PASS + WINDOWS + QUERIES + SINGULAR + GROWTH + ROWS + DENSE + FACTORS + SHIFT + CLOSE + HORIZON + SLICES + FLAT + TRANSFER + RESIDUAL + POISSON + QUADRATIC + GROUPS + ENERGY + RETAINED + TRANSITION + PARTNERS + CLOCKS + NEIGHBOURS + VARIABLE + CUTOFFS + RARE_UNION + LATE_CROSSINGS + SPECTRAL_LIMIT + CLUSTER_TRANSFER + PICK_GAP + JOINT_RETURN + FINITE_EXTREMIZER + MIXED_CURVATURE + TRIPLE_TRACE + THREE_LINES + ANGLE_WINDOW + PRUNING + THREE_LOW + UPPER_THREE + THREE_MIDDLE + FOUR_HIGH + FOUR_LOW + FIRST_LEVEL + INDEPENDENT_GROUPS + REFERENCE_SHIFT + PROJECTION_GRAPH + FOREST + EXTRA)
     with tempfile.TemporaryDirectory(prefix='simes-') as tmp:
         for item in tasks:
             replay(*item, tmp)

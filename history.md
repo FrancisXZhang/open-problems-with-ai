@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Any number and size of independent groups / 独立组数和组内项数均不限](statistics/gaussian-simes/notebook/1082-1087/1087-reference-guide.md)**
+
+At levels up to 5%, the proof draft covers arbitrarily many independent groups of any finite size and rank when their total weights agree and within-group absolute correlations are at least 0.87. Other conditions allow unequal group weights. Independent review is pending.\
+证明草稿允许任意多个独立组，组内项数和秩均可任意大。水平不超过 5%、各组总权重相同时，组内相关绝对值至少为 0.87 即可。另有允许组权重不等的充分条件。草稿待独立复核。
+
 **001 · [Independent Gaussian groups / 独立高斯组](statistics/gaussian-simes/notebook/1074-1081/1081-independent-guide.md)**
 
 Two proof drafts treat arbitrarily many independent groups. One bounds the rank of each group. The other averages over outside observations and bounds group size. For equal weights at levels up to 5%, absolute correlations of at least 0.60 within each group suffice for groups of up to 100 tests. The general conjecture remains unresolved.\

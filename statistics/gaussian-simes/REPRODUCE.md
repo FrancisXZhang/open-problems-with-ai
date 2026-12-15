@@ -212,6 +212,18 @@ For [Notes 1035–1039](notebook/1035-1039/1039-joint-guide.md), the [twenty-fou
 For [Notes 1040–1045](notebook/1040-1045/1045-transition-guide.md), the [twenty-fifth script](notebook/checks/check_critical_kernel.py) uses a direct integral and an independent series with 192-bit Arb to enclose the crossover on the critical line. See the [output](notebook/results/critical-kernel-checks.txt).\
 对[第 1040 至 1045 篇](notebook/1040-1045/1045-transition-guide.md)，[第二十五个脚本](notebook/checks/check_critical_kernel.py)以 192 位 Arb 用直接积分和独立级数分别包围临界线上的分界点。见[输出](notebook/results/critical-kernel-checks.txt)。
 
+## Moving reference coordinates / 移动参考坐标
+
+[Notes 1082–1087](notebook/1082-1087/1087-reference-guide.md) allow arbitrarily many groups of unbounded size under correlation and weight conditions. Use Python 3.10+ and python-flint 0.9.0 from statistics/gaussian-simes.\
+[第 1082 至 1087 篇](notebook/1082-1087/1087-reference-guide.md)在相关和权重条件下同时放开组数及组内项数。在 statistics/gaussian-simes 目录使用 Python 3.10 或以上和 python-flint 0.9.0。
+
+~~~sh
+python3 -B replay.py --reference-shift
+~~~
+
+This checks the 31 parameter choices in Note 1084 and additional constants used in Notes 1085–1086. The runner compares the two main weight tables with the stated ranges. The probabilistic arguments still require mathematical review.\
+核验第 1084 篇的 31 组参数及第 1085 至 1086 篇的附加常数。复算程序也比对正文和导读的权重条件。概率论证仍需数学复核。
+
 ## Independent groups / 独立组
 
 [Notes 1074–1081](notebook/1074-1081/1081-independent-guide.md) include three programs. Run from statistics/gaussian-simes using Python 3.10+ with python-flint 0.9.0. The second command uses the standard library alone for the rank table.\
@@ -999,5 +1011,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 224 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 224 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 225 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 225 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
