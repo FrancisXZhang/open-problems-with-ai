@@ -1,0 +1,4 @@
+Grid cells, forced coordinates, nonuniform terms 16968 67401 7079
+Deletion paths and marked selections 1957 75973
+Outside configurations, accepted, pivot crossings 15552 11562 20592
+Finite checks passed. Analytic inequalities require separate review.

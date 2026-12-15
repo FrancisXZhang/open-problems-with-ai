@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Uniform spectral radius / 统一谱半径](statistics/gaussian-simes/notebook/862-868/868-radius-guide.md)**
+
+For any prescribed upper level below 1, the draft gives a spectral bound independent of the weights and the number of tests. It allows absolute row sums to grow without bound. The radius is very small and the proof awaits independent review.\
+对任意给定的小于 1 的水平上限，草稿给出不依赖权重和检验数的谱界，允许绝对行和发散。半径很小，待独立复核。
+
 **001 · [Two criteria for unequal weights / 不等权检验的两个判据](statistics/gaussian-simes/notebook/853-861/861-signed-guide.md)**
 
 A weighted spectral bound preserves correlation signs at every level. A separate row sum criterion is uniform in the weights and dimension up to any prescribed level below 1. Both bounds are very small and await independent review.\
