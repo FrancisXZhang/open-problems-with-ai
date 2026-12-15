@@ -1,0 +1,10 @@
+Arb precision 384
+Forced totals checked by direct sorting on 37349 cells.
+m 16 alpha denominator 10000000000000000000000000000000000000000000000000000000000000000 r = 10^-70 noise = 10^-286 rows 238
+Full deficit coefficient times 10^136 strictly between 5049220696 and 5049220697
+Increase of coefficient after any deletion times 10^140 strictly between 5473341536 and 5473341537
+Positive definite model: full probability below alpha and above every deletion by more than 10^-271
+m 512 alpha denominator 20 r = 10^-7 noise = 10^-31 rows 324870
+Full deficit coefficient times 10^13 strictly between 1798105096 and 1798105097
+Increase of coefficient after any deletion times 10^18 strictly between 1256934329 and 1256934330
+Positive definite model: full probability below alpha and above every deletion by more than 10^-23

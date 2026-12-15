@@ -188,6 +188,12 @@ For [Notes 991–995](notebook/991-995/995-large-guide.md), the [sixteenth scrip
 For [Notes 996–1003](notebook/996-1003/1003-degree-guide.md), the [seventeenth script](notebook/checks/check_graph_expansion.py) checks the connected-set expansion on all 1,024 labeled graphs on five vertices, the support conditions and weighted replacements. See the [output](notebook/results/graph-expansion-checks.txt).\
 对[第 996 至 1003 篇](notebook/996-1003/1003-degree-guide.md)，[第十七个脚本](notebook/checks/check_graph_expansion.py)在五个顶点的全部 1024 张带标号简单图上核对连通集展开，另检查支集条件及带权替换。见[输出](notebook/results/graph-expansion-checks.txt)。
 
+For [Notes 1004–1006](notebook/1004-1006/1006-deletion-guide.md), the [eighteenth script](notebook/checks/check_deletion_average.py) uses 448-bit Arb to check a proposed deletion inequality by an identity and by sorting. Both examples satisfy Simes strictly. See the [output](notebook/results/deletion-average-checks.txt).\
+对[第 1004 至 1006 篇](notebook/1004-1006/1006-deletion-guide.md)，[第十八个脚本](notebook/checks/check_deletion_average.py)以 448 位 Arb 分别用恒等式与排序法核对平均删项比较。两个例子均严格满足原 Simes 不等式。见[输出](notebook/results/deletion-average-checks.txt)。
+
+For [Notes 1007–1009](notebook/1007-1009/1009-all-deletions-guide.md), the [nineteenth script](notebook/checks/check_all_deletions.py) computes the effect of every single deletion using symmetry, integer counts and 384-bit Arb. It checks the count formula on 37,349 cells by sorting. See the [output](notebook/results/all-deletions-checks.txt).\
+对[第 1007 至 1009 篇](notebook/1007-1009/1009-all-deletions-guide.md)，[第十九个脚本](notebook/checks/check_all_deletions.py)用对称性、整数计数与 384 位 Arb 核对所有单项删除，另用排序检查 37349 个配置的计数公式。见[输出](notebook/results/all-deletions-checks.txt)。
+
 ## Projection and correlation graphs / 中心投影与相关图
 
 Use Python 3.10 or later and python-flint 0.9.0. Run from this directory with assertions enabled.\
@@ -936,5 +942,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 201 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 201 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 203 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 203 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

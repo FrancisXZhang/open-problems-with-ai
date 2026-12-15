@@ -4,6 +4,16 @@
 
 ## 2026-12-15
 
+**001 · [Every single deletion / 任意单项删除](statistics/gaussian-simes/notebook/1007-1009/1009-all-deletions-guide.md)**
+
+In a 512-test positive definite example at 5%, deleting any one test and redistributing the same level equally lowers the rejection probability. Every probability stays below 5%. This rules out the proposed induction step even when the correlation matrix is known.\
+在 512 项检验的正定例子中，删去任何一项并重新均分同一总水平，拒绝概率都下降。各概率均低于 5%。即使已知相关矩阵，也不能普遍用这种方式归纳。
+
+**001 · [Averaging over deletions / 平均删项](statistics/gaussian-simes/notebook/1004-1006/1006-deletion-guide.md)**
+
+Deleting a uniformly chosen test and redistributing the same total level need not increase the rejection probability on average. The examples satisfy Simes strictly. The draft includes a positive definite example at 5% and an analytic family starting at 16 tests.\
+随机等概率删去一项并重新均分原总水平，平均拒绝概率可能下降。例子均严格满足原 Simes 不等式。草稿给出一个 5% 水平的正定例子，以及从 16 项开始的一族解析例子。
+
 **001 · [Graphs of bounded degree / 最大度有界](statistics/gaussian-simes/notebook/996-1003/1003-degree-guide.md)**
 
 A connected-set expansion gives a quantitative bound for graphs of bounded degree and weights with bounded ratio. The sharp small-level coefficient is $4\log 2$. Note 300 already gives a qualitative equal-weight conclusion for a broader class of large systems.\

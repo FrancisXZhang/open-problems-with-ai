@@ -56,6 +56,10 @@ $$
 
 [Approximate equality / 近似等号](notebook/737-743/743-coupling-guide.md) · At fixed rank, a single pair statistic controls the distance from equality across all levels and all finite table sizes. 固定秩时，一个成对平均量能控制所有显著性水平和任意有限表长下的等号误差。
 
+[Every single deletion / 任意单项删除](notebook/1007-1009/1009-all-deletions-guide.md) · At 5% even the best deletion can lower the probability. An induction step fails. 在 5% 水平下，删去哪一项都可能降低概率，因而一条归纳思路失效。
+
+[Averaging over deletions / 平均删项](notebook/1004-1006/1006-deletion-guide.md) · A 5% example disproves an induction step while satisfying Simes strictly. 一个 5% 的例子否定平均删项的归纳步骤，同时严格满足原 Simes 不等式。
+
 [Nearly parallel directions / 相近方向](notebook/726-736/736-sphere-guide.md) · A pair integral explains how closely spaced directions affect the auxiliary ratio. A separate estimate restricts possible violations in finite block models. 二元积分给出相近方向对辅助比值的影响。另有直接限制有限分块模型可能反例的估计。
 
 [Adjacent dimensions / 相邻维数](notebook/718-725/725-rank-guide.md) · At fixed positive parameters, the difference between the auxiliary minima in dimensions $r-1$ and $r$ is $o(1/r)$. 固定正参数时，相邻维数的辅助最小值之差为 $o(1/r)$。

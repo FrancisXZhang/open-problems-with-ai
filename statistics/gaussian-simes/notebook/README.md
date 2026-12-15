@@ -7,6 +7,8 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [1007–1009](1007-1009/1009-all-deletions-guide.md) | A 5% example where every deletion lowers the probability, Simes still holds / 5% 下删去任何一项都降低概率、仍满足 Simes 的例子 |
+| [1004–1006](1004-1006/1006-deletion-guide.md) | Failure of the average deletion bound at 5%, with a positive definite example / 5% 水平下平均删项上界失效的正定例子 |
 | [996–1003](996-1003/1003-degree-guide.md) | Connected-set expansion and a sharp small-level constant for bounded degree / 连通集展开与最大度有界时的最优小水平渐近系数 |
 | [991–995](991-995/995-large-guide.md) | Large systems at fixed levels, arbitrary correlations within bounded independent groups / 固定水平下的大规模检验，组大小有界且组间独立，组内任意相关 |
 | [983–990](983-990/990-bounded-guide.md) | Independent groups of bounded size at small levels and a sharp asymptotic coefficient / 小水平下组大小有界的独立分组与最优渐近系数 |

@@ -1,0 +1,10 @@
+Arb precision 448 Hermite degree 64
+Integer comparison: 531441 > 524288
+m = 1024 alpha = 1/ 20 rho = 1/ 20 grid cells = 1456
+alpha - F times 10^18 strictly between 1004818960 and 1004818961
+F - average after deletion times 10^24 strictly between 2429150948 and 2429150949
+Positive definite perturbation: gap still above 2.4e-15.
+m = 16 alpha = 1/ 10000000000000000000000000000000000000000000000000000000000000000 rho = 1/ 10000 grid cells = 1456
+alpha - F times 10^144 strictly between 1262481760 and 1262481761
+F - average after deletion times 10^148 strictly between 1368086970 and 1368086971
+Both models satisfy the underlying Simes inequality.
