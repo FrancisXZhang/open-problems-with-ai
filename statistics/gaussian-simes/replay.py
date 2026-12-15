@@ -152,7 +152,11 @@ THREE_LINES = [
     ('check_three_lines.py', 'three-lines-checks.txt'),
     ('three-lines.smt2', 'three-lines-algebra.txt'),
 ]
-TRIPLE_TRACE = [('check_triple_trace.py', 'triple-trace-checks.txt')]
+TRIPLE_TRACE = [
+    ('check_triple_trace.py', 'triple-trace-checks.txt'),
+    ('check_negative_curvature.py', 'negative-curvature-checks.txt'),
+    ('audit_singular_star.py', 'singular-star-audit.txt'),
+]
 MIXED_CURVATURE = [
     ('check_planar_curvature.py', 'planar-curvature-checks.txt'),
     ('check_ridge_variation.py', 'ridge-variation-checks.txt'),
@@ -366,7 +370,7 @@ def main():
     group.add_argument('--pruning',action='store_true',help='run four local checks for Notes 553–558')
     group.add_argument('--angle-window',action='store_true',help='run three local checks for Notes 548–552')
     group.add_argument('--three-lines',action='store_true',help='run two local checks for Notes 545–547')
-    group.add_argument('--triple-trace',action='store_true',help='run the interval check for Notes 904–909')
+    group.add_argument('--triple-trace',action='store_true',help='run the three checks for Notes 904–917')
     group.add_argument('--mixed-curvature',action='store_true',help='run three local checks for Notes 536–544')
     group.add_argument('--finite-extremizer',action='store_true',help='run two local checks for Notes 530–535')
     group.add_argument('--joint-return',action='store_true',help='run the three local checks for Notes 521–527')

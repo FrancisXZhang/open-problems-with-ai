@@ -143,6 +143,9 @@ python3 -B replay.py --triple-trace
 The [program](notebook/checks/check_triple_trace.py) takes two routes through the derivatives in 24 cases and checks 144 directed bounds. See the [comparison](notebook/904-909/908-trace-checks.md) and [results](notebook/results/triple-trace-checks.txt).\
 [程序](notebook/checks/check_triple_trace.py)用两套算法核对 24 个配置的导数和及 144 个有向下界。参见[比较说明](notebook/904-909/908-trace-checks.md)与[记录](notebook/results/triple-trace-checks.txt)。
 
+The same command also checks [Notes 910–917](notebook/910-917/917-star-guide.md). The [curvature example](notebook/checks/check_negative_curvature.py) has [interval bounds](notebook/results/negative-curvature-checks.txt) on three derivatives and a lower bound on acceptance. The [singular triple script](notebook/checks/audit_singular_star.py) uses rational arithmetic to check the level cutoff and the constants. It checks the rescaling map on 24,623 finite inputs. See the [log](notebook/results/singular-star-audit.txt).\
+同一命令也核验[第 910 至 917 篇](notebook/910-917/917-star-guide.md)。[曲率算例](notebook/checks/check_negative_curvature.py)给出三个导数及接受概率的[区间界](notebook/results/negative-curvature-checks.txt)。[奇异三元组脚本](notebook/checks/audit_singular_star.py)用有理数核验水平临界值和常数，在 24,623 个有限输入上检查缩放映射。见[记录](notebook/results/singular-star-audit.txt)。
+
 ## Projection and correlation graphs / 中心投影与相关图
 
 Use Python 3.10 or later and python-flint 0.9.0. Run from this directory with assertions enabled.\
@@ -891,5 +894,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 185 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 185 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 187 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 187 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

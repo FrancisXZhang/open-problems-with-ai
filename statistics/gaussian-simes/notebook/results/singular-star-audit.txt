@@ -1,0 +1,6 @@
+Positive root in (0.08595258047,0.08595258049)
+Level in (0.93150411293,0.93150411297)
+Endpoint signs for 3T-Gh: below -1e-13 and above 1e-13
+Upper bound on required gap: 101306/1126104525 < 9/100000
+Scaling checks: 24623 changed middle threshold: 7442 gaps over twice the mass: 4804
+Averaged comparison factor: 221/225 < 1

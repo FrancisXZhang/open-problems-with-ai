@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Singular triples / 奇异三元组](statistics/gaussian-simes/notebook/910-917/917-star-guide.md)**
+
+For two independent standard normal variables and their standardized sum, the draft gives a conditional cutoff near 0.9315. In the equal-weight model it covers all levels up to 10,000 tests from independent groups. A density comparison covers a single such group plus any finite number of independent single tests at all levels.\
+对两个独立标准正态及其标准化和，草稿给出约为 0.9315 的条件份额临界水平。在等权模型中，独立分组的检验总数不超过一万时覆盖全部水平。密度比较还处理一组和任意多个独立单项在全部水平的等权情形。
+
 **001 · [Three equal absolute correlations / 三条相关的绝对值相等](statistics/gaussian-simes/notebook/904-909/909-trace-guide.md)**
 
 A second derivative comparison gives a proof draft for a single triple with equal absolute correlations, arbitrary positive weights and all levels. A circle average includes the singular endpoint. Two interval computations agree on 24 cases.\
