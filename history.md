@@ -2,6 +2,13 @@
 
 [Catalogue / 目录](CONTENTS.md)
 
+## 2026-12-15
+
+**001 · [Near the sphere / 靠近球面](statistics/gaussian-simes/notebook/671-675/)**
+
+Sharing the noise in a small group gives a necessary condition for accumulation at the unit sphere. Two explicit sequences show the scope of this exclusion. The analytic argument awaits independent review.\
+让小组内的多个方向共享噪声，得到向单位球面聚集时的一个必要条件。两组显式序列说明该条件能排除的范围。解析论证待独立复核。
+
 ## 2026-12-14
 
 **001 · [Second variation / 二阶变化](statistics/gaussian-simes/notebook/653-670/)**

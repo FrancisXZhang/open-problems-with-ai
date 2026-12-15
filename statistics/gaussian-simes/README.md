@@ -23,6 +23,8 @@ $$
 | [Unequal groups / 不等组重](notebook/277-282/) | $m\le\alpha^{-L}$, fixed / 固定 $L\ge1$ | Row and eigenvalue bounds after merging / 合并后须满足行与谱条件 |
 | [Local weight / 邻域总权重](notebook/262-267/267-two-pass.md) | Any finite $m$ / 任意有限项数 | $\min_i\sum_{j:\sqrt{1-\rho_{ij}^2}\le10^{-4}} 1\ge m\alpha^{19/20}$ |
 
+[Near the sphere / 靠近球面](notebook/671-675/) · A necessary concentration bound for interior directions converging in norm to a unit vector. 内部方向按范数趋于单位向量时必须满足的集中条件。
+
 [Second variation / 二阶变化](notebook/653-670/) · At the selected minimum, changes of direction weights must satisfy a weighted inequality comparing pairs of times. 选出的最小模型必须满足一条比较两个时刻的加权不等式。
 
 [Adding one test / 增加一个检验](notebook/650-652/) · Small random masses contribute to the second derivative at a repeated test. 在重合检验处计算二阶导数需要计入任意小的随机质量。
