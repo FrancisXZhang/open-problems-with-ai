@@ -1,0 +1,12 @@
+Three exact polynomial identities and the series cutoff passed.
+Arb precision 144
+lambda=0/1, cutoff=24, both enclosures times 10^14 between 4586251754343 and 4586251754344
+lambda=1/20, cutoff=48, both enclosures times 10^14 between 4774503219120 and 4774503219121
+lambda=1/4, cutoff=135, both enclosures times 10^14 between 5700890389194 and 5700890389195
+lambda=1/2, cutoff=450, both enclosures times 10^14 between 7509519418214 and 7509519418215
+Finite coefficients at alpha=1/20, Arb precision 320
+n=2^8, normalized coefficient times 10^12 between 2374647418 and 2374647419
+n=2^16, normalized coefficient times 10^12 between 21632292194 and 21632292195
+n=2^32, normalized coefficient times 10^12 between 33523567375 and 33523567376
+n=2^64, normalized coefficient times 10^12 between 40344218182 and 40344218183
+The all-level sign argument is analytic.

@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [A deletion obstruction at every level / 每个水平都有删项障碍](statistics/gaussian-simes/notebook/1010-1015/1015-any-level-guide.md)**
+
+At each fixed level between zero and one, positive definite examples defeat every single deletion with equal redistribution. An integral with a positive integrand determines the sign. The examples satisfy the original Simes inequality.\
+对 0 与 1 之间每个固定水平，都有正定例子使单项删除并重新均分权重的归纳式失效。一个被积函数为正的积分决定比较方向。这些例子满足原 Simes 不等式。
+
 **001 · [Every single deletion / 任意单项删除](statistics/gaussian-simes/notebook/1007-1009/1009-all-deletions-guide.md)**
 
 In a 512-test positive definite example at 5%, deleting any one test and redistributing the same level equally lowers the rejection probability. Every probability stays below 5%. This rules out the proposed induction step even when the correlation matrix is known.\

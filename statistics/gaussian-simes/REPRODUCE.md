@@ -194,6 +194,9 @@ For [Notes 1004–1006](notebook/1004-1006/1006-deletion-guide.md), the [eightee
 For [Notes 1007–1009](notebook/1007-1009/1009-all-deletions-guide.md), the [nineteenth script](notebook/checks/check_all_deletions.py) computes the effect of every single deletion using symmetry, integer counts and 384-bit Arb. It checks the count formula on 37,349 cells by sorting. See the [output](notebook/results/all-deletions-checks.txt).\
 对[第 1007 至 1009 篇](notebook/1007-1009/1009-all-deletions-guide.md)，[第十九个脚本](notebook/checks/check_all_deletions.py)用对称性、整数计数与 384 位 Arb 核对所有单项删除，另用排序检查 37349 个配置的计数公式。见[输出](notebook/results/all-deletions-checks.txt)。
 
+For [Notes 1010–1015](notebook/1010-1015/1015-any-level-guide.md), the [twentieth script](notebook/checks/check_deletion_limit.py) checks three polynomial identities and compares the series and integral at four parameter values with 144-bit Arb. See the [output](notebook/results/deletion-limit-checks.txt).\
+对[第 1010 至 1015 篇](notebook/1010-1015/1015-any-level-guide.md)，[第二十个脚本](notebook/checks/check_deletion_limit.py)检查三个多项式恒等式，并以 144 位 Arb 在四个参数值上比较级数与积分。见[输出](notebook/results/deletion-limit-checks.txt)。
+
 ## Projection and correlation graphs / 中心投影与相关图
 
 Use Python 3.10 or later and python-flint 0.9.0. Run from this directory with assertions enabled.\
@@ -942,5 +945,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 203 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 203 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 204 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 204 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

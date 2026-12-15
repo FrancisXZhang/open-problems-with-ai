@@ -7,6 +7,7 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [1010–1015](1010-1015/1015-any-level-guide.md) | At every fixed level there are examples where every deletion lowers the rejection probability / 每个固定水平下都有删去任何一项后概率降低的例子 |
 | [1007–1009](1007-1009/1009-all-deletions-guide.md) | A 5% example where every deletion lowers the probability, Simes still holds / 5% 下删去任何一项都降低概率、仍满足 Simes 的例子 |
 | [1004–1006](1004-1006/1006-deletion-guide.md) | Failure of the average deletion bound at 5%, with a positive definite example / 5% 水平下平均删项上界失效的正定例子 |
 | [996–1003](996-1003/1003-degree-guide.md) | Connected-set expansion and a sharp small-level constant for bounded degree / 连通集展开与最大度有界时的最优小水平渐近系数 |

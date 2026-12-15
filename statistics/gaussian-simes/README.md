@@ -56,6 +56,8 @@ $$
 
 [Approximate equality / 近似等号](notebook/737-743/743-coupling-guide.md) · At fixed rank, a single pair statistic controls the distance from equality across all levels and all finite table sizes. 固定秩时，一个成对平均量能控制所有显著性水平和任意有限表长下的等号误差。
 
+[A deletion obstruction at every level / 每个水平都有删项障碍](notebook/1010-1015/1015-any-level-guide.md) · A positive integral rules out the proposed deletion step at each fixed level. 正积分公式排除每一个固定水平下的单项删除归纳式。
+
 [Every single deletion / 任意单项删除](notebook/1007-1009/1009-all-deletions-guide.md) · At 5% even the best deletion can lower the probability. An induction step fails. 在 5% 水平下，删去哪一项都可能降低概率，因而一条归纳思路失效。
 
 [Averaging over deletions / 平均删项](notebook/1004-1006/1006-deletion-guide.md) · A 5% example disproves an induction step while satisfying Simes strictly. 一个 5% 的例子否定平均删项的归纳步骤，同时严格满足原 Simes 不等式。
