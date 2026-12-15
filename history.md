@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Dependent pairs / 组间相关的成对检验](statistics/gaussian-simes/notebook/837-846/846-contrasts-guide.md)**
+
+The drafts cover nearly coincident pairs with arbitrary correlations among their differences, including a singular family of rank $N+1$ for $2N$ tests. A separate criterion uses a logarithmically weighted sum of squared correlations. Independent review is pending.\
+成对检验的两个方向足够接近时，在中心满足所列条件下，各对的差可以任意相关。例子包括 $2N$ 项、秩 $N+1$ 的奇异族。另给出相关平方和的对数加权条件。待独立复核。
+
 **001 · [A limit of conditioning / 条件比较的局限](statistics/gaussian-simes/notebook/833-836/836-conditional-guide.md)**
 
 In a 32-test example the expected share of a triple exceeds its mass on a rare outside event. The unconditional Simes inequality holds strictly for the very same matrix. The proof draft awaits independent review.\

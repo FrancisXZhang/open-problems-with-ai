@@ -1,0 +1,6 @@
+Pair decisions and negative cases 43610 5024
+Random maps for mixed moments 8960
+Signed chain integrals and derivative assignments 6 36696
+Even multigraphs and those on at least three vertices 216 198
+Remainder coefficient bound 1079334229/23456246661120
+Finite checks passed. Analytic claims require separate review.

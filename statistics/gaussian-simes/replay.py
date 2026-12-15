@@ -105,6 +105,7 @@ FOREST = [
     ('audit_pooled_triples.py', 'pooled-triples-audit.txt'),
     ('audit_fixed_blocks.py', 'fixed-blocks-audit.txt'),
     ('audit_conditional_obstruction.py', 'conditional-obstruction-audit.txt'),
+    ('audit_shared_contrasts.py', 'shared-contrasts-audit.txt'),
 ]
 PROJECTION_GRAPH = [
     ('check_projection_graph.py', 'projection-graph-checks.txt'),
