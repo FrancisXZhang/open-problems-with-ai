@@ -1,0 +1,19 @@
+Arb precision 448
+alpha=1/20, H=1. Series cutoff at 120 selected unit tests.
+m=2^4
+  p=4: normalized gap times 10^8 between 250417212 and 250417213
+  p=5: normalized gap times 10^8 between 208798278 and 208808402
+m=2^8
+  p=4: normalized gap times 10^8 between 265394336 and 265394337
+  p=5: normalized gap times 10^8 between 238016591 and 238016993
+m=2^16
+  p=4: normalized gap times 10^8 between 276804199 and 276804200
+  p=5: normalized gap times 10^8 between 260378189 and 260378191
+m=2^32
+  p=4: normalized gap times 10^8 between 284413001 and 284413002
+  p=5: normalized gap times 10^8 between 275072818 and 275072819
+m=2^64
+  p=4: normalized gap times 10^8 between 288880795 and 288880796
+  p=5: normalized gap times 10^8 between 283579738 and 283579739
+All finite power and gap checks passed.
+Best possible asymptotic coefficients require the analytic argument.

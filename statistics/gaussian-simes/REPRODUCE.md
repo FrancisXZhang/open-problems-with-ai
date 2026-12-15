@@ -200,6 +200,9 @@ For [Notes 1010–1015](notebook/1010-1015/1015-any-level-guide.md), the [twenti
 For [Notes 1016–1022](notebook/1016-1022/1022-sharp-guide.md), the [twenty-first script](notebook/checks/check_sharp_degree.py) checks polynomial identities and encloses each of 20 values by both a series and an integral with 160-bit Arb. See the [output](notebook/results/sharp-degree-checks.txt).\
 对[第 1016 至 1022 篇](notebook/1016-1022/1022-sharp-guide.md)，[第二十一个脚本](notebook/checks/check_sharp_degree.py)核查多项式恒等式，并以 160 位 Arb 从级数和积分分别包围 20 组系数。见[输出](notebook/results/sharp-degree-checks.txt)。
 
+For [Notes 1023–1028](notebook/1023-1028/1028-row-guide.md), the [twenty-second script](notebook/checks/check_row_power.py) uses exact rational comparisons for the fourth and fifth powers and 448-bit Arb enclosures of ten finite examples. See the [output](notebook/results/row-power-checks.txt).\
+对[第 1023 至 1028 篇](notebook/1023-1028/1028-row-guide.md)，[第二十二个脚本](notebook/checks/check_row_power.py)用有理数核查四次和五次幂约束，用 448 位 Arb 包围十个有限维例子的余量。见[输出](notebook/results/row-power-checks.txt)。
+
 ## Projection and correlation graphs / 中心投影与相关图
 
 Use Python 3.10 or later and python-flint 0.9.0. Run from this directory with assertions enabled.\
@@ -948,5 +951,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 205 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 205 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 206 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 206 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

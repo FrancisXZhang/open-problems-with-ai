@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Dense correlation matrices / 稠密相关矩阵](statistics/gaussian-simes/notebook/1023-1028/1028-row-guide.md)**
+
+The new draft permits every correlation to be nonzero under a fixed bound on the sum of powers of absolute correlations in each row. At integer bounds the sharp limiting coefficient drops when the power increases past four.\
+新草稿允许所有相关均非零，要求每行非对角相关绝对值的幂和有固定上限。上限为整数时，幂次超过四后，最佳极限系数下降。
+
 **001 · [Sharp asymptotic margins / 最佳渐近余量](statistics/gaussian-simes/notebook/1016-1022/1022-sharp-guide.md)**
 
 The draft derives the best asymptotic coefficient at each fixed level for bounded-degree correlation graphs. Matching examples use one weakly correlated pair with copies and an independent exterior. The starting dimension is unknown.\

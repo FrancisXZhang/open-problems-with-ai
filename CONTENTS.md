@@ -54,6 +54,8 @@ The [drafts](statistics/gaussian-simes/) await independent review. The drafts co
 
 [Approximate equality / 近似等号](statistics/gaussian-simes/notebook/737-743/743-coupling-guide.md) · At fixed rank, a single pair statistic controls the distance from equality across all levels and all finite table sizes. 固定秩时，一个成对平均量能控制所有显著性水平和任意有限表长下的等号误差。
 
+[Dense correlation matrices / 稠密相关矩阵](statistics/gaussian-simes/notebook/1023-1028/1028-row-guide.md) · A sharp limit under a fixed row bound, with a transition at the fourth power. 逐行相关幂和有固定上限时的最佳渐近系数与四次幂分界。
+
 [Sharp asymptotic margins / 最佳渐近余量](statistics/gaussian-simes/notebook/1016-1022/1022-sharp-guide.md) · The limiting smallest normalized gap for a fixed maximum degree and level. 固定最大度和显著性水平时，归一化余量下确界的极限。
 
 [A deletion obstruction at every level / 每个水平都有删项障碍](statistics/gaussian-simes/notebook/1010-1015/1015-any-level-guide.md) · A positive integral rules out the proposed deletion step at each fixed level. 正积分公式排除每一个固定水平下的单项删除归纳式。
