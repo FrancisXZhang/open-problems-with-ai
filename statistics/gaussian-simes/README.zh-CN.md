@@ -4,6 +4,8 @@
 
 [完整论文](../../preprints/001-gaussian-simes/low-dimensions/paper.zh-CN.pdf) · [正文与附录](../../preprints/001-gaussian-simes/low-dimensions/README.zh-CN.md) · [形式化](formal/README.zh-CN.md) · [复算](REPRODUCE.zh-CN.md) · [早期稿件](../../preprints/001-gaussian-simes/README.zh-CN.md)
 
+[用三个传感器理解整体误报率](../../README.zh-CN.md#三个传感器的整体误报率)
+
 对任意有限个联合标准高斯边际，将双侧 p 值从小到大排序。允许奇异矩阵和任意正负相关。下式是否在所有显著性水平下成立？
 
 $$

@@ -4,6 +4,8 @@
 
 [Full paper](../../preprints/001-gaussian-simes/low-dimensions/paper.pdf) · [Source](../../preprints/001-gaussian-simes/low-dimensions/) · [Lean](formal/) · [Replay](REPRODUCE.md) · [Earlier drafts](../../preprints/001-gaussian-simes/)
 
+[How three sensors illustrate the false alarm guarantee](../../README.md#one-decision-from-three-sensors)
+
 Let $Z\sim N_m(0,R)$, with $R$ any correlation matrix, possibly singular. Set $p_i=2\Phi(-|Z_i|)$ and sort in increasing order. Does the following hold for every finite $m$ and every $0<\alpha<1$?
 
 $$
