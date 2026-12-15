@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Unit directions / 单位方向](statistics/gaussian-simes/notebook/690-698/697-dimension-zero.md)**
+
+Transferring weight between two unit directions gives constraints on the mass near them. In the auxiliary minimizer selected from a hypothetical counterexample, the unit directions in the support have Hausdorff dimension zero if present. Their [conditional p-value measure](statistics/gaussian-simes/notebook/690-698/698-singular-marks.md) is singular. This analytic argument awaits independent review. The general inequality is unresolved here.\
+在两个单位方向之间转移权重，可限制它们附近的质量。假如存在反例，所选辅助最小模型中的单位支撑方向若存在，其豪斯多夫维数为零。它们产生的[条件 p 值测度](statistics/gaussian-simes/notebook/690-698/698-singular-marks.md)是奇异的。解析论证待独立复核，一般不等式尚未解决。
+
 **001 · [A gap in noise levels / 噪声间隔](statistics/gaussian-simes/notebook/676-689/688-uniform-interior-gap.md)**
 
 The draft derives a common positive lower bound for nonzero private noise standard deviations in a selected auxiliary model, even in infinite dimensions. It still allows directions with zero private noise. The general conjecture remains open here. See the [proof guide and finite checks](statistics/gaussian-simes/notebook/676-689/689-cut-moment-checks.md). Independent review is pending.\

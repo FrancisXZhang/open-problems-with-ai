@@ -7,6 +7,7 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [690–698](690-698/) | Dimension of the unit directions and the conditional p-value distribution / 单位方向的维数和条件 p 值分布 |
 | [676–689](676-689/) | A uniform gap for interior directions in the selected model / 所选模型内部支撑方向与单位球面的统一间隔 |
 | [671–675](671-675/) | A concentration condition near the unit sphere / 单位球面附近的集中条件 |
 | [653–670](653-670/) | Joint second variation and an inequality for changes of weights / 联合二阶变化和重配权重的必要条件 |
