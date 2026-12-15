@@ -1,0 +1,10 @@
+50000 100000 q 990000 degree 340 levels by depth [(0, 200)] prefix 1941720345 extension 202091448
+100000 300000 q 990000 degree 340 levels by depth [(0, 481), (1, 38)] prefix 3898674739 extension 1254726
+300000 530000 q 990000 degree 340 levels by depth [(0, 460)] prefix 8627537523 extension 51115551
+530000 620000 q 990000 degree 350 levels by depth [(0, 258), (1, 38)] prefix 14469204978 extension 8429562
+620000 840000 q 995000 degree 600 levels by depth [(0, 667)] prefix 10383545244 extension 436459834
+840000 970000 q 996500 degree 790 levels by depth [(0, 372)] prefix 8623597425 extension 317719188
+970000 990000 q 996000 degree 695 levels by depth [(0, 54)] prefix 3432246039 extension 526840069
+990000 999000 q 996000 degree 695 levels by depth [(0, 58), (1, 14)] prefix 342886807 extension 6276542
+999000 999900 q 996000 degree 695 levels by depth [(0, 49), (1, 14), (2, 4)] prefix 34393412 extension 745447
+intervals 2707 minimum 745447 of 1099511627776

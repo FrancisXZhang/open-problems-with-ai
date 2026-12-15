@@ -1,0 +1,6 @@
+weak correlations and perturbation bounds passed
+mixed differences 400 diagonal disjointness passed
+reconstructed acceptance indicators 625 125
+endpoint integrals enclosed 19400
+uncompressed recurrence checks 16, final ordered counts 4084
+OK

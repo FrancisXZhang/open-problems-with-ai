@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Three independent tests and an arbitrary fourth / 三个独立检验加任意第四项](statistics/gaussian-simes/notebook/1188-1195/1195-star-guide.md)**
+
+The all-level draft now allows any fourth direction when the first three tests are independent. The proof uses a Bernstein recurrence, a comparison along one correlation and a separate argument near exact copies. A perturbation bound also permits three pairwise absolute correlations up to $10^{-10}$ within a triple. Independent review is pending.\
+前三项独立时，四项等权的全水平草稿现允许任意第四方向。证明使用 Bernstein 递推、单条相关边上的积分比较及近重合方向的合并。扰动界还允许其中三项的三对相关绝对值至多为 $10^{-10}$。待独立复核。
+
 **001 · [Three tests and their standardized sum / 三个检验与它们的标准化和](statistics/gaussian-simes/notebook/1178-1187/1187-sum-guide.md)**
 
 For four equal weights, a neighborhood of three independent normals and their standardized sum now has an all-level draft. Two calculations check the middle range. Separately, for the initial derivative when adding a test to three independent equal masses, the squared projection can reach one. Both arguments await independent review.\

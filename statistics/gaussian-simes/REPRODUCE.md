@@ -212,6 +212,25 @@ For [Notes 1035–1039](notebook/1035-1039/1039-joint-guide.md), the [twenty-fou
 For [Notes 1040–1045](notebook/1040-1045/1045-transition-guide.md), the [twenty-fifth script](notebook/checks/check_critical_kernel.py) uses a direct integral and an independent series with 192-bit Arb to enclose the crossover on the critical line. See the [output](notebook/results/critical-kernel-checks.txt).\
 对[第 1040 至 1045 篇](notebook/1040-1045/1045-transition-guide.md)，[第二十五个脚本](notebook/checks/check_critical_kernel.py)以 192 位 Arb 用直接积分和独立级数分别包围临界线上的分界点。见[输出](notebook/results/critical-kernel-checks.txt)。
 
+## Three independent tests and any fourth direction / 三个独立检验加任意第四项
+
+[Notes 1188–1195](notebook/1188-1195/1195-star-guide.md) use Python 3.10 or later, python-flint 0.9.0 and a GNU C++17 compiler supporting signed 128-bit integers. Run in statistics/gaussian-simes. The [C++ recurrence](notebook/checks/star_bernstein.cpp) builds in a temporary directory. The boundary check defaults to at most six workers. To limit it to one, set SIME_WORKERS=1. Allow several minutes.\
+[第 1188 至 1195 篇](notebook/1188-1195/1195-star-guide.md)使用 Python 3.10 或以上、python-flint 0.9.0 与支持有符号 128 位整数的 GNU C++17 编译器。在 statistics/gaussian-simes 目录运行。[整数递推](notebook/checks/star_bernstein.cpp)自动在临时目录编译。边界核验默认至多使用六个进程，设 SIME_WORKERS=1 可限制为一个。完整复算需要几分钟或更长时间。
+
+~~~sh
+python3 -B replay.py --star-series
+~~~
+
+| Check / 核验 | Output / 输出 |
+| --- | --- |
+| [Bernstein coefficients / Bernstein 系数](notebook/checks/check_star_bernstein.py) | [Fixed cutoff / 固定截断](notebook/results/star-bernstein-checks.txt) |
+| [Single-edge comparison / 单边积分](notebook/checks/check_star_bridge.py) | [Boundary cover / 边界覆盖](notebook/results/star-bridge-checks.txt) |
+| [Merging / 近对合并](notebook/checks/check_star_merge.py) | [Angles and double mass / 角度和双份项](notebook/results/star-merge-checks.txt) |
+| [Cross-checks / 交叉核验](notebook/checks/audit_star_bridge.py) | [Tables and recurrence / 差分表与递推](notebook/results/star-bridge-audit.txt) |
+
+[Scope of verification](notebook/1188-1195/1194-star-review.md) lists the finite checks, a correction to an exploratory bound and earlier dependencies. The mathematical arguments await independent review.\
+[核查范围](notebook/1188-1195/1194-star-review.md)说明哪些步骤已做有限核验、试算中修正的界以及对早期证明的依赖。数学推导仍待独立复核。
+
 ## Three tests and their standardized sum / 三个检验与它们的标准化和
 
 [Notes 1178–1187](notebook/1178-1187/1187-sum-guide.md) include five programs. Run in statistics/gaussian-simes with Python 3.10 or later, python-flint 0.9.0 and a C++17 compiler supporting __int128. The first command checks the new estimates. The next three revisit earlier results used in the drafts.\
@@ -1166,5 +1185,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 249 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 249 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 253 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 253 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

@@ -1,0 +1,3 @@
+angular boxes and maximum depth for each rank [(596, 14), (2353, 17), (14514, 23)]
+double mass terms 13 intervals 78 maximum depth 13
+lower bound after division by squared projection in trillionths 17197497
