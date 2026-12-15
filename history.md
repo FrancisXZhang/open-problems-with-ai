@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Interior directions / 内部方向](statistics/gaussian-simes/notebook/699-704/)**
+
+The draft relates the gradient of the direction score to the second variation. In a model with only positive private noise levels, the resulting positive semidefinite matrix has a rank bound. For mixed models, the bound uses projections orthogonal to the directions with zero private noise. The argument awaits independent review.\
+草稿联系了方向分数的梯度和二阶变化。在只有正私有噪声的模型中，所得半正定矩阵的秩有一个上界。对混合模型，上界涉及与零噪声方向正交的投影。论证待独立复核。
+
 **001 · [Unit directions / 单位方向](statistics/gaussian-simes/notebook/690-698/697-dimension-zero.md)**
 
 Transferring weight between two unit directions gives constraints on the mass near them. In the auxiliary minimizer selected from a hypothetical counterexample, the unit directions in the support have Hausdorff dimension zero if present. Their [conditional p-value measure](statistics/gaussian-simes/notebook/690-698/698-singular-marks.md) is singular. This analytic argument awaits independent review. The general inequality is unresolved here.\

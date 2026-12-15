@@ -23,6 +23,8 @@ $$
 | [Unequal groups / 不等组重](notebook/277-282/) | $m\le\alpha^{-L}$, fixed / 固定 $L\ge1$ | Row and eigenvalue bounds after merging / 合并后须满足行与谱条件 |
 | [Local weight / 邻域总权重](notebook/262-267/267-two-pass.md) | Any finite $m$ / 任意有限项数 | $\min_i\sum_{j:\sqrt{1-\rho_{ij}^2}\le10^{-4}} 1\ge m\alpha^{19/20}$ |
 
+[Interior directions / 内部方向](notebook/699-704/704-projected-kernel.md) · A positive semidefinite matrix constraint for the directions with private noise in the selected auxiliary model. 所选辅助模型中，保留私有噪声的方向必须满足一个矩阵半正定条件。
+
 [Unit directions / 单位方向](notebook/690-698/697-dimension-zero.md) · In the selected auxiliary model, the supported unit vectors form a set of Hausdorff dimension zero if present. The set may still be uncountable. 所选辅助模型中的单位支撑方向若存在，就组成豪斯多夫维数为零的集合。零维仍允许不可数集。
 
 [A gap in noise levels / 噪声间隔](notebook/676-689/688-uniform-interior-gap.md) · In the auxiliary minimizer selected from a hypothetical counterexample, all positive private noise levels have a common positive lower bound. 假如存在反例，可选出一个辅助最小模型，使其中所有非零的私有噪声标准差都有共同正下界。

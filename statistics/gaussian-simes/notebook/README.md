@@ -7,6 +7,7 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [699–704](699-704/) | Gaussian shifts, score gradients and a matrix constraint / 高斯平移、分数梯度和矩阵约束 |
 | [690–698](690-698/) | Dimension of the unit directions and the conditional p-value distribution / 单位方向的维数和条件 p 值分布 |
 | [676–689](676-689/) | A uniform gap for interior directions in the selected model / 所选模型内部支撑方向与单位球面的统一间隔 |
 | [671–675](671-675/) | A concentration condition near the unit sphere / 单位球面附近的集中条件 |
