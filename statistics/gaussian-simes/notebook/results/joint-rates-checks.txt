@@ -1,0 +1,21 @@
+Variance and coefficient bounds passed.
+Exact first and second moment cases 957
+Arb precision 160
+p=5, q=2, a=2, i=1: L=91/193
+p=5, q=2, a=2, i=5: L=91/3088
+p=5, q=2, a=3, i=1: L=273/881
+p=5, q=2, a=3, i=5: L=91/23787
+p=30, q=25, a=2, i=1: L=4/29
+p=30, q=25, a=2, i=5: L=1/116
+p=30, q=25, a=3, i=1: L=3/38
+p=30, q=25, a=3, i=5: L=1/1026
+p=75, q=10, a=2, i=1: L=1/23
+p=75, q=10, a=2, i=5: L=1/368
+p=75, q=10, a=3, i=1: L=3/131
+p=75, q=10, a=3, i=5: L=1/3537
+p=97, q=1, a=2, i=1: L=1/102
+p=97, q=1, a=2, i=5: L=1/1632
+p=97, q=1, a=3, i=1: L=3/607
+p=97, q=1, a=3, i=5: L=1/16389
+All 16 transform sums matched with tail bounds below 10^-18.
+Uniformity and optimality require the analytic proofs.

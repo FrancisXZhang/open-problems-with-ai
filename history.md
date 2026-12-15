@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [When the level approaches one / 当显著性水平趋于 1](statistics/gaussian-simes/notebook/1035-1039/1039-joint-guide.md)**
+
+A product distribution and the quadratic term of an entropy bound sharpen the estimated gap when the level approaches one. Matching examples require an additional relation between the two growth rates.\
+结合乘积分布和熵下界的二次项，改进显著性水平趋于 1 时的余量估计。匹配构造还要求两个增长指数之间满足额外关系。
+
 **001 · [Growing row bounds / 行上限增长](statistics/gaussian-simes/notebook/1029-1034/1034-growing-guide.md)**
 
 An exact identity pairs the two possible orders of adding two tests. The draft uses it to determine the best asymptotic coefficient for slowly growing row bounds. The finite identity was checked on 485 mass configurations.\

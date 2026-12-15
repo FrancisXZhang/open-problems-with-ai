@@ -7,6 +7,7 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [1035–1039](1035-1039/1039-joint-guide.md) | Sharp asymptotic margins in a regime of growing row bounds and increasing levels / 行上限与显著性水平同时增长时一段范围内的最佳渐近余量 |
 | [1029–1034](1029-1034/1034-growing-guide.md) | A finite exchange identity and sharp margins with growing row bounds / 有限交换恒等式与行上限增长时的最佳渐近余量 |
 | [1023–1028](1023-1028/1028-row-guide.md) | Sharp asymptotic margins under row bounds and the fourth power transition / 逐行相关幂和约束下的最佳渐近余量与四次幂分界 |
 | [1016–1022](1016-1022/1022-sharp-guide.md) | Sharp asymptotic margins for Gaussian correlation graphs of bounded degree / 有界度高斯相关图的最佳渐近余量 |
