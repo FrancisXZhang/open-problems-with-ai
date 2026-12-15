@@ -1,3 +1,4 @@
+Paired density correction. Threshold ratios and both quadratic endpoints passed.
 Normal tails and slopes, threshold ratios and moment checks passed.
 Arb nonpositive start 2 boxes 3529 largest denominator 32
 Rational nonpositive start 3 boxes 5256 largest denominator 48

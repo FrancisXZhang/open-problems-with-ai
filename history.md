@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Correction to the paired density estimate / 更正两个端点的密度估计](statistics/gaussian-simes/notebook/961-967/962-paired-density.md)**
+
+Two substitutions in the first version of Note 962 missed a factor. Section 1 now splits the derivative estimate into three cases. Section 2 gives the complete substitution. The script checks the additional endpoints. The statement of Note 966 is unchanged.\
+第 962 篇首版有两处代入漏掉因子。第 1 节现分三种情形控制导数，第 2 节给出完整代入式。脚本增加了对应的端点核验。第 966 篇的命题不变。
+
 **001 · [Triples allowing zero correlations / 允许零相关的三元组](statistics/gaussian-simes/notebook/961-967/967-full-guide.md)**
 
 For equal weights and levels up to 5%, each correlation inside independent triples may range from −0.5 to 0.5. The bound for dependence between groups uses the root mean square of the largest absolute correlation in each triple.\

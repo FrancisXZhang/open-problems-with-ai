@@ -54,7 +54,17 @@ def constants():
     assert 2*A(2).log()-one/4 > A(1136)/1000
     assert A(8).log() > A(7)/4
     assert a*a > A(15)/4 and 2*A(8).log() < A(5)
-    assert A(15)/4 > 3 and (A(15)/4+5)/5 < 3
+    # Note 962. Use the small and large w regimes separately.
+    X2 = a*a + 2*A(8).log()
+    assert X2.sqrt()/(2*a) < A(724)/1000
+    assert a*a/X2 > A(477)/1000
+    assert F(39,20)**2 > F(19,5)
+    for q,goal in [(F(1,2),F(69875,10**6)),
+                   (F(724,1000),F(9862712,10**9))]:
+        assert F(39,20)**2*q*(1-q)+F(477,1000)*q*q-1 == goal > 0
+    assert F(15,4)**2/(5*F(3,4)) == F(15,4)
+    assert 3+(F(15,4)-3)*F(1,4) == F(51,16) < F(15,4)
+    print("Paired density correction. Threshold ratios and both quadratic endpoints passed.")
     assert (a*a/18)/25/(A(20)**(A(9)/50)) > one/250
     gap = a*(1-A(111)/100*2/3)-A(44)/100
     assert gap > 0 and 1-(G(gap)+G(a))/2 > one/2
