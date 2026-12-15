@@ -7,6 +7,7 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [991–995](991-995/995-large-guide.md) | Large systems at fixed levels, arbitrary correlations within bounded independent groups / 固定水平下的大规模检验，组大小有界且组间独立，组内任意相关 |
 | [983–990](983-990/990-bounded-guide.md) | Independent groups of bounded size at small levels and a sharp asymptotic coefficient / 小水平下组大小有界的独立分组与最优渐近系数 |
 | [976–982](976-982/982-triples-guide.md) | All independent Gaussian triples at levels up to 5%, with equality cases / 5% 以内任意独立高斯三元组及等号条件 |
 | [975](975/975-angular-audit.md) | Direct angular integration for two singular triples / 两个奇异三元组的直接角度积分 |

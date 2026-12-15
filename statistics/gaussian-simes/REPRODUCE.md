@@ -182,6 +182,9 @@ For [Notes 976–982](notebook/976-982/982-triples-guide.md), the [fourteenth sc
 For [Notes 983–990](notebook/983-990/990-bounded-guide.md), the [fifteenth script](notebook/checks/check_bounded_groups.py) compares weighted selection rules on 30,101 cells and uses an interval calculation at nine levels for the limiting constant. See the [output](notebook/results/bounded-groups-checks.txt). The asymptotic proof is analytic.\
 对[第 983 至 990 篇](notebook/983-990/990-bounded-guide.md)，[第十五个脚本](notebook/checks/check_bounded_groups.py)在 30101 个区间配置上对比加权选择规则，并在九个水平上用区间计算核验极限常数的例子。见[输出](notebook/results/bounded-groups-checks.txt)。渐近定理使用解析证明。
 
+For [Notes 991–995](notebook/991-995/995-large-guide.md), the [sixteenth script](notebook/checks/check_limit_shares.py) checks 88,641 cells for the moment recursion and 63,680 integrals on 13,600 rays. See the [output](notebook/results/limit-shares-checks.txt).\
+对[第 991 至 995 篇](notebook/991-995/995-large-guide.md)，[第十六个脚本](notebook/checks/check_limit_shares.py)核验二阶矩递推的 88641 个配置和 13600 条射线上的 63680 个积分。见[输出](notebook/results/limit-shares-checks.txt)。
+
 ## Projection and correlation graphs / 中心投影与相关图
 
 Use Python 3.10 or later and python-flint 0.9.0. Run from this directory with assertions enabled.\
@@ -930,5 +933,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 199 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 199 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 200 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 200 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

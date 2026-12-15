@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Large systems at fixed levels / 固定水平下的大规模检验](statistics/gaussian-simes/notebook/991-995/995-large-guide.md)**
+
+With independent groups of bounded size, the proof draft covers all levels up to any fixed cap below 1 once the number of tests is sufficiently large. It gives no numerical starting size.\
+固定组大小上限且组间独立时，只要总项数充分大，草稿覆盖所有不超过给定上限的显著性水平，该上限可取任意小于 1 的正数。总项数起点尚未数值化。
+
 **001 · [Independent groups of bounded size / 组大小有界的独立分组](statistics/gaussian-simes/notebook/983-990/990-bounded-guide.md)**
 
 For each fixed maximum group size, the draft gives a positive level cutoff uniform in the number of independent groups and their internal correlation matrices. Under the normalization of Note 989 the sharp asymptotic coefficient is $4\log 2$. The cutoff is not numerical.\

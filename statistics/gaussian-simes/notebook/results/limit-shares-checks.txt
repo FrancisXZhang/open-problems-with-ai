@@ -1,0 +1,3 @@
+Moment recursion: systems with forced mass 120 cells 88641
+Rays, coordinate integrals, equality cases, intervals: 13600 63680 160 196794
+Exact checks passed. The Gaussian limit and uniformity need analytic review.
