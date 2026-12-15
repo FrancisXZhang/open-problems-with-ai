@@ -1,3 +1,7 @@
+**English**　|　[中文](GUIDE.zh-CN.md)
+
+For the latest three-test and four-test results see the [second revision](../../preprints/001-gaussian-simes/low-dimensions/README.md). This guide covers earlier dimension bounds.
+
 # Auditing the small-level bound
 
 Start with the [two-page addendum](../../preprints/001-gaussian-simes/two-passes.pdf) and the [review order for Notes 262–267](notebook/262-267/). The earlier guide below covers the $14/15$ exponent.

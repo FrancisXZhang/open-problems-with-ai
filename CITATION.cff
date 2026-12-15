@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite the research draft below when using its results or reproducing the calculations."
+title: "Open Problems with AI"
+type: software
+authors:
+  - family-names: Zhang
+    given-names: Francis Xiatian
+repository-code: "https://github.com/FrancisXZhang/open-problems-with-ai"
+url: "https://github.com/FrancisXZhang/open-problems-with-ai"
+preferred-citation:
+  type: unpublished
+  title: "Two-sided Gaussian Simes tests in dimensions three and four"
+  authors:
+    - family-names: Zhang
+      given-names: Francis Xiatian
+  year: 2026
+  month: 12
+  date-released: 2026-12-15
+  version: "2"
+  notes: "Research draft, revision 2. Independent review pending."
+  url: "https://github.com/FrancisXZhang/open-problems-with-ai/blob/main/preprints/001-gaussian-simes/low-dimensions/paper.pdf"

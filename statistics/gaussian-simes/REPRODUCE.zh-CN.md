@@ -1,0 +1,1121 @@
+[English](REPRODUCE.md)　|　**中文**
+
+# 复算
+
+## 三项与四项
+
+[论文](../../preprints/001-gaussian-simes/low-dimensions/README.zh-CN.md) · [形式化](formal/README.zh-CN.md) · [平面推导](notebook/1230-1231/1231-planar.md)
+
+在统计项目目录执行。需要 Python 3.10 以上、开启断言、python-flint 0.9.0 及 C++17。首条命令核对论文的 17 份记录。第二条只复算其中的平面部分。第三条独立核对第 1230 篇，依赖已有的两对检验余量。最后一条可以重算这些余量。
+
+~~~sh
+python3 -B replay.py --paper
+python3 -B replay.py --planar
+python3 -B replay.py --contrast
+python3 -B replay.py --shared-pairs
+~~~
+
+平面部分分别核验合并与高水平界，以及网格与误差界。网格程序调用 C++ 整数枚举器。Lean 另按[形式化说明](formal/README.zh-CN.md)运行。
+
+## 早期稿件
+
+[第四版](../../preprints/001-gaussian-simes/paper.pdf) · [中文证明](notebook/250-fourteen-fifteenths.md) · [程序](notebook/checks/README.zh-CN.md) · [输出](notebook/results/)
+
+从仓库根目录执行。基础复算使用 Python 3 标准库与 C++17 编译器。编译器命令默认为 `c++`，也可以用环境变量 `CXX` 指定。临时文件会自动清理。
+
+~~~sh
+cd statistics/gaussian-simes
+python3 -B replay.py
+~~~
+
+| 检查 | 记录 |
+| --- | --- |
+| [标量比较](notebook/checks/audit_slack_bounds.py) | [区间](notebook/results/slack-bounds-checks.txt) |
+| [三元组指数](notebook/checks/audit_slack_triples.cpp) | [盒](notebook/results/slack-triples-checks.txt) |
+| [对数表](notebook/checks/audit_slack_logs.py) | [区间](notebook/results/slack-logs-checks.txt) |
+| [实代数](notebook/slack-lemmas.smt2) | [14 × unsat](notebook/results/slack-lemmas-checks.txt) |
+| [另一网格](notebook/checks/audit_slack_direct.py) | [直接取最小值](notebook/results/slack-direct-checks.txt) |
+
+基础复算检查前三项。安装 Z3 后可用 `--z3` 检查前四项。完整复算包含第五项。
+
+## 随机映射与有根森林
+
+在本目录使用 Python 3.10 或更高版本，保留断言。[核验程序](notebook/checks/audit_random_forest.py)仅依赖标准库。
+
+~~~sh
+python3 -B replay.py --forest
+~~~
+
+[复算记录](notebook/results/random-forest-audit.txt)覆盖 181 张权重表和 4,049,676 个网格单元。这些有限检查核对[第 603–604 篇](notebook/603-606/README.zh-CN.md)中的恒等式与界。解析归约及极限论证仍待独立复核。
+
+同一命令还运行[标签数核验](notebook/checks/audit_basin_sizes.py)。程序直接枚举 427,904 张映射，与[第 609 篇](notebook/607-614/609-basin-sizes.md)的公式核对，另用 45 张表只做公式间的比对。[记录](notebook/results/basin-sizes-audit.txt)只覆盖有限恒等式，高斯不等式仍需另行审查。
+
+同一命令也运行[临界规模草稿](notebook/615-629/README.zh-CN.md)所附的两项标准库核验。
+
+| 核对 | 范围 | 输出 |
+| --- | --- | --- |
+| [分组计数](notebook/checks/audit_critical_groups.py) | 随机映射与完整网格单元 | [计数](notebook/results/critical-groups-audit.txt) |
+| [有放回抽样](notebook/checks/audit_critical_witness.py) | 顺序样本、方向取整与常数 | [计数](notebook/results/critical-witness-audit.txt) |
+
+最后一项程序只检查小例子。[第 629 篇](notebook/615-629/629-finite-grid.md)的大规模网格未执行，极限论证有待独立复核。
+
+同一命令还运行[障碍变化核验](notebook/checks/audit_bridge_variation.py)。[记录](notebook/results/bridge-variation-audit.txt)覆盖 263,424 组最大值比较、317,952 张扰动表和 12,645 个有序三元组。[第 630 至 635 篇](notebook/630-635/README.zh-CN.md)中的布朗运动与极限论证仍需单独审查。
+
+同一命令还运行[第 636 至 649 篇](notebook/636-649/README.zh-CN.md)的[分数核验](notebook/checks/audit_direction_score.py)。[记录](notebook/results/score-audit.txt)覆盖 Hermite 整系数乘积、26,355 个区间和 216,000 次新增项比较，另有单组模型的浮点计算。概率界与极限论证须单独审查。
+
+同一命令也运行[第 650 至 652 篇](notebook/650-652/README.zh-CN.md)的[原子核验](notebook/checks/audit_atom_increment.py)。[记录](notebook/results/atom-increment-audit.txt)覆盖 3,900 次有理数比较和 67,680 次离散判定。
+
+同一命令运行[第 653 至 670 篇](notebook/653-670/README.zh-CN.md)的[二阶变化核验](notebook/checks/audit_margin_variation.py)。[记录](notebook/results/margin-variation-audit.txt)覆盖 60,750 次跳跃比较、65,536 次前缀判定和 24 次浮点比较，公式与局限见[第 670 篇](notebook/653-670/670-variation-checks.md)。
+
+同一命令运行[第 676 至 689 篇](notebook/676-689/)的[区间核验](notebook/checks/audit_cut_moments.py)。[记录](notebook/results/cut-moment-audit.txt)覆盖逆像、增加跳跃、代数抵消和 117 组浮点比较。[第 689 篇](notebook/676-689/689-cut-moment-checks.md)说明求积误差和核验范围。
+
+同一命令运行[有限模型核验](notebook/checks/audit_finite_directions.py)，包括奖励、前缀恒等式、两项接受判定和相关导数的两路数值比较。参见[记录](notebook/results/finite-directions-audit.txt)和[核验范围](notebook/705-717/README.zh-CN.md)。
+
+同一命令运行[降维核验](notebook/checks/audit_projection_cost.py)，检查前缀判定、边界积分和标准化的起点导数。参见[记录](notebook/results/projection-cost-audit.txt)和[核验范围](notebook/718-725/README.zh-CN.md)。
+
+同一命令运行[球面方向核验](notebook/checks/audit_sphere.py)，比较两个高斯积分公式，核对分组及质量估计中的计数。参见[记录](notebook/results/sphere-audit.txt)和[核验范围](notebook/726-736/README.zh-CN.md)。
+
+同一命令运行[耦合核验](notebook/checks/audit_transfer.py)，检查子集变化、正态尾移动和临界半径。参见[记录](notebook/results/transfer-audit.txt)和[核验范围](notebook/737-743/README.zh-CN.md)。
+
+同一命令运行[新增检验](notebook/checks/audit_forced.py)和[混合导数](notebook/checks/audit_star_mixed.py)两项核验。参见[核验范围](notebook/744-761/README.zh-CN.md)、[新增检验记录](notebook/results/forced-audit.txt)和[混合导数记录](notebook/results/star-mixed-audit.txt)。
+
+同一命令运行[子集检查](notebook/checks/audit_star_subsets.py)，并比较[扩展证明](notebook/762-769/769-star-extension.md)中两种形式的高斯积分。参见[输出](notebook/results/star-subsets-audit.txt)。
+
+同一命令运行[质量与耦合核验](notebook/checks/audit_root_weights.py)，[记录](notebook/results/root-weights-audit.txt)覆盖[不等权扩展](notebook/770-777/README.zh-CN.md)中的有限恒等式。
+
+同一命令运行[多组核验](notebook/checks/audit_group_product.py)。[记录](notebook/results/group-product-audit.txt)将整数网格上的[多组展开](notebook/778-787/README.zh-CN.md)与直接排序的结果比较。
+
+同一命令运行[桥边核验](notebook/checks/audit_bridge_edges.py)。它检查[树形相关判据](notebook/788-797/README.zh-CN.md)中的常数、核函数值、门槛和回归系数。详见[记录](notebook/results/bridge-edges-audit.txt)。
+
+同一命令运行[三元组核验](notebook/checks/audit_triangle_cutoff.py)，用有理数夹住 13 个[质量门槛](notebook/798-804/802-triangle-masses.md)。[记录](notebook/results/triangle-cutoff-audit.txt)还包含一个严格为负的局部积分。
+
+同一命令还运行[符号核验](notebook/checks/audit_equal_signs.py)。[记录](notebook/results/equal-signs-audit.txt)覆盖[等负相关判据](notebook/805-817/README.zh-CN.md)中的有限矩比较和区间计算。
+
+同一命令还运行[三元组核验](notebook/checks/audit_pooled_triples.py)。[记录](notebook/results/pooled-triples-audit.txt)覆盖[相关不等的三元组](notebook/818-824/README.zh-CN.md)中的交换恒等式、部分常数和条件份额的离散例子。
+
+同一命令还运行[分组核验](notebook/checks/audit_fixed_blocks.py)。[记录](notebook/results/fixed-blocks-audit.txt)覆盖[组大小有界的弱相关判据](notebook/825-832/README.zh-CN.md)中的门槛计数、排列和交换。
+
+同一命令还核验[条件份额反例](notebook/833-836/README.zh-CN.md)。[程序](notebook/checks/audit_conditional_obstruction.py)使用精确分数检查相关矩阵与误差界，见[记录](notebook/results/conditional-obstruction-audit.txt)。
+
+同一命令在[成对模型](notebook/837-846/README.zh-CN.md)中用[整数与分数](notebook/checks/audit_shared_contrasts.py)核验拒绝决定、混合矩、有序分拆、图系数与部分常数，见[输出](notebook/results/shared-contrasts-audit.txt)。
+
+[算子范数草稿](notebook/847-852/README.zh-CN.md)附有排序积分和闭路的[精确核验](notebook/checks/audit_weighted_operator.py)，见同一命令生成的[输出](notebook/results/weighted-operator-audit.txt)。
+
+[不等权的两个判据](notebook/853-861/README.zh-CN.md)所附[精确核验](notebook/checks/audit_signed_spectrum.py)覆盖带符号 Hermite 矩、子阵抽取和 48,000 个外部配置，同一命令比较这份[记录](notebook/results/signed-spectrum-audit.txt)。
+
+[统一谱半径草稿](notebook/862-868/README.zh-CN.md)增加强制门槛矩、路径标记与门槛跨越区间的[精确核验](notebook/checks/audit_star_threshold.py)，同一命令比较这份[记录](notebook/results/star-threshold-audit.txt)。
+
+[全水平谱半径草稿](notebook/869-873/README.zh-CN.md)用[精确算法](notebook/checks/audit_normalized_threshold.py)核验无重复路径、互补门槛递推与归一化积分，见同一命令生成的[记录](notebook/results/normalized-threshold-audit.txt)。
+
+[两种算子范数界](notebook/874-881/README.zh-CN.md)用[精确算法](notebook/checks/audit_disjoint_moments.py)核对双路径、联合矩与边标记，见同一命令生成的[记录](notebook/results/disjoint-moments-audit.txt)。
+
+[带符号谱界](notebook/882-888/README.zh-CN.md)增加[级数](notebook/checks/audit_signed_series.py)与[命中时刻](notebook/checks/audit_hit_times.py)两项核验。同一命令会比对[级数记录](notebook/results/signed-series-audit.txt)和[映射记录](notebook/results/hit-times-audit.txt)。
+
+对于[统一半径](notebook/889-896/README.zh-CN.md)，同一命令运行[三色核验](notebook/checks/audit_three_colors.py)，比对[记录](notebook/results/three-colors-audit.txt)。检查范围包括门槛划分、染色映射、环的概率及若干矩。
+
+[三元组条件份额界](notebook/897-903/README.zh-CN.md)使用同一命令[核验](notebook/checks/audit_triple_ratio.py)有限个恒等式、导数系数和 5% 算例，见[记录](notebook/results/triple-ratio-audit.txt)。
+
+## 高斯三元组与组间相关
+
+[质量导数](notebook/904-909/README.zh-CN.md)的核验使用 Python 3.10 或更新版本和 python-flint 0.9.0。在项目目录运行
+
+~~~sh
+python3 -B replay.py --triple-trace
+~~~
+
+[程序](notebook/checks/check_triple_trace.py)用两套算法核对 24 个配置的导数和及 144 个有向下界。参见[比较说明](notebook/904-909/908-trace-checks.md)与[记录](notebook/results/triple-trace-checks.txt)。
+
+同一命令也核验[第 910 至 917 篇](notebook/910-917/README.zh-CN.md)。[曲率算例](notebook/checks/check_negative_curvature.py)给出三个导数及接受概率的[区间界](notebook/results/negative-curvature-checks.txt)。[奇异三元组脚本](notebook/checks/audit_singular_star.py)用有理数核验水平临界值和常数，在 24,623 个有限输入上检查缩放映射。见[记录](notebook/results/singular-star-audit.txt)。
+
+对[第 918 至 923 篇](notebook/918-923/README.zh-CN.md)，[第四个脚本](notebook/checks/check_negative_extension.py)覆盖三个区域，用两种方法核验同一端点的积分，检查常数，并在 20,566 个有限输入上核对两种配对的选择。见[记录](notebook/results/negative-extension-checks.txt)。一般换元及密度比较仍需核对文字证明。
+
+对[第 924 至 929 篇](notebook/924-929/README.zh-CN.md)，[第五个脚本](notebook/checks/check_forced_increments.py)用 128 位 Arb 和有理数分别核对常数。整组删除的核验枚举 59,729 个输入。见[初等界](notebook/924-929/928-increment-checks.md)和[记录](notebook/results/forced-increments-checks.txt)。
+
+对[第 930 至 935 篇](notebook/930-935/README.zh-CN.md)，[第六个脚本](notebook/checks/check_unequal_window.py)检验门槛区间与高斯尾部系数。门槛规则核验枚举了 239,721 个输入。见[算术说明](notebook/930-935/934-larger-neighbors.md)和[记录](notebook/results/unequal-window-checks.txt)。
+
+对[第 936 至 941 篇](notebook/936-941/README.zh-CN.md)，[第七个脚本](notebook/checks/check_negative_cube.py)核对两张增益下界表，在 219 个区间上比较增益与损失。损失积分使用两种划分。见[推导](notebook/936-941/939-cube-checks.md)与[记录](notebook/results/negative-cube-checks.txt)。
+
+对[第 942 至 948 篇](notebook/942-948/README.zh-CN.md)，[第八个脚本](notebook/checks/audit_block_spectrum.py)展开生成函数核对 Hermite 系数，枚举 62,500 个混合差分并检查五个稠密算例。见[说明](notebook/942-948/947-dense-singular.md)与[输出](notebook/results/block-spectrum-audit.txt)。参考模型中的余量还依赖第七个脚本。
+
+对[第 949 至 954 篇](notebook/949-954/README.zh-CN.md)，[第九个脚本](notebook/checks/check_equal_spectrum.py)用 144 位 Arb 核验独立参考余量、几何级数及四项误差。总和在各项取整前核验。见[表格](notebook/949-954/953-equal-comparison.md)与[记录](notebook/results/equal-spectrum-checks.txt)。
+
+对[第 955 至 960 篇](notebook/955-960/README.zh-CN.md)，[第十个脚本](notebook/checks/check_positive_triples.py)用 128 位 Arb 和有理数核验三项增益、两种分割下的损失积分与合并后的余量。见[证明](notebook/955-960/958-mixed-sign-margin.md)与[记录](notebook/results/positive-triples-checks.txt)。
+
+对[第 961 至 967 篇](notebook/961-967/README.zh-CN.md)，[第十一个脚本](notebook/checks/check_full_cube.py)以 144 位 Arb 核验端点常数。连续参数范围核验两次，一次用 Arb，另一次先为每类符号列出八个增益界，再用有理数分盒。见[分割规则](notebook/961-967/965-sorted-cube.md)与[输出](notebook/results/full-cube-checks.txt)。
+
+对[第 968 至 974 篇](notebook/968-974/README.zh-CN.md)，[第十二个脚本](notebook/checks/check_large_triples.py)核验最大相关绝对值在 0.5 与 0.995 之间的三元组的损失界和五种情形。积分用 120 段和 193 段的两套下和。见[估计](notebook/968-974/972-large-checks.md)与[输出](notebook/results/large-triples-checks.txt)。
+
+[第 975 篇](notebook/975/975-angular-audit.md)直接对六项检验做角度积分。[第十三个脚本](notebook/checks/audit_polar_pair.py)采用 128 位 Arb 和两套角度分割。见[输出](notebook/results/polar-pair-checks.txt)。
+
+对[第 976 至 982 篇](notebook/976-982/README.zh-CN.md)，[第十四个脚本](notebook/checks/check_near_copy.py)核验 64 种组内状态、202997 种完整排序配置与高度相关时的比较常数。见[输出](notebook/results/near-copy-checks.txt)。该结论还用到[第 961 至 967 篇](notebook/961-967/README.zh-CN.md)及[第 968 至 974 篇](notebook/968-974/README.zh-CN.md)的检查。
+
+对[第 983 至 990 篇](notebook/983-990/README.zh-CN.md)，[第十五个脚本](notebook/checks/check_bounded_groups.py)在 30101 个区间配置上对比加权选择规则，并在九个水平上用区间计算核验极限常数的例子。见[输出](notebook/results/bounded-groups-checks.txt)。渐近定理使用解析证明。
+
+对[第 991 至 995 篇](notebook/991-995/README.zh-CN.md)，[第十六个脚本](notebook/checks/check_limit_shares.py)核验二阶矩递推的 88641 个配置和 13600 条射线上的 63680 个积分。见[输出](notebook/results/limit-shares-checks.txt)。
+
+对[第 996 至 1003 篇](notebook/996-1003/README.zh-CN.md)，[第十七个脚本](notebook/checks/check_graph_expansion.py)在五个顶点的全部 1024 张带标号简单图上核对连通集展开，另检查支集条件及带权替换。见[输出](notebook/results/graph-expansion-checks.txt)。
+
+对[第 1004 至 1006 篇](notebook/1004-1006/README.zh-CN.md)，[第十八个脚本](notebook/checks/check_deletion_average.py)以 448 位 Arb 分别用恒等式与排序法核对平均删项比较。两个例子均严格满足原 Simes 不等式。见[输出](notebook/results/deletion-average-checks.txt)。
+
+对[第 1007 至 1009 篇](notebook/1007-1009/README.zh-CN.md)，[第十九个脚本](notebook/checks/check_all_deletions.py)用对称性、整数计数与 384 位 Arb 核对所有单项删除，另用排序检查 37349 个配置的计数公式。见[输出](notebook/results/all-deletions-checks.txt)。
+
+对[第 1010 至 1015 篇](notebook/1010-1015/README.zh-CN.md)，[第二十个脚本](notebook/checks/check_deletion_limit.py)检查三个多项式恒等式，并以 144 位 Arb 在四个参数值上比较级数与积分。见[输出](notebook/results/deletion-limit-checks.txt)。
+
+对[第 1016 至 1022 篇](notebook/1016-1022/README.zh-CN.md)，[第二十一个脚本](notebook/checks/check_sharp_degree.py)核查多项式恒等式，并以 160 位 Arb 从级数和积分分别包围 20 组系数。见[输出](notebook/results/sharp-degree-checks.txt)。
+
+对[第 1023 至 1028 篇](notebook/1023-1028/README.zh-CN.md)，[第二十二个脚本](notebook/checks/check_row_power.py)用有理数核查四次和五次幂约束，用 448 位 Arb 包围十个有限维例子的余量。见[输出](notebook/results/row-power-checks.txt)。
+
+对[第 1029 至 1034 篇](notebook/1029-1034/README.zh-CN.md)，[第二十三个脚本](notebook/checks/check_pair_exchange.py)在 485 种质量配置上用精确计数检查双项交换恒等式。见[输出](notebook/results/pair-exchange-checks.txt)。
+
+对[第 1035 至 1039 篇](notebook/1035-1039/README.zh-CN.md)，[第二十四个脚本](notebook/checks/check_joint_rates.py)用精确算术核查 957 组矩、用 160 位 Arb 核查 16 组 Laplace 变换级数。见[输出](notebook/results/joint-rates-checks.txt)。
+
+对[第 1040 至 1045 篇](notebook/1040-1045/README.zh-CN.md)，[第二十五个脚本](notebook/checks/check_critical_kernel.py)以 192 位 Arb 用直接积分和独立级数分别包围临界线上的分界点。见[输出](notebook/results/critical-kernel-checks.txt)。
+
+## 两对检验共享方向
+
+在 statistics/gaussian-simes 下运行[第 1224 至 1229 篇](notebook/1224-1229/README.zh-CN.md)的两项核验。使用 Python 3.10 以上、python-flint 0.9.0 和支持有符号 64 位整数矩阵乘法的 NumPy，测试版本为 2.2.6。默认六个工作进程，通常需要几分钟。设 SIME_WORKERS=1 可改为单工作进程。此前的谱区间和低、高水平核验分别运行。
+
+~~~sh
+python3 -B replay.py --shared-pairs
+~~~
+
+| 核验 | 输出 |
+| --- | --- |
+| [单对积分和插值](notebook/checks/check_shared_pairs.py) | [水平区间](notebook/results/shared-pairs.txt) |
+| [分档、Hermite 矩及奇异例子](notebook/checks/audit_shared_pairs.py) | [区间核对](notebook/results/shared-pairs-audit.txt) |
+
+## 谱区间
+
+在 statistics/gaussian-simes 下运行[第 1217 至 1223 篇](notebook/1217-1223/README.zh-CN.md)的三个核验。依赖和区间函数与下方的两组检验相同。四项的低水平部分另用[第 1060 篇](notebook/1046-1062/1060-four-low.md)及其核验程序。
+
+~~~sh
+python3 -B replay.py --radial-dense
+~~~
+
+| 核验 | 输出 |
+| --- | --- |
+| [投影系数](notebook/checks/check_radial_dense.py) · [C++](notebook/checks/radial_dense.cpp) | [区间](notebook/results/radial-dense-checks.txt) |
+| [高斯配对与分档](notebook/checks/audit_radial_dense.py) | [交叉检查](notebook/results/radial-dense-audit.txt) |
+| [小水平](notebook/checks/check_radial_small.py) | [四段余量](notebook/results/radial-small-checks.txt) |
+
+## 两组高斯检验
+
+[第 1209 至 1216 篇](notebook/1209-1216/README.zh-CN.md) 的五个核验在 statistics/gaussian-simes 下运行。使用 Python 3.10 或更高版本、python-flint 0.9.0、GNU C++17、有符号 128 位整数和 fork。第 1215 篇的集中组极限是解析推导。
+
+~~~sh
+python3 -B replay.py --split-transfer
+~~~
+
+| 核验 | 输出 |
+| --- | --- |
+| [两个角度](notebook/checks/check_pair_two_angles.py) · [C++](notebook/checks/pair_two_angles.cpp) | [区间](notebook/results/pair-two-angles-checks.txt) |
+| [角度系数](notebook/checks/audit_pair_two_angles.py) | [交叉检查](notebook/results/pair-two-angles-audit.txt) |
+| [小水平](notebook/checks/check_small_bipartite.py) | [三段余量](notebook/results/small-bipartite-checks.txt) |
+| [五项和六项](notebook/checks/check_blocks.py) · [C++](notebook/checks/block_spectrum.cpp) | [区间](notebook/results/block-spectrum-checks.txt) |
+| [直接分档](notebook/checks/audit_split_transfer.py) | [交叉检查](notebook/results/split-transfer-audit.txt) |
+
+## 两个相近的奇异值
+
+[第 1206 至 1208 篇](notebook/1206-1208/README.zh-CN.md)使用下方两对检验核验所需的依赖，并要求系统支持 fork。在 statistics/gaussian-simes 目录运行。
+
+~~~sh
+python3 -B replay.py --pair-rotations
+~~~
+
+| 核验 | 输出 |
+| --- | --- |
+| [旋转公式](notebook/checks/check_pair_rotations.py) · [C++](notebook/checks/pair_rotations.cpp) | [区间界](notebook/results/pair-rotation-checks.txt) |
+| [系数比较](notebook/checks/audit_pair_rotations.py) | [有限核对](notebook/results/pair-rotation-audit.txt) |
+
+## 两对高斯检验
+
+[第 1196 至 1205 篇](notebook/1196-1205/README.zh-CN.md)使用 Python 3.10 或以上、python-flint 0.9.0 与支持有符号 128 位整数的 GNU C++17 编译器。在 statistics/gaussian-simes 目录运行。整数程序自动编译到临时目录。两个较长的核验默认各用至多六个工作进程，设 SIME_WORKERS=1 可限制为一个。完整复算需要几分钟或更长时间。
+
+~~~sh
+python3 -B replay.py --rank-one-pairs
+~~~
+
+| 核验 | 输出 |
+| --- | --- |
+| [秩一内部](notebook/checks/check_rank_one_pairs.py) | [简版](notebook/results/rank-one-pairs-checks.txt) |
+| [奇异边界](notebook/checks/check_pair_extension.py) | [四条边积分](notebook/results/pair-extension-checks.txt) |
+| [双份项](notebook/checks/check_pair_merge.py) | [合并](notebook/results/pair-merge-checks.txt) |
+| [两个奇异值](notebook/checks/check_pair_spectrum.py) | [范数界](notebook/results/pair-spectrum-checks.txt) |
+| [交叉核查](notebook/checks/audit_pair_extension.py) | [有限核对](notebook/results/pair-extension-audit.txt) |
+
+[核查范围](notebook/1196-1205/1204-pairs-review.md)说明解析依赖及部分实现的复用情况。仍待独立复核。
+
+## 三个独立检验加任意第四项
+
+[第 1188 至 1195 篇](notebook/1188-1195/README.zh-CN.md)使用 Python 3.10 或以上、python-flint 0.9.0 与支持有符号 128 位整数的 GNU C++17 编译器。在 statistics/gaussian-simes 目录运行。[整数递推](notebook/checks/star_bernstein.cpp)自动在临时目录编译。边界核验默认至多使用六个进程，设 SIME_WORKERS=1 可限制为一个。完整复算需要几分钟或更长时间。
+
+~~~sh
+python3 -B replay.py --star-series
+~~~
+
+| 核验 | 输出 |
+| --- | --- |
+| [Bernstein 系数](notebook/checks/check_star_bernstein.py) | [固定截断](notebook/results/star-bernstein-checks.txt) |
+| [单边积分](notebook/checks/check_star_bridge.py) | [边界覆盖](notebook/results/star-bridge-checks.txt) |
+| [近对合并](notebook/checks/check_star_merge.py) | [角度和双份项](notebook/results/star-merge-checks.txt) |
+| [交叉核验](notebook/checks/audit_star_bridge.py) | [差分表与递推](notebook/results/star-bridge-audit.txt) |
+
+[核查范围](notebook/1188-1195/1194-star-review.md)说明哪些步骤已做有限核验、试算中修正的界以及对早期证明的依赖。数学推导仍待独立复核。
+
+## 三个检验与它们的标准化和
+
+[第 1178 至 1187 篇](notebook/1178-1187/README.zh-CN.md)有五份核验程序。请在 statistics/gaussian-simes 目录使用 Python 3.10 或更高版本、python-flint 0.9.0 和支持 __int128 的 C++17 编译器。第一条命令复算本组，后三条复算本组引用的部分早期结论。
+
+~~~sh
+python3 -B replay.py --entry-strips
+python3 -B replay.py --three-all
+python3 -B replay.py --four-low
+python3 -B replay.py --four-high
+~~~
+
+| 核验 | 输出 |
+| --- | --- |
+| [整数覆盖](notebook/checks/check_entry_strips.cpp) | [参数盒](notebook/results/entry-strips-checks.txt) |
+| [区间复算](notebook/checks/audit_entry_strips.py) | [第二种覆盖](notebook/results/entry-strips-audit.txt) |
+| [有限步](notebook/checks/check_finite_insertion.py) | [常数与门槛组合](notebook/results/finite-insertion-checks.txt) |
+| [四项](notebook/checks/check_sum_four.py) | [切割体积、高水平与组常数](notebook/results/sum-four-checks.txt) |
+| [数值积分](notebook/checks/audit_sum_four.py) | [中段另算](notebook/results/sum-four-audit.txt) |
+
+后两套计算共用扰动估计及 Arb。组条件的显式常数使用体积法的较强下界。解析归约仍待独立审查。
+
+## 加入一个相关检验
+
+[第 1172 至 1177 篇](notebook/1172-1177/README.zh-CN.md)附有[整数证书](notebook/checks/check_shift_curvature.py)、[另一套区间核验](notebook/checks/audit_shift_curvature.py)和 [16 条实代数检查](notebook/shift-curvature.smt2)。在 statistics/gaussian-simes 目录使用 Python 3.10 或以上和 python-flint 0.9.0，确保能直接运行 Z3。第一条命令单独运行只依赖标准库的整数证书。
+
+~~~sh
+python3 -I -B notebook/checks/check_shift_curvature.py
+python3 -B replay.py --shift-curvature
+~~~
+
+[整数输出](notebook/results/shift-curvature-checks.txt) · [区间输出](notebook/results/shift-curvature-audit.txt) · [代数输出](notebook/results/shift-curvature-algebra.txt)
+
+程序核验区间估计的有界部分与若干代数推论。解析步骤及早期依赖仍待独立复核。
+
+## 集中组之外的不等权重
+
+[第 1157 至 1171 篇](notebook/1157-1171/README.zh-CN.md)附有 [28 条实代数核验](notebook/unequal-exceptions.smt2)和[有限样例的精确检查](notebook/checks/check_unequal_exceptions.py)。在 statistics/gaussian-simes 目录用 Python 3.10 或以上，确保能直接运行 Z3。
+
+~~~sh
+python3 -B replay.py --unequal-exceptions
+~~~
+
+[Z3 输出](notebook/results/unequal-exceptions-checks.txt) · [网格输出](notebook/results/unequal-exceptions-grid.txt)
+
+核验覆盖部分步骤。概率推导及渐近估计仍待独立复核。
+
+## 固定个数的例外项
+
+[第 1143 至 1156 篇](notebook/1143-1156/README.zh-CN.md)附有 [24 条实代数核验](notebook/fixed-exceptions.smt2)和[有限样例的精确检查](notebook/checks/check_fixed_exceptions.py)。在 statistics/gaussian-simes 目录用 Python 3.10 或以上，确保能直接运行 Z3。
+
+~~~sh
+python3 -B replay.py --fixed-exceptions
+~~~
+
+[Z3 输出](notebook/results/fixed-exceptions-checks.txt) · [网格输出](notebook/results/fixed-exceptions-grid.txt)
+
+核验覆盖部分步骤。概率推导及渐近估计仍待独立复核。
+
+## 两个集中组的统一条件
+
+[第 1133 至 1142 篇](notebook/1133-1142/README.zh-CN.md)附有 [24 条实代数核验](notebook/shared-strips.smt2)和[有限样例的精确检查](notebook/checks/check_shared_strips.py)。在 statistics/gaussian-simes 目录用 Python 3.10 或以上，确保能直接运行 Z3。
+
+~~~sh
+python3 -B replay.py --shared-strips
+~~~
+
+[Z3 输出](notebook/results/shared-strips-checks.txt) · [网格输出](notebook/results/shared-strips-grid.txt)
+
+核验覆盖部分步骤。概率推导及渐近估计仍待独立复核。
+
+## 两组的权重可以任意不平衡
+
+[第 1123 至 1132 篇](notebook/1123-1132/README.zh-CN.md)附有 [24 条实代数核验](notebook/light-groups.smt2)和[有限样例的精确检查](notebook/checks/check_light_groups.py)。在 statistics/gaussian-simes 目录用 Python 3.10 或以上，确保能直接运行 Z3。
+
+~~~sh
+python3 -B replay.py --light-groups
+~~~
+
+[Z3 输出](notebook/results/light-groups-checks.txt) · [网格输出](notebook/results/light-groups-grid.txt)
+
+核验覆盖部分步骤。概率推导及渐近估计仍待独立复核。
+
+## 两个集中组的全部水平
+
+[第 1116 至 1122 篇](notebook/1116-1122/README.zh-CN.md)附有 [14 条多项式推论](notebook/upper-groups.smt2)和[核验记录](notebook/results/upper-groups-checks.txt)。在 statistics/gaussian-simes 目录用 Python 3.10 或以上，确保能直接运行 Z3。
+
+~~~sh
+python3 -B replay.py --upper-groups
+~~~
+
+代数核验没有覆盖渐近论证和概率推导，这些草稿仍待独立复核。
+
+## 靠近同一直线的全水平情形
+
+[第 1108 至 1115 篇](notebook/1108-1115/README.zh-CN.md)附有有理数常数核验、16 条 Z3 查询和 240 个移动区间测试。在 statistics/gaussian-simes 目录用 Python 3.10 或以上，确保能直接运行 Z3。
+
+~~~sh
+python3 -B replay.py --upper-strips
+~~~
+
+两份 Python 程序只使用标准库。Z3 文件已在 4.13.4 和 4.8.12 上测试。解析证明仍待独立复核。
+
+## 低水平下的集中组
+
+[第 1098 至 1107 篇](notebook/1098-1107/README.zh-CN.md)附有 [21 条实代数核验](notebook/radial-crossings.smt2)及[输出](notebook/results/radial-crossings-checks.txt)。在 statistics/gaussian-simes 目录用 Python 3.10 或以上，确保能直接运行 Z3。
+
+~~~sh
+python3 -B replay.py --radial-crossings
+~~~
+
+查询取选定多项式推论的否定。Z3 4.13.4 和 4.8.12 对 21 条查询均返回 unsat。概率比较与极限论证仍待独立复核。
+
+## 两组之间的相关可以任意
+
+[第 1093 至 1097 篇](notebook/1093-1097/README.zh-CN.md)用两套程序核验 52 组参数。在 statistics/gaussian-simes 目录，第一条命令使用 Python 3.10 或以上及 python-flint 0.9.0。第二条单独运行标准库的有理数核验程序。
+
+~~~sh
+python3 -B replay.py --group-means
+python3 -I -B notebook/checks/audit_group_means.py
+~~~
+
+程序核验完整水平区间的参数界。解析证明仍待独立复核。
+
+## 两组之间允许弱相关
+
+在 statistics/gaussian-simes 目录用 Python 3.10 或以上核验[第 1088 至 1092 篇](notebook/1088-1092/README.zh-CN.md)。仅需标准库的有理数运算。
+
+~~~sh
+python3 -B replay.py --weak-bridge
+~~~
+
+核验对象包括标量界和六项例子。高斯概率的比较仍为解析证明草稿。
+
+## 移动参考坐标
+
+[第 1082 至 1087 篇](notebook/1082-1087/README.zh-CN.md)在相关和权重条件下同时放开组数及组内项数。在 statistics/gaussian-simes 目录使用 Python 3.10 或以上和 python-flint 0.9.0。
+
+~~~sh
+python3 -B replay.py --reference-shift
+~~~
+
+核验第 1084 篇的 31 组参数及第 1085 至 1086 篇的附加常数。复算程序也比对正文和导读的权重条件。概率论证仍需数学复核。
+
+## 独立组
+
+[第 1074 至 1081 篇](notebook/1074-1081/README.zh-CN.md)有三份程序。在 statistics/gaussian-simes 目录用 Python 3.10 或以上和 python-flint 0.9.0 运行。第二条只用标准库检查秩表。
+
+~~~sh
+python3 -B replay.py --independent-groups
+python3 -I -B notebook/checks/check_ray_ranks.py
+~~~
+
+两种积分核验 48 个秩上限，另一份程序核验 22 个组大小上限。复算程序将正文两张表和第 1081 篇四个示例与程序输出比对。第 1080 篇的渐近结论由解析推导得到。
+
+## 不限制检验项数的界
+
+[第 1063 至 1073 篇](notebook/1063-1073/README.zh-CN.md)附四份程序。使用 python-flint 0.9.0 和 Python 3.10 或以上，从 statistics/gaussian-simes 目录运行第一条命令。第二条只核验相关绝对值下限 0.48 对应的 5% 一行，仅用标准库。
+
+~~~sh
+python3 -B replay.py --first-level
+python3 -I -B notebook/checks/check_first_integer.py
+~~~
+
+复算程序也会逐项比对两张表，包括第 1067 篇的辅助常数。两种算术方法均未验证解析推导，仍待独立复核。
+
+## 四项检验在 5% 及以下
+
+[第 1046 至 1062 篇](notebook/1046-1062/README.zh-CN.md)附八份[程序和日志](notebook/1046-1062/1061-four-review.md)。使用 Python 3.10 或以上，保持断言开启。请在 Python 环境中进入 statistics/gaussian-simes 目录后执行以下命令。
+
+~~~sh
+python3 -m pip install python-flint==0.9.0
+python3 -B replay.py --four-low
+~~~
+
+直接计算版本重新分段，不调用整数尾表，复算两个方向的估计。两个版本都依赖同一数学归约，仍待独立复核。
+
+## 中心投影与相关图
+
+在本目录用 Python 3.10 或更高版本及 python-flint 0.9.0 运行，保留断言。
+
+~~~sh
+python3 -B replay.py --projection-graph
+~~~
+
+| 算术 | 记录 |
+| --- | --- |
+| [120 位 Arb](notebook/checks/check_projection_graph.py) | [端点与排名比较](notebook/results/projection-graph-checks.txt) |
+| [整数区间](notebook/checks/audit_projection_graph.py) | [103 个分位数](notebook/results/projection-graph-audit.txt) |
+
+第二份程序也可仅用标准库单独运行。两者核对[几何证明](notebook/583-591/590-all-triangle-free.md)的有限比较。[降维推论](notebook/583-591/591-high-alternative.md)仍有低维假设。
+
+~~~sh
+python3 -I -S -B notebook/checks/audit_projection_graph.py
+~~~
+
+## 四项检验在接近 1 的水平
+
+需要 Python 3.10 或更高版本、python-flint 0.9.0 和支持 pthread 编译选项的 C++17 编译器。在本目录运行，保留断言。
+
+~~~sh
+python3 -B replay.py --four-high
+~~~
+
+命令先运行下列三项中段的两份核验，再将[四项程序](notebook/checks/check_four_high.py)与[记录](notebook/results/four-high-checks.txt)比较。新程序用 120 位二进制精度的 Arb 核验二元积分与常数，另枚举门槛标签。[四项证明](notebook/577-582/580-four-high.md)依赖三项在 $3/4$ 处的结论。草稿待独立复核。
+
+## 三项检验的全部水平
+
+在本目录执行。需要 Python 3.10 或更高版本、python-flint 0.9.0 和支持 pthread 编译选项的 C++17 编译器，保留断言。
+
+~~~sh
+python3 -B replay.py --three-all
+~~~
+
+命令比较六份记录。低水平三份，中段两份，高水平一份。角度检查会生成临时可执行文件和函数表，用六个线程计算。
+
+| 中段 | 记录 |
+| --- | --- |
+| [近对合并](notebook/checks/check_three_merge.py) | [矩形](notebook/results/three-merge-checks.txt) |
+| [制表与复核](notebook/checks/check_three_angles.py) · [角度积分](notebook/checks/audit_three_angles.cpp) | [角度带](notebook/results/three-angle-checks.txt) |
+
+详见[证明](notebook/573-576/573-three-levels.md)与[算术说明](notebook/573-576/576-angle-audit.md)。计算依赖数学推导，仍需独立复核。
+
+## 三项检验与最后三档
+
+第 567 至 572 篇用 Python 3.10 或更高版本和 python-flint 0.9.0，保留断言。在项目目录运行
+
+~~~sh
+python3 -B replay.py --upper-three
+~~~
+
+| 检查 | 记录 |
+| --- | --- |
+| [三项](notebook/checks/check_three_high.py) | [事件恒等式与常数](notebook/results/three-high-level-checks.txt) |
+| [最后三档](notebook/checks/check_last_three.py) | [计数与常数](notebook/results/last-three-checks.txt) |
+
+[三项推导](notebook/567-572/567-three-overlap.md)与[任意项数的三档推导](notebook/567-572/570-last-three.md)仍待独立复核。后者依赖第 553 篇。程序核对有限部分。
+
+## 三项与全部不超过 5% 的水平
+
+第 559 至 566 篇用 Python 3.10 或更高版本和 python-flint 0.9.0，保留断言。在项目目录运行
+
+~~~sh
+python3 -B replay.py --three-low
+~~~
+
+| 检查 | 记录 |
+| --- | --- |
+| [角度积分](notebook/checks/check_three_inner.py) | [有序覆盖](notebook/results/three-inner-checks.txt) |
+| [密度和回归](notebook/checks/check_three_outer.py) | [区间覆盖](notebook/results/three-outer-checks.txt) |
+| [系数、常数与抽查](notebook/checks/check_three_audit.py) | [局部检查](notebook/results/three-audit-checks.txt) |
+| [另附非高斯例子](notebook/checks/check_box_obstruction.py) | [精确计算](notebook/results/box-obstruction-checks.txt) |
+
+前三个脚本用于[三项证明](notebook/559-566/561-three-low.md)，第四个另作他用。完整论证仍需独立复核。
+
+## 初选与剔除
+
+复算第 553 至 558 篇使用 Python 3.10 或更高版本、python-flint 和 Z3。在项目目录运行
+
+~~~sh
+python3 -B replay.py --pruning
+~~~
+
+| 检查 | 记录 |
+| --- | --- |
+| [有限树](notebook/checks/check_pruning_tree.py) | [精确计数](notebook/results/pruning-tree-checks.txt) |
+| [三项常数](notebook/checks/check_pruning_bounds.py) | [区间界](notebook/results/pruning-bounds-checks.txt) |
+| [扰动算例](notebook/checks/check_pruning_examples.py) | [六组检查次序](notebook/results/pruning-examples-checks.txt) |
+| [局部恒等式和界](notebook/pruning.smt2) | [9 × unsat](notebook/results/pruning-algebra.txt) |
+
+有限检查覆盖列出的恒等式与常数。高斯比较和对任意树的论证仍需独立复核。
+
+## 直线间隔在 54° 至 66° 之间
+
+第 548 至 552 篇的复算使用 Python 3.10 或更高版本、python-flint 和 Z3。在项目目录运行
+
+~~~sh
+python3 -B replay.py --angle-window
+~~~
+
+| 检查 | 记录 |
+| --- | --- |
+| [一致常数](notebook/checks/check_angle_window.py) | [区间界](notebook/results/angle-window-checks.txt) |
+| [积分与二阶导数](notebook/checks/check_angle_integrals.py) | [八组算例](notebook/results/angle-integral-checks.txt) |
+| [局部代数](notebook/angle-window.smt2) | [13 × unsat](notebook/results/angle-window-algebra.txt) |
+
+常数界参与证明，中心差分仅用于交叉核验。程序没有形式化验证概率论证、求导、极限和最大值原理。
+
+## 三条等角直线
+
+第 545 至 547 篇的局部核验需要 Python 3.10 或更新版本、python-flint 和 Z3。在项目目录运行
+
+~~~sh
+python3 -B replay.py --three-lines
+~~~
+
+| 检查 | 记录 |
+| --- | --- |
+| [条件积分与径向积分](notebook/checks/check_three_lines.py) | [区间](notebook/results/three-lines-checks.txt) |
+| [局部代数](notebook/three-lines.smt2) | [13 × unsat](notebook/results/three-lines-algebra.txt) |
+
+十组算例和 5% 扰动界的核验是对解析证明的补充。程序没有验证最大值论证或两个端点的极限。
+
+## 同时改变质量与方向
+
+第 536 至 544 篇的局部核验需要 Python 3.10 或更新版本、python-flint 和 Z3。在项目目录运行
+
+~~~sh
+python3 -B replay.py --mixed-curvature
+~~~
+
+| 检查 | 记录 |
+| --- | --- |
+| [三条直线](notebook/checks/check_planar_curvature.py) | [边界与导数](notebook/results/planar-curvature-checks.txt) |
+| [三维](notebook/checks/check_ridge_variation.py) | [密度与边界](notebook/results/ridge-variation-checks.txt) |
+| [恒等式和符号](notebook/mixed-curvature.smt2) | [12 × unsat](notebook/results/mixed-curvature-algebra.txt) |
+
+程序仅核验两张具体的表及局部代数。正则性、极值论证及一般移动边界推导仍需独立复核。
+
+## 固定秩下最坏情形可由有限项达到
+
+第 529 至 535 篇的局部核验需要 Python 3.10 或更新版本、python-flint 和 Z3。在项目目录运行
+
+~~~sh
+python3 -B replay.py --finite-extremizer
+~~~
+
+| 检查 | 记录 |
+| --- | --- |
+| [计数、导数与上界](notebook/checks/check_finite_extremizer.py) | [整数与区间](notebook/results/finite-extremizer-checks.txt) |
+| [实代数](notebook/finite-extremizer.smt2) | [10 × unsat](notebook/results/finite-extremizer-algebra.txt) |
+
+在八个水平比较两种对角线导数公式，核查 5% 水平下五组带条件的整数上限。程序没有核验积分、极值存在性或极限论证。
+
+## 任意相关下的随机代表
+
+第 521 至 528 篇的局部核验包括 46,656 张有限表、一张网格的全部 4,095 个非空子集、有理投影算例、17 条代数推论以及 33 个区间比较。
+
+~~~sh
+python3 -B replay.py --joint-return
+~~~
+
+| 检查 | 记录 |
+| --- | --- |
+| [有限表与投影](notebook/checks/check_joint_return.py) | [输出](notebook/results/joint-return-checks.txt) |
+| [实代数](notebook/joint-return.smt2) | [17 × unsat](notebook/results/joint-return-algebra.txt) |
+| [系数端点](notebook/checks/check_endpoint_coefficient.py) | [区间](notebook/results/endpoint-coefficient-checks.txt) |
+
+程序没有验证完整的高斯积分或极限步骤。核验第 520 篇更正后的矩形还需运行下一节的命令。
+
+## 代表的决定不一致时
+
+第 512 至 520 篇的有限核验包括 20 个区间比较、3,375 个余量、17,131 个箱形区域比较、32 个分歧概率恒等式算例和 13 条代数推论。
+
+~~~sh
+python3 -B replay.py --pick-gap
+~~~
+
+| 检查 | 记录 |
+| --- | --- |
+| [区间与有限表](notebook/checks/check_pick_gap.py) | [输出](notebook/results/pick-gap-checks.txt) |
+| [实代数](notebook/pick-gap.smt2) | [13 × unsat](notebook/results/pick-gap-algebra.txt) |
+
+程序没有验证概率估计、积分和极限论证。第 519 篇为纯解析推导。
+
+## 近乎重复的检验
+
+第 498 至 511 篇中，程序检查第 498 至 508 篇的部分步骤，包括 8 组一维损失区间、540 组缩放、78 个奇异格拉姆矩阵和 2,541 组有限选择比较。
+
+~~~sh
+python3 -B replay.py --cluster-transfer
+~~~
+
+| 检查 | 记录 |
+| --- | --- |
+| [区间与有理数](notebook/checks/check_cluster_transfer.py) | [输出](notebook/results/cluster-transfer-checks.txt) |
+| [实代数](notebook/cluster-transfer.smt2) | [14 × unsat](notebook/results/cluster-transfer-algebra.txt) |
+
+概率估计、极限过程与随机代表论证仍需单独复核。
+
+## 两段误报概率的合并
+
+第 489 至 497 篇的程序核验 1,080 组高斯截面比较、72 个格拉姆矩阵、432 组噪声余量、19,900 组有理数概率合并公式、65,536 对得分比较和 192 组径向尾概率比较。
+
+~~~sh
+python3 -B replay.py --spectral-limit
+~~~
+
+| 检查 | 记录 |
+| --- | --- |
+| [区间与有理数](notebook/checks/check_spectral_limit.py) | [输出](notebook/results/spectral-limit-checks.txt) |
+| [实代数](notebook/spectral-limit.smt2) | [17 × unsat](notebook/results/spectral-limit-algebra.txt) |
+
+固定门槛的收敛、晚期检验的替换和严格不等式仍需独立数学复核。
+
+## 平均平方相关
+
+第 478 至 488 篇的复算包括 64 组矩阵与换元因子、5,000 组正长度记录、59,049 张允许跳过记录的表、128 组指数和 38 个有限规模的公式检查。
+
+~~~sh
+python3 -B replay.py --late-crossings
+~~~
+
+| 检查 | 记录 |
+| --- | --- |
+| [有理数与区间](notebook/checks/check_late_crossings.py) | [输出](notebook/results/late-crossings-checks.txt) |
+| [局部代数](notebook/late-crossings.smt2) | [16 × unsat](notebook/results/late-crossings-algebra.txt) |
+
+检查覆盖局部恒等式和不等式。随机越界时刻的选取、高斯积分比较和极限的一致性仍需数学复核。
+
+## 共用高斯变量
+
+检查包括正态积分、沿直线的导数、正交投影、首次越界记录、递推指数、严格例子的常数和独立重复。Z3 单独核对 20 条代数关系。函数估计、条件期望和极限论证仍需独立复核。
+
+~~~sh
+python3 -B replay.py --rare-union
+~~~
+
+| 检查 | 记录 |
+| --- | --- |
+| [区间与有理数](notebook/checks/check_rare_union.py) | [输出](notebook/results/rare-union-checks.txt) |
+| [局部代数](notebook/rare-union.smt2) | [20 × unsat](notebook/results/rare-union-algebra.txt) |
+
+## 不同时间的越界
+
+六个独立模型的截止时间各落在一个长度为 $10^{-12}$ 的区间中。其他检查涉及正态密度、分段边界、联合概率、相关对分类及局部代数。高斯积分、一般不动点的存在性和极限论证仍需独立复核。
+
+~~~sh
+python3 -B replay.py --cutoffs
+~~~
+
+| 检查 | 记录 |
+| --- | --- |
+| [区间及精确计数](notebook/checks/check_simultaneous_cutoffs.py) | [输出](notebook/results/simultaneous-cutoffs-checks.txt) |
+| [局部代数](notebook/simultaneous-cutoffs.smt2) | [17 × unsat](notebook/results/simultaneous-cutoffs-algebra.txt) |
+
+## 多种相关强度
+
+有限检查涉及指数、得分分配、离散停止计数、正态核、相关对分类和独立抽样。高斯积分不等式及渐近证明仍需独立复核。
+
+~~~sh
+python3 -B replay.py --variable
+~~~
+
+| 检查 | 记录 |
+| --- | --- |
+| [区间及精确计数](notebook/checks/check_variable_neighbours.py) | [输出](notebook/results/variable-neighbours-checks.txt) |
+| [局部代数](notebook/variable-neighbours.smt2) | [22 × unsat](notebook/results/variable-neighbours-algebra.txt) |
+
+## 重叠的相关邻域
+
+复算覆盖三项算例的条件概率、正态核恒等式的有限点、投影界、边的分类和局部代数。高斯概率不等式及极限推导仍需独立复核。
+
+~~~sh
+python3 -B replay.py --neighbours
+~~~
+
+| 检查 | 记录 |
+| --- | --- |
+| [区间及精确计数](notebook/checks/check_neighbour_times.py) | [输出](notebook/results/neighbour-times-checks.txt) |
+| [局部代数](notebook/neighbour-times.smt2) | [21 × unsat](notebook/results/neighbour-times-algebra.txt) |
+
+## 权重相差很大的检验
+
+有限检查覆盖第 428–436 篇的部分权重、计数和代数步骤。高斯比较、极限推导以及第 437–438 篇的推广仍需独立审查。
+
+~~~sh
+python3 -B replay.py --clocks
+~~~
+
+| 检查 | 记录 |
+| --- | --- |
+| [精确计数](notebook/checks/check_weight_clocks.py) | [输出](notebook/results/weight-clocks-checks.txt) |
+| [局部代数](notebook/weight-clocks.smt2) | [23 × unsat](notebook/results/weight-clocks-algebra.txt) |
+
+## 高度相似的检验
+
+有限复算覆盖成对算例的系数与尾界、邻域归属、插入一批点时的积分、链上距离及部分代数关系。条件高斯比较、概率生成函数逼近及极限交换仍需独立审查。
+
+~~~sh
+python3 -B replay.py --partners
+~~~
+
+| 检查 | 记录 |
+| --- | --- |
+| [成对算例](notebook/checks/check_pair_limit.py) | [输出](notebook/results/pair-limit-checks.txt) |
+| [计数与区间](notebook/checks/check_near_partners.py) | [输出](notebook/results/near-partners-checks.txt) |
+| [局部代数](notebook/near-partners.smt2) | [22 × unsat](notebook/results/near-partners-algebra.txt) |
+
+## 多组高斯检验
+
+两项程序覆盖第 406–415 篇的部分计数、张量计算、条件概率与区间估计。峰值区间对应第 415 篇的极限函数。高斯积分推导、极限交换和第 416 篇的余量证明仍需独立审查。
+
+~~~sh
+python3 -B replay.py --transition
+~~~
+
+| 检查 | 记录 |
+| --- | --- |
+| [计数与区间](notebook/checks/check_block_transition.py) | [输出](notebook/results/block-transition-checks.txt) |
+| [局部代数](notebook/block-transition.smt2) | [24 × unsat](notebook/results/block-transition-algebra.txt) |
+
+图形由标准库浮点计算生成。第 415 篇报告的数值区间另用 Arb 核验。在项目目录运行以下命令重新生成图形。
+
+~~~sh
+python3 -B notebook/checks/plot_block_transition.py > notebook/406-416/block-transition.svg
+~~~
+
+## 首次越界
+
+在项目目录运行以下命令。程序检查有限例子的分数比较、多项式计数、区间估计、前缀等式和局部代数。高斯凸性论证和极限推导仍待独立复核。
+
+~~~sh
+python3 -B replay.py --retained
+~~~
+
+| 检查 | 记录 |
+| --- | --- |
+| [有限例子](notebook/checks/check_retained.py) | [输出](notebook/results/retained-checks.txt) |
+| [局部代数](notebook/retained.smt2) | [24 × unsat](notebook/results/retained-algebra.txt) |
+
+## 相对误差
+
+在项目目录运行以下命令。检查覆盖部分积分、有限输入和代数步骤。完整的高斯积分与渐近论证仍待独立复核。
+
+~~~sh
+python3 -B replay.py --energy
+~~~
+
+| 检查 | 记录 |
+| --- | --- |
+| [积分、平均与相关对](notebook/checks/check_count_energy.py) | [输出](notebook/results/count-energy-checks.txt) |
+| [局部代数](notebook/count-energy.smt2) | [24 × unsat](notebook/results/count-energy-algebra.txt) |
+
+以下两项单独运行。第一项检查 512 个最大值和 4,096 组单侧导数，第二项以浮点积分和差分比较 60 组导数。浮点检查不提供严格误差保证。
+
+~~~sh
+python3 -B notebook/checks/check_power_max.py
+python3 -B notebook/checks/check_energy_direct.py
+~~~
+
+## 不同尺度的检验组
+
+在项目目录运行。复算覆盖有限路径、有理数乘积、有限维矩、极限公式右侧的数值及局部实代数。高斯条件概率和极限的推导仍需独立审查。
+
+~~~sh
+python3 -B replay.py --groups
+~~~
+
+| 检查 | 记录 |
+| --- | --- |
+| [枚举与区间](notebook/checks/check_group_stopping.py) | [输出](notebook/results/group-stopping-checks.txt) |
+| [局部代数](notebook/group-stopping.smt2) | [24 × unsat](notebook/results/group-stopping-algebra.txt) |
+
+## 少数高斯变量生成大量检验
+
+在项目目录运行。核对 65,534 个相对符号向量、五个维数下一个固定门槛的二阶矩，以及 24 个局部代数蕴含。程序未计算有限维全程过线概率，也未认证极限证明。
+
+~~~sh
+python3 -B replay.py --quadratic
+~~~
+
+| 检查 | 记录 |
+| --- | --- |
+| [相对符号与区间积分](notebook/checks/check_quadratic_tail.py) | [区间](notebook/results/quadratic-tail-checks.txt) |
+| [局部代数](notebook/quadratic-tail.smt2) | [24 × unsat](notebook/results/quadratic-tail-algebra.txt) |
+
+另一路积分使用 SciPy，单独运行。仅以浮点数比较五组二阶矩，不提供严格的误差保证。
+
+~~~sh
+python3 -B notebook/checks/check_cube_direct.py
+~~~
+
+## 与维数无关的相关上限
+
+在项目目录运行。核对 19,525 种泊松计数配置、有限排名恒等式、八个有限域算例及 24 个局部代数蕴含。高斯积分、凸性比较与渐近一致性仍需独立复核。
+
+~~~sh
+python3 -B replay.py --poisson
+~~~
+
+| 检查 | 记录 |
+| --- | --- |
+| [整数与有理数](notebook/checks/check_poisson_gain.py) | [计数](notebook/results/poisson-gain-checks.txt) |
+| [局部代数](notebook/poisson-gain.smt2) | [24 × unsat](notebook/results/poisson-gain-algebra.txt) |
+
+## 相关对的数量
+
+在项目目录运行。核对 125,466 种分箱配置、有限抽样及停止恒等式和 24 个局部代数蕴含。高斯积分、密度插值及极限估计仍需独立复核。
+
+~~~sh
+python3 -B replay.py --residual
+~~~
+
+| 检查 | 记录 |
+| --- | --- |
+| [整数与有理数](notebook/checks/check_residual_ranks.py) | [计数](notebook/results/residual-ranks-checks.txt) |
+| [局部代数](notebook/residual-ranks.smt2) | [24 × unsat](notebook/results/residual-ranks-algebra.txt) |
+
+## 有界指数平均
+
+在项目目录运行。核对有限得分路径、回归恒等式、排名上限及 24 个局部代数蕴含。高斯积分、截面估计和渐近一致性仍需独立复核。
+
+~~~sh
+python3 -B replay.py --transfer
+~~~
+
+| 检查 | 记录 |
+| --- | --- |
+| [整数与有理数](notebook/checks/check_terminal_transfer.py) | [计数](notebook/results/terminal-transfer-checks.txt) |
+| [局部代数](notebook/terminal-transfer.smt2) | [24 × unsat](notebook/results/terminal-transfer-algebra.txt) |
+
+## 对检验对取平均
+
+在项目目录运行。程序枚举小规模有序网格、单对贡献、Gram 阵及图，并核对 38 条代数关系。概率估计和渐近论证仍需独立复核。
+
+~~~sh
+python3 -B replay.py --flat
+~~~
+
+| 检查 | 记录 |
+| --- | --- |
+| [整数检查](notebook/checks/check_flat_density.py) | [计数](notebook/results/flat-density-checks.txt) |
+| [局部代数](notebook/flat-density.smt2) | [22 × unsat](notebook/results/flat-density-algebra.txt) |
+| [排名上限与 Gram 阵](notebook/checks/check_capped_boundary.py) | [计数](notebook/results/capped-boundary-checks.txt) |
+| [补充代数](notebook/capped-boundary.smt2) | [16 × unsat](notebook/results/capped-boundary-algebra.txt) |
+
+## 弱相关与混合相关
+
+在项目目录运行。复算检查门槛、幂次、有限构造和局部代数。条件高斯积分、停止比较与渐近一致性仍需独立复核。
+
+~~~sh
+python3 -B replay.py --slices
+~~~
+
+| 检查 | 记录 |
+| --- | --- |
+| [常数与算例](notebook/checks/certify_window.py) | [区间与计数](notebook/results/window-checks.txt) |
+| [局部代数](notebook/window.smt2) | [31 × unsat](notebook/results/window-algebra.txt) |
+
+## 从相关矩阵判断
+
+在项目目录运行。程序复算常数、算例、循环向量内积与 20 项局部代数关系。高斯积分、停止比较和渐近推导仍需独立复核。
+
+~~~sh
+python3 -B replay.py --horizon
+~~~
+
+| 检查 | 记录 |
+| --- | --- |
+| [常数与算例](notebook/checks/certify_horizon.py) | [区间与计数](notebook/results/horizon-checks.txt) |
+| [局部代数](notebook/horizon.smt2) | [20 × unsat](notebook/results/horizon-algebra.txt) |
+
+## 组内相关
+
+在项目目录运行。程序核对常数、算例与 22 项局部代数关系。算例只用整数和标量区间，无需构建相关矩阵。高斯积分与停止比较待独立复核。
+
+~~~sh
+python3 -B replay.py --close
+~~~
+
+| 检查 | 记录 |
+| --- | --- |
+| [常数与算例](notebook/checks/certify_close_times.py) | [区间](notebook/results/close-times-checks.txt) |
+| [局部代数](notebook/close-times.smt2) | [22 × unsat](notebook/results/close-times-algebra.txt) |
+
+## 门槛比较
+
+在项目目录运行。程序核对常数与 12 项局部代数关系，条件高斯比较和积分证明仍需独立复核。
+
+~~~sh
+python3 -B replay.py --shift
+~~~
+
+| 检查 | 记录 |
+| --- | --- |
+| [常数界](notebook/checks/certify_shift.py) | [区间](notebook/results/shift-checks.txt) |
+| [局部代数](notebook/shift.smt2) | [12 × unsat](notebook/results/shift-algebra.txt) |
+
+## 两个共同因素
+
+在项目目录运行。区间程序核对 13 组连续参数界及文中的结果表，实代数检查覆盖十个局部步骤。解析推导仍需独立复核。
+
+~~~sh
+python3 -B replay.py --factors
+~~~
+
+| 检查 | 记录 |
+| --- | --- |
+| [区间上界](notebook/checks/certify_two_factors.py) | [13 组条件](notebook/results/two-factors-checks.txt) |
+| [局部代数](notebook/two-factors.smt2) | [10 × unsat](notebook/results/two-factors-algebra.txt) |
+
+加密复核可在项目目录下用以下命令。请核对最后一列每个数均小于 5,000,000，计量单位为 $10^{-8}$。
+
+~~~sh
+python3 -B notebook/checks/certify_two_factors.py --fine
+~~~
+
+## 稠密相关
+
+在项目目录下运行。复算范围为局部代数及一维函数在有限网格上的取值。
+
+~~~sh
+python3 -B replay.py --dense
+~~~
+
+| 检查 | 记录 |
+| --- | --- |
+| [切线延长](notebook/checks/audit_tangent.py) | [区间](notebook/results/tangent-checks.txt) |
+| [局部代数](notebook/tangent.smt2) | [10 × unsat](notebook/results/tangent-algebra.txt) |
+
+## 逐行平方和增长
+
+在项目目录中用 Python 3 和 Z3 复算。第一项核验早期引理中的部分步骤。
+
+~~~sh
+python3 -B replay.py --rows
+~~~
+
+| 检查 | 记录 |
+| --- | --- |
+| [份额与跳跃](notebook/checks/audit_energy.py) | [早期复算](notebook/results/energy-checks.txt) |
+| [合并与残差移动](notebook/checks/audit_moving_partner.py) | [有限枚举](notebook/results/moving-partner-checks.txt) |
+| [局部不等式](notebook/moving-partner.smt2) | [12 × unsat](notebook/results/moving-partner-algebra.txt) |
+| [带权元组](notebook/checks/audit_compatible_tuples.py) | [图与指数](notebook/results/compatible-tuples-checks.txt) |
+| [水平变化](notebook/compatible-tuples.smt2) | [9 × unsat](notebook/results/compatible-tuples-algebra.txt) |
+| [带权抽样](notebook/checks/audit_active_neighbors.py) | [有限复算](notebook/results/active-neighbors-checks.txt) |
+| [局部计数](notebook/active-neighbors.smt2) | [10 × unsat](notebook/results/active-neighbors-algebra.txt) |
+
+## 维数增长
+
+在项目目录中用 Python 3 和 Z3 复算。
+
+~~~sh
+python3 -B replay.py --growth
+~~~
+
+| 检查 | 记录 |
+| --- | --- |
+| [截断门槛、排序与图](notebook/checks/audit_growing_degree.py) | [有限枚举](notebook/results/growing-degree-checks.txt) |
+| [局部不等式](notebook/growing-degree.smt2) | [12 × unsat](notebook/results/growing-degree-algebra.txt) |
+
+## 奇异与近乎重复的检验
+
+在项目目录中运行。使用 Python 3 和 Z3。
+
+~~~sh
+python3 -B replay.py --singular
+~~~
+
+| 检查 | 记录 |
+| --- | --- |
+| [见证集合](notebook/checks/audit_pivotal_sets.py) | [枚举](notebook/results/pivotal-sets-checks.txt) |
+| [锥与指数的代数关系](notebook/singular-components.smt2) | [12 × unsat](notebook/results/singular-components-checks.txt) |
+| [组内替换](notebook/checks/audit_row_only.py) | [事件比较](notebook/results/row-only-checks.txt) |
+| [局部不等式](notebook/row-blocks.smt2) | [10 × unsat](notebook/results/row-blocks-checks.txt) |
+
+## 重复检验
+
+在项目目录中运行以下命令。两项检查仅依赖 Python 标准库。
+
+~~~sh
+python3 -B replay.py --queries
+~~~
+
+| 检查 | 记录 |
+| --- | --- |
+| [移动门槛求导](notebook/checks/audit_query_derivatives.py) | [有理数积分](notebook/results/query-derivatives-checks.txt) |
+| [连续插入](notebook/checks/audit_query_geometry.py) | [枚举](notebook/results/query-geometry-checks.txt) |
+
+程序检查有限恒等式与参数选择。高斯积分及其一致误差界仍需解析复核。
+
+## 5% 算例
+
+在项目目录中运行。第一条命令只复算 5% 的例子，第二条包括这一组笔记的全部六项检查。若尚未安装依赖，先按下文的扩展检查步骤准备环境。
+
+~~~sh
+python3 -B replay.py --example
+python3 -B replay.py --windows
+~~~
+
+| 检查 | 记录 |
+| --- | --- |
+| [5% 算例](notebook/checks/certify_window_example.py) | [概率区间](notebook/results/window-example-checks.txt) |
+| [权重](notebook/checks/audit_window_bounds.py) | [有理数比较](notebook/results/window-bounds-checks.txt) |
+| [集合分解](notebook/checks/audit_window_sets.py) | [次选择](notebook/results/window-sets-checks.txt) |
+| [图](notebook/checks/audit_window_graphs.py) | [图及门槛](notebook/results/window-graphs-checks.txt) |
+| [门槛代数](notebook/window-lemmas.smt2) | [12 × unsat](notebook/results/window-lemmas-checks.txt) |
+| [重叠代数](notebook/overlap-lemmas.smt2) | [12 × unsat](notebook/results/overlap-lemmas-checks.txt) |
+
+## 两轮计数
+
+在项目目录运行以下命令。需要 Python 3、可执行的 Z3 和支持 128 位整数扩展的 C++17 编译器。环境安装步骤见下节。
+
+~~~sh
+python3 -B replay.py --two-pass
+~~~
+
+| 检查 | 记录 |
+| --- | --- |
+| [标量比较](notebook/checks/audit_two_pass_bounds.py) | [有理数界](notebook/results/two-pass-bounds-checks.txt) |
+| [集合](notebook/checks/audit_two_pass_sets.py) | [组](notebook/results/two-pass-sets-checks.txt) |
+| [三元组](notebook/checks/audit_two_pass_triples.cpp) | [七种边标记](notebook/results/two-pass-triples-checks.txt) |
+| [外部邻居](notebook/checks/audit_two_pass_external.cpp) | [七个分支](notebook/results/two-pass-external-checks.txt) |
+| [对数](notebook/checks/audit_two_pass_logs.py) | [两份区间表](notebook/results/two-pass-logs-checks.txt) |
+| [实代数](notebook/two-pass-lemmas.smt2) | [16 × unsat](notebook/results/two-pass-lemmas-checks.txt) |
+
+## 扩展检查
+
+留在项目目录执行。参考环境为 Linux、CPython 3.10.12、GCC 11.4.0 和 Z3 4.13.4。
+
+~~~sh
+python3 -m venv .venv
+. .venv/bin/activate
+python3 -m pip install -r requirements.txt
+python3 -B replay.py --supplement
+python3 -B replay.py --separated
+python3 -B replay.py --anchor
+python3 -B replay.py --neighborhood
+python3 -B replay.py --all
+~~~
+
+补充稿的五份检查可单独运行，也包含在完整复算中。
+
+| 补充检查 | 记录 |
+| --- | --- |
+| [标量比较](notebook/checks/audit_eleven_twelfths_bounds.py) | [区间](notebook/results/eleven-twelfths-bounds-checks.txt) |
+| [三元组](notebook/checks/audit_eleven_twelfths_triples.cpp) | [22,776,783 + 1,962 boxes](notebook/results/eleven-twelfths-triples-checks.txt) |
+| [共同伙伴](notebook/checks/audit_joint_direct.py) | [直接复算](notebook/results/joint-direct-checks.txt) |
+| [投影](notebook/checks/audit_joint_sets.py) | [有限算例](notebook/results/joint-sets-checks.txt) |
+| [实代数](notebook/tensor-pair.smt2) | [5 × unsat](notebook/results/tensor-pair-checks.txt) |
+
+第 243 和 246 篇的四份检查可单独运行，也包含在完整复算中。
+
+| 局部份额 | 记录 |
+| --- | --- |
+| [有理区间](notebook/checks/audit_local_star_bounds.py) | [余量](notebook/results/local-star-bounds-checks.txt) |
+| [实代数](notebook/local-star.smt2) | [10 × unsat](notebook/results/local-star-checks.txt) |
+| [样本分解](notebook/checks/audit_local_star_sets.py) | [有限枚举](notebook/results/local-star-sets-checks.txt) |
+| [按组比较](notebook/checks/audit_group_shares.py) | [枚举与标量界](notebook/results/group-shares-checks.txt) |
+
+第 251 至 255 篇的检查覆盖部分幂次、子集比较和实代数步骤。
+
+| 分组 | 记录 |
+| --- | --- |
+| [有理区间](notebook/checks/audit_anchor_gap.py) | [幂次](notebook/results/anchor-gap-checks.txt) |
+| [子集比较](notebook/checks/audit_anchor_sets.py) | [组](notebook/results/anchor-sets-checks.txt) |
+| [实代数](notebook/anchor-lemmas.smt2) | [12 × unsat](notebook/results/anchor-lemmas-checks.txt) |
+
+第 256 至 261 篇的三项复算只需 Python 3 和 Z3。
+
+| 邻域总权重 | 记录 |
+| --- | --- |
+| [有理数比较](notebook/checks/audit_neighborhood_bounds.py) | [余量](notebook/results/neighborhood-bounds-checks.txt) |
+| [有限枚举](notebook/checks/audit_neighborhood_sets.py) | [门槛组合](notebook/results/neighborhood-sets-checks.txt) |
+| [实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
+
+完整复算比较 273 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

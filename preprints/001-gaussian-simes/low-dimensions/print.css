@@ -37,3 +37,16 @@ tr { break-inside:avoid }
 hr { border:0; border-top:.5pt solid #91b5b6; margin:4mm 0 }
 
 main table th:first-child { min-width:35mm }
+
+:lang(zh-CN) body { font-size:10.9pt; line-height:1.52 }
+:lang(zh-CN) main h1 { font-size:24pt; line-height:1.48 }
+:lang(zh-CN) main h2 { font-size:18pt; line-height:1.4 }
+:lang(zh-CN) main > p:first-child { font-family:"Noto Sans CJK SC",sans-serif }
+:lang(zh-CN) .appendix { font-size:10.35pt; line-height:1.54 }
+main a, main code { overflow-wrap:anywhere }
+main h2, main h3, .appendix h1, .appendix h2 { break-after:avoid-page }
+.appendix h1 + p:has(a:only-child) { break-after:avoid }
+
+main nav { font:9.4pt/1.8 "Liberation Sans","Noto Sans CJK SC",sans-serif; color:#506870;
+  border-top:0.55pt solid #91b5b6; margin-top:6mm; padding-top:2.3mm; break-inside:avoid }
+main nav a { white-space:nowrap }
