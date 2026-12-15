@@ -7,6 +7,7 @@ Start with Note 267. All numbered entries are working notes for a single problem
 
 | Notes / 编号 | Focus / 内容 |
 | --- | --- |
+| [705–717](705-717/717-finite-guide.md) | Unit lines, finite minimizers after perturbation and correlation derivatives / 单位直线、修正后的有限最小元与相关导数 |
 | [699–704](699-704/) | Gaussian shifts, score gradients and a matrix constraint / 高斯平移、分数梯度和矩阵约束 |
 | [690–698](690-698/) | Dimension of the unit directions and the conditional p-value distribution / 单位方向的维数和条件 p 值分布 |
 | [676–689](676-689/) | A uniform gap for interior directions in the selected model / 所选模型内部支撑方向与单位球面的统一间隔 |

@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Finite auxiliary models / 有限辅助模型](statistics/gaussian-simes/notebook/705-717/717-finite-guide.md)**
+
+Under the counterexample hypothesis, a small reward for atoms gives finite auxiliary minimizers. The draft derives weight and correlation constraints, including a contribution from ties. The bound on the number of directions depends on the perturbation. The general conjecture remains open here, and the proof awaits independent review.\
+假设存在反例，给原子加少量奖励可以得到有限的辅助最小模型。草稿推出了权重与相关矩阵的限制，计入了并列对导数的影响。方向数上界依赖修正量。一般猜想仍未解决，证明待独立复核。
+
 **001 · [Interior directions / 内部方向](statistics/gaussian-simes/notebook/699-704/)**
 
 The draft relates the gradient of the direction score to the second variation. In a model with only positive private noise levels, the resulting positive semidefinite matrix has a rank bound. For mixed models, the bound uses projections orthogonal to the directions with zero private noise. The argument awaits independent review.\

@@ -62,6 +62,9 @@ For [653–670](notebook/653-670/), the same command runs the [second variation 
 The [interval checks](notebook/checks/audit_cut_moments.py) for [676–689](notebook/676-689/) also run with this command. The [log](notebook/results/cut-moment-audit.txt) covers the inverse map, jump insertion, an algebraic cancellation and 117 floating-point comparisons. [Note 689](notebook/676-689/689-cut-moment-checks.md) documents the quadrature error and the limits of these checks.\
 同一命令运行[第 676 至 689 篇](notebook/676-689/)的[区间核验](notebook/checks/audit_cut_moments.py)。[记录](notebook/results/cut-moment-audit.txt)覆盖逆像、增加跳跃、代数抵消和 117 组浮点比较。[第 689 篇](notebook/676-689/689-cut-moment-checks.md)说明求积误差和核验范围。
 
+The [finite model checks](notebook/checks/audit_finite_directions.py) cover the reward, prefix identities, two-test acceptance and a numerical comparison of two ways to compute a correlation derivative. See the [log](notebook/results/finite-directions-audit.txt) and [scope](notebook/705-717/717-finite-guide.md).\
+同一命令运行[有限模型核验](notebook/checks/audit_finite_directions.py)，包括奖励、前缀恒等式、两项接受判定和相关导数的两路数值比较。参见[记录](notebook/results/finite-directions-audit.txt)和[核验范围](notebook/705-717/717-finite-guide.md)。
+
 ## Projection and correlation graphs / 中心投影与相关图
 
 Use Python 3.10 or later and python-flint 0.9.0. Run from this directory with assertions enabled.\
@@ -810,5 +813,5 @@ Use `--neighborhood` for [Notes 256–261](notebook/256-261/). Only Python 3 and
 | [Finite checks / 有限枚举](notebook/checks/audit_neighborhood_sets.py) | [759,808 threshold cases / 门槛组合](notebook/results/neighborhood-sets-checks.txt) |
 | [Real algebra / 实代数](notebook/neighborhood-lemmas.smt2) | [14 × unsat](notebook/results/neighborhood-lemmas-checks.txt) |
 
-[The runner](replay.py) compares 159 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
-完整复算比较 159 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。
+[The runner](replay.py) compares 160 outputs, including historical versions. A mismatch prints the differences and returns a nonzero exit code. The analytic argument still needs independent review.\
+完整复算比较 160 份记录，包括历史版本。若有差异，程序会显示具体内容并以非零状态退出。解析证明仍待独立复核。

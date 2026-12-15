@@ -21,6 +21,8 @@ The [drafts](statistics/gaussian-simes/) await independent review. The drafts co
 | [Unequal groups / 不等组重](statistics/gaussian-simes/notebook/277-282/) | $m\le\alpha^{-L}$, fixed / 固定 $L\ge1$ | Row and eigenvalue bounds after merging / 合并后须满足行与谱条件 |
 | [Local weight / 邻域总权重](statistics/gaussian-simes/notebook/262-267/267-two-pass.md) | Any finite $m$ / 任意有限项数 | $\min_i\sum_{j:\sqrt{1-\rho_{ij}^2}\le10^{-4}} 1\ge m\alpha^{19/20}$ |
 
+[Finite auxiliary models / 有限辅助模型](statistics/gaussian-simes/notebook/705-717/717-finite-guide.md) · A small change to the auxiliary objective forces finite support. The bound grows as the change vanishes. 对辅助目标作小幅修正后，最小元必有有限支撑。修正量趋零时，方向数上界会增长。
+
 [Interior directions / 内部方向](statistics/gaussian-simes/notebook/699-704/704-projected-kernel.md) · A positive semidefinite matrix constraint for the directions with private noise in the selected auxiliary model. 所选辅助模型中，保留私有噪声的方向必须满足一个矩阵半正定条件。
 
 [Unit directions / 单位方向](statistics/gaussian-simes/notebook/690-698/697-dimension-zero.md) · In the selected auxiliary model, the supported unit vectors form a set of Hausdorff dimension zero if present. The set may still be uncountable. 所选辅助模型中的单位支撑方向若存在，就组成豪斯多夫维数为零的集合。零维仍允许不可数集。

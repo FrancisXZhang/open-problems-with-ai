@@ -1,0 +1,18 @@
+Exact reward comparisons 2646
+Exact prefix identities 3267
+Exact two-item acceptances 9295
+rho -0.72  regular -0.947695  tie +0.475618  difference -0.472076
+rho -0.27  regular -0.231358  tie +0.087017  difference -0.144341
+rho +0.13  regular +0.106148  tie -0.039102  difference +0.067046
+rho +0.58  regular +0.634872  tie -0.273061  difference +0.361811
+rho +0.87  regular +1.436846  tie -1.090035  difference +0.346811
+rho +0.95  regular +1.540481  tie -2.393362  difference -0.852881
+rho +0.98  regular +1.145091  tie -4.321039  difference -3.175948
+rho -0.72  regular -1.048059  tie +0.447340  difference -0.600719
+rho -0.27  regular -0.241253  tie +0.076522  difference -0.164731
+rho +0.13  regular +0.110122  tie -0.034208  difference +0.075914
+rho +0.58  regular +0.682273  tie -0.248011  difference +0.434262
+rho +0.87  regular +1.668764  tie -1.113228  difference +0.555536
+rho +0.95  regular +1.818010  tie -2.724877  difference -0.906867
+rho +0.98  regular +1.292823  tie -5.357378  difference -4.064555
+Floating comparisons 14 absolute discrepancy below 2e-8
