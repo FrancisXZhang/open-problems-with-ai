@@ -4,6 +4,11 @@
 
 ## 2026-12-15
 
+**001 · [Adding one test / 加入一项检验](statistics/gaussian-simes/notebook/744-761/761-star-guide.md)**
+
+The drafts give a sufficient condition for unequal masses at small levels and estimate the worst initial increase in rejection probability. Independent review is pending.\
+草稿给出不等权星形模型的小水平充分条件，估计新增项引起的最坏初始拒绝率增速。待独立复核。
+
 **001 · [Approximate equality / 近似等号](statistics/gaussian-simes/notebook/737-743/743-coupling-guide.md)**
 
 The draft compares both decisions on one Gaussian sample. It bounds the probability of disagreement at any given level in terms of the rank and a weighted pair statistic. This leaves the sign open. Independent review is pending.\

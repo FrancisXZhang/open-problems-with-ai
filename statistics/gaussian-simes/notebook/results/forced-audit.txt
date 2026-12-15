@@ -1,0 +1,5 @@
+Exact circle comparisons 102426
+Exact seven-arc contributions 0 0 1/4 1/8 3/8 7/32 29/64 sum 91/64
+Exact labelled grids, conditional cells, forced mergers 196405 144 68
+Floating cutoff comparisons, finite increments vs derivatives 240 30
+Floating two-sign narrow-band integrals 240

@@ -1,0 +1,4 @@
+Exact density derivatives, tests and nonzero values 27 21
+Exact pivotal grids, nonzero differences, minimum labels 47727 5486 16632
+Exact deletion, maps and fixed core grids 428 8290
+Exact exponent checks for k from 2 through 1000
